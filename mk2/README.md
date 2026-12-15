@@ -1,5 +1,5 @@
 # MK2 — Peruvian Accounting Knowledge & Formal Verification
 
-Status: selected source mapping PASS / technical acceptance HOLD / Gold HOLD / implementation HOLD / normative HOLD / commercial HOLD.
+Status: isolated MK2-D prototype v0.1.0 built / experimental PASS / product integration HOLD / normative HOLD / commercial HOLD.
 
-27 canonical Lean declarations, 13,684 matched research parity rows. Four selected XSD declarations reverified; five proposed checks, zero admitted. 45 coverage intents, zero independent fixtures or labels frozen. Exact-package Claude attempt exhausted budget without return. See [decision](decisions/MK2-PRE-D-003.json), [report](quarries/PRE-D-TECHNICAL-ACCEPTANCE-REPORT.md), [state](STATE.json). No accountant participation or product changes.
+Five implemented technical checks; 45/45 coordinator-sealed evaluation cases, 24/24 adversarial checks, 13/13 prototype source mutants killed. 27 canonical Lean research declarations. No independent Gold or tax certification. [Run the prototype](prototype/README.md) · [report](quarries/MK2-D-PROTOTYPE-REPORT.md) · [gate](decisions/MK2-D-PROTOTYPE-GATE-001.json) · [state](STATE.json).

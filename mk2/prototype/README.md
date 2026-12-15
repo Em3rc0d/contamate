@@ -1,0 +1,18 @@
+# ContaMate MK2-D experimental technical prototype v0.1.0
+
+**Synthetic data only; NOT_CERTIFIED.** This directory is separate from src/contamate. Five checks: Invoice ID, IssueDate, LegalMonetaryTotal, PayableAmount direct occurrences; exact payable comparison for an explicitly mapped synthetic pair. A PASS is only a result of selected checks, not full UBL or accounting compliance.
+
+## Run (Python 3.10+ candidate; actually tested on Windows 3.14.2)
+
+```powershell
+cd mk2/prototype
+py -3 engine.py demo.json --tenant SYN-T --context SYN-C
+py -3 fixture_oracle.py
+py -3 verify.py
+```
+
+Linux/macOS: use python3 instead of py -3 (not tested). No pip install required. fixture_oracle regenerates evaluation.json and evaluation-seal.json from coordinator-authored fixtures; verify.py verifies seal, runs prototype and source mutants in temporary directory. Expected canonical evaluation SHA-256: 73c15bd06f51857b297c22ca5ba796b31c91882033a2842390881ab592dd4742. Demo should return aggregate FAIL, coverage_complete true, exact difference coefficient 1 scale 3. CLI exit 0 means the report was produced, not the checks passed.
+
+## Limits
+
+No automatic matching: at most two inline UTF-8 synthetic docs with distinct sides and explicit subject mapping. Synthetic flag/tenant/context are caller assertions; not authentication or detection of real data. Do not submit real records. No files read from manifest paths; only explicit CLI manifest file. No network, DB, product integration, or actual SUNAT validation. Input source pin is declared, not proof of document authenticity or whole-schema conformance. Partial parser/resource defenses; OS limits, full report caps, full lexical/security/tenant validation, independent acceptance and stronger proof-to-runtime correspondence remain open. No third-party source archive distributed. No new license grant. Public fixtures are not independent Gold. See run-receipt.json, demo-result.json and the gate decision.

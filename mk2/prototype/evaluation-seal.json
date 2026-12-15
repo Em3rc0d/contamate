@@ -1,0 +1,233 @@
+{
+  "status": "COORDINATOR_SEALED_EVALUATION_NOT_INDEPENDENT_GOLD",
+  "count": 45,
+  "unique_manifests": 45,
+  "sha256": "73c15bd06f51857b297c22ca5ba796b31c91882033a2842390881ab592dd4742",
+  "cases": [
+    {
+      "id": "G-PD-STRUCT-001-POSITIVE-1",
+      "input_sha256": "258925263f39942381d1529834a1b949ca962cb874d5f565c93aef2dee276dc2",
+      "label_sha256": "9fb03f3fbc970e38ce1e526d170fd1c8ccba64ab3338a898758e0f62f18a6e6d"
+    },
+    {
+      "id": "G-PD-STRUCT-001-POSITIVE-2",
+      "input_sha256": "4f0409f11d66584961613caebd1fcd471297dc116273fb1f32057d81bd5819b7",
+      "label_sha256": "9fb03f3fbc970e38ce1e526d170fd1c8ccba64ab3338a898758e0f62f18a6e6d"
+    },
+    {
+      "id": "G-PD-STRUCT-001-POSITIVE-3",
+      "input_sha256": "9e2e323b22ec18c3c5bda8ae0e8fdb660c61109c1d326b517a76773c72a88b6f",
+      "label_sha256": "9fb03f3fbc970e38ce1e526d170fd1c8ccba64ab3338a898758e0f62f18a6e6d"
+    },
+    {
+      "id": "G-PD-STRUCT-001-NEGATIVE-1",
+      "input_sha256": "60a9e47650603fc479b1d960469594c354dec45be690e6160e91cfec7b74ae5b",
+      "label_sha256": "8ef85fcc215014d3f6e63b6da40bbca2ac3953d59e4805bc504932895631159d"
+    },
+    {
+      "id": "G-PD-STRUCT-001-NEGATIVE-2",
+      "input_sha256": "4e9d945e02a6d719fbd4291f24717c0786b4aca839016e40f030cb0675f95461",
+      "label_sha256": "39c98255379bf5946281e5439ea0214aca3a96be9ec28c5189ea946e45a9f3db"
+    },
+    {
+      "id": "G-PD-STRUCT-001-NEGATIVE-3",
+      "input_sha256": "5e0c6960d5072fb8e5bdd505488e3e9a0dc94950c765b89f307d1c41738d7bfc",
+      "label_sha256": "8ef85fcc215014d3f6e63b6da40bbca2ac3953d59e4805bc504932895631159d"
+    },
+    {
+      "id": "G-PD-STRUCT-001-BOUNDARY_OR_ABSTENTION-1",
+      "input_sha256": "49b6246e94603b807b2ff605bf1d44077fea5d825177d1695c98e96075cb7574",
+      "label_sha256": "ce05be953f6c9d159a1b05b22ba4bc04658a5fb9fa41f9882ebb297d0de8ff8a"
+    },
+    {
+      "id": "G-PD-STRUCT-001-BOUNDARY_OR_ABSTENTION-2",
+      "input_sha256": "a7ac24c356f40b52dafbe8932ba4ff662757e47ff69af90958cc65587fcaf4d6",
+      "label_sha256": "ce05be953f6c9d159a1b05b22ba4bc04658a5fb9fa41f9882ebb297d0de8ff8a"
+    },
+    {
+      "id": "G-PD-STRUCT-001-BOUNDARY_OR_ABSTENTION-3",
+      "input_sha256": "8a989dc6ddaf4fb528525e16ecf7711d418864690f713d4bd6ff66f55ac4c797",
+      "label_sha256": "ed3efeea0168bc114228e1f0769f773b0852cd8130496cc4e23bf022eb790837"
+    },
+    {
+      "id": "G-PD-STRUCT-002-POSITIVE-1",
+      "input_sha256": "1ff84fa751db98cc72c5167677ce9c0327705293f09995b75826d5e7d30a0268",
+      "label_sha256": "9fb03f3fbc970e38ce1e526d170fd1c8ccba64ab3338a898758e0f62f18a6e6d"
+    },
+    {
+      "id": "G-PD-STRUCT-002-POSITIVE-2",
+      "input_sha256": "5f5108818ca26bee8927f8724a7827bef0ac9e9e18c8353ec176de3611cdcd3a",
+      "label_sha256": "9fb03f3fbc970e38ce1e526d170fd1c8ccba64ab3338a898758e0f62f18a6e6d"
+    },
+    {
+      "id": "G-PD-STRUCT-002-POSITIVE-3",
+      "input_sha256": "4e01ce038cdd4cccdd46fcc382de5fa67f290a764ce803bf7c92a4c4cffca9fe",
+      "label_sha256": "9fb03f3fbc970e38ce1e526d170fd1c8ccba64ab3338a898758e0f62f18a6e6d"
+    },
+    {
+      "id": "G-PD-STRUCT-002-NEGATIVE-1",
+      "input_sha256": "74943062859a338abb0ab9f6743fbbff92011345b96da6c32f5cdd0ad1612650",
+      "label_sha256": "8ef85fcc215014d3f6e63b6da40bbca2ac3953d59e4805bc504932895631159d"
+    },
+    {
+      "id": "G-PD-STRUCT-002-NEGATIVE-2",
+      "input_sha256": "0af38a5195d1d687fb51081d9f43c5b814d81c67c0d7404f6e1684d603499c41",
+      "label_sha256": "39c98255379bf5946281e5439ea0214aca3a96be9ec28c5189ea946e45a9f3db"
+    },
+    {
+      "id": "G-PD-STRUCT-002-NEGATIVE-3",
+      "input_sha256": "28346f807503ca69cf89b6317f1f93b0d1f2a5bac7df11e787be9bee17faf66b",
+      "label_sha256": "8ef85fcc215014d3f6e63b6da40bbca2ac3953d59e4805bc504932895631159d"
+    },
+    {
+      "id": "G-PD-STRUCT-002-BOUNDARY_OR_ABSTENTION-1",
+      "input_sha256": "f6c7fd783e24a5d3b6abcd58102551198a16caf0f6bbac28479e7c8bf01d9f99",
+      "label_sha256": "ce05be953f6c9d159a1b05b22ba4bc04658a5fb9fa41f9882ebb297d0de8ff8a"
+    },
+    {
+      "id": "G-PD-STRUCT-002-BOUNDARY_OR_ABSTENTION-2",
+      "input_sha256": "2be825460651e9ea832807e46d257298646ff4a7bddb1a192ba51c0fb610c3e5",
+      "label_sha256": "ce05be953f6c9d159a1b05b22ba4bc04658a5fb9fa41f9882ebb297d0de8ff8a"
+    },
+    {
+      "id": "G-PD-STRUCT-002-BOUNDARY_OR_ABSTENTION-3",
+      "input_sha256": "0bbfd5ec46e13d274ac48140f52e48729a664b4713cbf4fe9022a9132f2d7364",
+      "label_sha256": "ed3efeea0168bc114228e1f0769f773b0852cd8130496cc4e23bf022eb790837"
+    },
+    {
+      "id": "G-PD-STRUCT-003-POSITIVE-1",
+      "input_sha256": "ce19931b6f83cb257ea7994b3b7165c4a1e0e44811e1da6bdc84b48653b848e8",
+      "label_sha256": "9fb03f3fbc970e38ce1e526d170fd1c8ccba64ab3338a898758e0f62f18a6e6d"
+    },
+    {
+      "id": "G-PD-STRUCT-003-POSITIVE-2",
+      "input_sha256": "1f25464005c30c2b1eed906372cf1720a1857cadb5ed9f4a69cbfe2cfd67ee98",
+      "label_sha256": "9fb03f3fbc970e38ce1e526d170fd1c8ccba64ab3338a898758e0f62f18a6e6d"
+    },
+    {
+      "id": "G-PD-STRUCT-003-POSITIVE-3",
+      "input_sha256": "559d59dc8118d212b6a2e5b7a072df7e0526fca7f58f724f400bc36984ce1d3d",
+      "label_sha256": "9fb03f3fbc970e38ce1e526d170fd1c8ccba64ab3338a898758e0f62f18a6e6d"
+    },
+    {
+      "id": "G-PD-STRUCT-003-NEGATIVE-1",
+      "input_sha256": "aa20117b4b8172fd48310676a62807a9570f90a4a1db3d8a02aadae32a249fca",
+      "label_sha256": "8ef85fcc215014d3f6e63b6da40bbca2ac3953d59e4805bc504932895631159d"
+    },
+    {
+      "id": "G-PD-STRUCT-003-NEGATIVE-2",
+      "input_sha256": "05bbd3e0004a1da695c59d3067b82b6d77a897dcf6720472b69312de6ab69e86",
+      "label_sha256": "39c98255379bf5946281e5439ea0214aca3a96be9ec28c5189ea946e45a9f3db"
+    },
+    {
+      "id": "G-PD-STRUCT-003-NEGATIVE-3",
+      "input_sha256": "b800359f4b976a2053b7949f72910fd4c49a0bec842cbbf0ed47a8f09f7c5bb6",
+      "label_sha256": "8ef85fcc215014d3f6e63b6da40bbca2ac3953d59e4805bc504932895631159d"
+    },
+    {
+      "id": "G-PD-STRUCT-003-BOUNDARY_OR_ABSTENTION-1",
+      "input_sha256": "0b862e9b69bfab034feed6a08d80dabf6a6df9b6d7a9474031e22bdde0e3dedc",
+      "label_sha256": "ce05be953f6c9d159a1b05b22ba4bc04658a5fb9fa41f9882ebb297d0de8ff8a"
+    },
+    {
+      "id": "G-PD-STRUCT-003-BOUNDARY_OR_ABSTENTION-2",
+      "input_sha256": "6861ed48f639a578049c1695e3e672dce64f47d335a3aa5aeb595144b3497ffb",
+      "label_sha256": "ce05be953f6c9d159a1b05b22ba4bc04658a5fb9fa41f9882ebb297d0de8ff8a"
+    },
+    {
+      "id": "G-PD-STRUCT-003-BOUNDARY_OR_ABSTENTION-3",
+      "input_sha256": "fbde3d2072411ae3287ffd752d48269f6d5304409203df9031f7c0e9698de63e",
+      "label_sha256": "ed3efeea0168bc114228e1f0769f773b0852cd8130496cc4e23bf022eb790837"
+    },
+    {
+      "id": "G-PD-STRUCT-004-POSITIVE-1",
+      "input_sha256": "0b9b47e9b62cc1f5b8bb350a18e7934d028ff1a85677b840c27f1dc549d66271",
+      "label_sha256": "9fb03f3fbc970e38ce1e526d170fd1c8ccba64ab3338a898758e0f62f18a6e6d"
+    },
+    {
+      "id": "G-PD-STRUCT-004-POSITIVE-2",
+      "input_sha256": "01ef4633372108eafd3ee265e121513a55c748eefdef5faea83528d1b06aa729",
+      "label_sha256": "9fb03f3fbc970e38ce1e526d170fd1c8ccba64ab3338a898758e0f62f18a6e6d"
+    },
+    {
+      "id": "G-PD-STRUCT-004-POSITIVE-3",
+      "input_sha256": "225bb9df4ebeff9cb5a07f80147c81b0bee180b021bb2e04696df34335118d1e",
+      "label_sha256": "9fb03f3fbc970e38ce1e526d170fd1c8ccba64ab3338a898758e0f62f18a6e6d"
+    },
+    {
+      "id": "G-PD-STRUCT-004-NEGATIVE-1",
+      "input_sha256": "24bd503efbf746764a3c02e899227437a2ef95872edc43f8222c8a65fa4f59e3",
+      "label_sha256": "8ef85fcc215014d3f6e63b6da40bbca2ac3953d59e4805bc504932895631159d"
+    },
+    {
+      "id": "G-PD-STRUCT-004-NEGATIVE-2",
+      "input_sha256": "c57f462de9cdb86c345c0c373d39e27d0968c1d51870b4e5074b2af5698f63d6",
+      "label_sha256": "39c98255379bf5946281e5439ea0214aca3a96be9ec28c5189ea946e45a9f3db"
+    },
+    {
+      "id": "G-PD-STRUCT-004-NEGATIVE-3",
+      "input_sha256": "9b0e1c0e0f166dc9776b78a612c99b69ebf987f4db0ed6bb3b721e75cbf61a61",
+      "label_sha256": "8ef85fcc215014d3f6e63b6da40bbca2ac3953d59e4805bc504932895631159d"
+    },
+    {
+      "id": "G-PD-STRUCT-004-BOUNDARY_OR_ABSTENTION-1",
+      "input_sha256": "48b468db5924f6f61e52741fd6b0c8709f36de2b27b451813285fce22869d331",
+      "label_sha256": "569320cc54ec4d9b8fbb7c7d4bc18148ced8a896e3213565e3e1c5c7f4850a77"
+    },
+    {
+      "id": "G-PD-STRUCT-004-BOUNDARY_OR_ABSTENTION-2",
+      "input_sha256": "bbacc8bf2014073f332b20b6dad27b3d7f1cbcb4983f6c26a9863ad9545bc30b",
+      "label_sha256": "a2cc7804bb9afe1e67d8178cd663bb9adc55d9f8b91b29696f74edfae642765d"
+    },
+    {
+      "id": "G-PD-STRUCT-004-BOUNDARY_OR_ABSTENTION-3",
+      "input_sha256": "d551288cc2c503797baef9c833047419e49674bf766a8fa7308b61a2387d86ed",
+      "label_sha256": "ce05be953f6c9d159a1b05b22ba4bc04658a5fb9fa41f9882ebb297d0de8ff8a"
+    },
+    {
+      "id": "G-PD-MONEY-001-POSITIVE-1",
+      "input_sha256": "c94755e7f43327404a138442129ae10e81451af7c50b84b64f7e4df9ef8506a5",
+      "label_sha256": "151fa1becb8fa7b8f5326c217a3e262db3f8b3232e4e028ba61a12dbe244506d"
+    },
+    {
+      "id": "G-PD-MONEY-001-POSITIVE-2",
+      "input_sha256": "b74f6f10f2fa45c08ad641e39a267edc884d17c59ae0b67f9142e5c785508746",
+      "label_sha256": "5d18add8e9ab48ef9b01d4dfbee67b5d74cb0633f544fbc07f93525ec9cd9c99"
+    },
+    {
+      "id": "G-PD-MONEY-001-POSITIVE-3",
+      "input_sha256": "d6e0ccdb30e7015894a5ab0cc4fc31d3d0cf9b4aa0dd804c2bf3a8647ef22f83",
+      "label_sha256": "80a5a67f7fcb14712b8817711c481344e2898ed3e851f3e8410597b9a5946f12"
+    },
+    {
+      "id": "G-PD-MONEY-001-NEGATIVE-1",
+      "input_sha256": "591356dfd04cb0e4b6380491262ce53c3b7e3546b6b66a7a88bdb075a52d40aa",
+      "label_sha256": "d1f90c7111b1f8b65752ed446fcab15703e13a9eafdb488bcc2c62ad9e167c20"
+    },
+    {
+      "id": "G-PD-MONEY-001-NEGATIVE-2",
+      "input_sha256": "d7fabbd460f89d261945741ad8fdd17b36d8c2130b253f395aec34529f4ee043",
+      "label_sha256": "91d3a1a0ba3889e0a27cc77177b2e9e1057d2424641bfcd90f825e201de30576"
+    },
+    {
+      "id": "G-PD-MONEY-001-NEGATIVE-3",
+      "input_sha256": "5e017cf8709d71ad09d3991935f087059ec21b43856300258b884ca96e09f9a6",
+      "label_sha256": "7c19487389b70fd3310118d941a75eeaf14a59610dc1ad0dcc49644dc0ebc07c"
+    },
+    {
+      "id": "G-PD-MONEY-001-BOUNDARY_OR_ABSTENTION-1",
+      "input_sha256": "8e2697fa4b661426a46440628a1d63b26473a18f4ed93ebb2c3744d79eabd6c7",
+      "label_sha256": "e0c51bdfd56de813579751394d35b6550a00a994fbc2a99d57fef23145d7d360"
+    },
+    {
+      "id": "G-PD-MONEY-001-BOUNDARY_OR_ABSTENTION-2",
+      "input_sha256": "0be38b9b43a8a5456d49581ca13a6cf057f208b991e8916b30c4318f7f58baa5",
+      "label_sha256": "4aae63eb78837e7daec1b773ccd9418363f96c973fee7ed2745d096e3bf8fafa"
+    },
+    {
+      "id": "G-PD-MONEY-001-BOUNDARY_OR_ABSTENTION-3",
+      "input_sha256": "f9c0057469bdba1a8c93feb01f814e9cba4bb5eae8f9bf5dd42c13b9869f9df7",
+      "label_sha256": "c771267d4e3306a0a91826aa55b488dd7fe8161a7b0262a89b0fd0385987e7d5"
+    }
+  ]
+}

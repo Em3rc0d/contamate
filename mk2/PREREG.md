@@ -30,3 +30,6 @@ MK2-C-RESEARCH-GATE-001 permits research on abstract L1/L2 propositions and isol
 
 ## Revision 3 — technical-only acceptance without accountant participation
 User rejects external accountant review. Under MK2-PRE-D-SCOPE-002, technical pilot structural and synthetic arithmetic checks require independent technical source/label review, not accountant signoff. No normative admission, professional validation, real-record pilot or compliance claim follows. All other technical readiness gates remain. No implementation authorization.
+
+## Revision 4 — isolated prototype authorization
+MK2-D-PROTOTYPE-GATE-001 records user GO to build an isolated synthetic technical prototype with coordinator-sealed cases and separate deterministic oracle. Does not claim independently accepted Gold, relax normative certification or authorize product implementation/integration. Previous gates retained for stronger claims.

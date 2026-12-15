@@ -1,0 +1,20 @@
+{
+  "id": "MK2-D-PROTOTYPE-GATE-001",
+  "date": "2026-12-15",
+  "baseline_commit": "7fdc3b82167a0dfa20e2394e2574beff03682b9f",
+  "user_authority": "User: Dejemos de acumular documentación y pasemos a construir un prototipo verificable bajo un alcance controlado.",
+  "interpretation": "GO for isolated synthetic technical prototype only, as proposed in MK2-PRE-D-003. Independent model review and independently approved Gold are not preconditions for this prototype, but remain absent and are not waived for any stronger certification claim. No accountant participation.",
+  "scope": "Five proposed checks, separate directory, synthetic fixtures only, explicit pair mapping, no automatic reconciliation, no UBL or SUNAT conformance claim. No third-party schemas or archives bundled, no change to source redistribution rights or project license.",
+  "permissions": {
+    "isolated_prototype": true,
+    "product_implementation": false,
+    "production_integration": false,
+    "normative_extraction": false,
+    "normative_certification": false,
+    "commercial": false
+  },
+  "validation": "Coordinator seals 45 synthetic cases with SHA-256 before engine implementation; alternate DOM/Fraction oracle plus explicit boundary labels, separate evaluator, source-level mutation tests. Not independent Gold, not blinded organizationally.",
+  "rights": "Restrict to independently authored code, source identifiers and selected observed cardinalities; no redistribution of third-party originals; legal/notice/license review still open for product/release.",
+  "limits": "Maximum two explicitly paired artifacts, one each side; rejects multi-candidate batches instead of automatic matching or dedup; inline synthetic UTF-8 XML; trusted caller context is assumed not authentication; resource caps partial, no OS-enforced worker or report-budget certification.",
+  "status": "AUTHORIZED_EXPERIMENTAL_PROTOTYPE_ONLY"
+}

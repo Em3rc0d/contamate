@@ -1,0 +1,272 @@
+{
+  "prototype_version": "0.1.0",
+  "certification": "NOT_CERTIFIED",
+  "limitations": [
+    "SYNTHETIC_ONLY",
+    "NOT_CERTIFIED",
+    "SELECTED_CARDINALITIES_ONLY",
+    "NO_SUNAT_OR_ACCOUNTING_COMPLIANCE",
+    "NO_RUNTIME_ISOLATION_CERTIFICATION",
+    "NO_AUTOMATIC_MATCHING"
+  ],
+  "admissions": {
+    "A": {
+      "status": "ADMITTED",
+      "sha256": "9a4b813a1bc75c565dce43660b8490a33234828ce930b21c6294eac9113f5901"
+    },
+    "B": {
+      "status": "ADMITTED",
+      "sha256": "e19d97be0bfd1f15ddd4e835af1df2df50640e1421d7b41d8923b5caae1aae97"
+    }
+  },
+  "findings": [
+    {
+      "rule": "PD-STRUCT-001",
+      "revision": 1,
+      "subject": "A",
+      "context": "[\"SYN-T\",\"2026-02\",\"SYN-C\",\"1.2\"]",
+      "applicability": "APPLIES",
+      "verdict": "PASS",
+      "reason": "COUNT_EXACT",
+      "certification": "NOT_CERTIFIED",
+      "count": 1,
+      "evidence": [
+        {
+          "artifact_sha256": "9a4b813a1bc75c565dce43660b8490a33234828ce930b21c6294eac9113f5901",
+          "locator": "/{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]",
+          "locator_version": "expanded-qname-index-v1",
+          "parser_version": "expat_2.7.3"
+        },
+        {
+          "artifact_sha256": "9a4b813a1bc75c565dce43660b8490a33234828ce930b21c6294eac9113f5901",
+          "locator": "/{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]/{urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}ID[1]",
+          "locator_version": "expanded-qname-index-v1",
+          "parser_version": "expat_2.7.3"
+        }
+      ]
+    },
+    {
+      "rule": "PD-STRUCT-002",
+      "revision": 1,
+      "subject": "A",
+      "context": "[\"SYN-T\",\"2026-02\",\"SYN-C\",\"1.2\"]",
+      "applicability": "APPLIES",
+      "verdict": "PASS",
+      "reason": "COUNT_EXACT",
+      "certification": "NOT_CERTIFIED",
+      "count": 1,
+      "evidence": [
+        {
+          "artifact_sha256": "9a4b813a1bc75c565dce43660b8490a33234828ce930b21c6294eac9113f5901",
+          "locator": "/{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]",
+          "locator_version": "expanded-qname-index-v1",
+          "parser_version": "expat_2.7.3"
+        },
+        {
+          "artifact_sha256": "9a4b813a1bc75c565dce43660b8490a33234828ce930b21c6294eac9113f5901",
+          "locator": "/{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]/{urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}IssueDate[1]",
+          "locator_version": "expanded-qname-index-v1",
+          "parser_version": "expat_2.7.3"
+        }
+      ]
+    },
+    {
+      "rule": "PD-STRUCT-003",
+      "revision": 1,
+      "subject": "A",
+      "context": "[\"SYN-T\",\"2026-02\",\"SYN-C\",\"1.2\"]",
+      "applicability": "APPLIES",
+      "verdict": "PASS",
+      "reason": "COUNT_EXACT",
+      "certification": "NOT_CERTIFIED",
+      "count": 1,
+      "evidence": [
+        {
+          "artifact_sha256": "9a4b813a1bc75c565dce43660b8490a33234828ce930b21c6294eac9113f5901",
+          "locator": "/{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]",
+          "locator_version": "expanded-qname-index-v1",
+          "parser_version": "expat_2.7.3"
+        },
+        {
+          "artifact_sha256": "9a4b813a1bc75c565dce43660b8490a33234828ce930b21c6294eac9113f5901",
+          "locator": "/{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]/{urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2}LegalMonetaryTotal[1]",
+          "locator_version": "expanded-qname-index-v1",
+          "parser_version": "expat_2.7.3"
+        }
+      ]
+    },
+    {
+      "rule": "PD-STRUCT-004",
+      "revision": 1,
+      "subject": "A",
+      "context": "[\"SYN-T\",\"2026-02\",\"SYN-C\",\"1.2\"]",
+      "applicability": "APPLIES",
+      "verdict": "PASS",
+      "reason": "COUNT_EXACT",
+      "certification": "NOT_CERTIFIED",
+      "count": 1,
+      "evidence": [
+        {
+          "artifact_sha256": "9a4b813a1bc75c565dce43660b8490a33234828ce930b21c6294eac9113f5901",
+          "locator": "/{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]/{urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2}LegalMonetaryTotal[1]",
+          "locator_version": "expanded-qname-index-v1",
+          "parser_version": "expat_2.7.3"
+        },
+        {
+          "artifact_sha256": "9a4b813a1bc75c565dce43660b8490a33234828ce930b21c6294eac9113f5901",
+          "locator": "/{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]/{urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2}LegalMonetaryTotal[1]/{urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}PayableAmount[1]",
+          "locator_version": "expanded-qname-index-v1",
+          "parser_version": "expat_2.7.3"
+        }
+      ]
+    },
+    {
+      "rule": "PD-STRUCT-001",
+      "revision": 1,
+      "subject": "B",
+      "context": "[\"SYN-T\",\"2026-02\",\"SYN-C\",\"1.2\"]",
+      "applicability": "APPLIES",
+      "verdict": "PASS",
+      "reason": "COUNT_EXACT",
+      "certification": "NOT_CERTIFIED",
+      "count": 1,
+      "evidence": [
+        {
+          "artifact_sha256": "e19d97be0bfd1f15ddd4e835af1df2df50640e1421d7b41d8923b5caae1aae97",
+          "locator": "/{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]",
+          "locator_version": "expanded-qname-index-v1",
+          "parser_version": "expat_2.7.3"
+        },
+        {
+          "artifact_sha256": "e19d97be0bfd1f15ddd4e835af1df2df50640e1421d7b41d8923b5caae1aae97",
+          "locator": "/{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]/{urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}ID[1]",
+          "locator_version": "expanded-qname-index-v1",
+          "parser_version": "expat_2.7.3"
+        }
+      ]
+    },
+    {
+      "rule": "PD-STRUCT-002",
+      "revision": 1,
+      "subject": "B",
+      "context": "[\"SYN-T\",\"2026-02\",\"SYN-C\",\"1.2\"]",
+      "applicability": "APPLIES",
+      "verdict": "PASS",
+      "reason": "COUNT_EXACT",
+      "certification": "NOT_CERTIFIED",
+      "count": 1,
+      "evidence": [
+        {
+          "artifact_sha256": "e19d97be0bfd1f15ddd4e835af1df2df50640e1421d7b41d8923b5caae1aae97",
+          "locator": "/{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]",
+          "locator_version": "expanded-qname-index-v1",
+          "parser_version": "expat_2.7.3"
+        },
+        {
+          "artifact_sha256": "e19d97be0bfd1f15ddd4e835af1df2df50640e1421d7b41d8923b5caae1aae97",
+          "locator": "/{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]/{urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}IssueDate[1]",
+          "locator_version": "expanded-qname-index-v1",
+          "parser_version": "expat_2.7.3"
+        }
+      ]
+    },
+    {
+      "rule": "PD-STRUCT-003",
+      "revision": 1,
+      "subject": "B",
+      "context": "[\"SYN-T\",\"2026-02\",\"SYN-C\",\"1.2\"]",
+      "applicability": "APPLIES",
+      "verdict": "PASS",
+      "reason": "COUNT_EXACT",
+      "certification": "NOT_CERTIFIED",
+      "count": 1,
+      "evidence": [
+        {
+          "artifact_sha256": "e19d97be0bfd1f15ddd4e835af1df2df50640e1421d7b41d8923b5caae1aae97",
+          "locator": "/{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]",
+          "locator_version": "expanded-qname-index-v1",
+          "parser_version": "expat_2.7.3"
+        },
+        {
+          "artifact_sha256": "e19d97be0bfd1f15ddd4e835af1df2df50640e1421d7b41d8923b5caae1aae97",
+          "locator": "/{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]/{urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2}LegalMonetaryTotal[1]",
+          "locator_version": "expanded-qname-index-v1",
+          "parser_version": "expat_2.7.3"
+        }
+      ]
+    },
+    {
+      "rule": "PD-STRUCT-004",
+      "revision": 1,
+      "subject": "B",
+      "context": "[\"SYN-T\",\"2026-02\",\"SYN-C\",\"1.2\"]",
+      "applicability": "APPLIES",
+      "verdict": "PASS",
+      "reason": "COUNT_EXACT",
+      "certification": "NOT_CERTIFIED",
+      "count": 1,
+      "evidence": [
+        {
+          "artifact_sha256": "e19d97be0bfd1f15ddd4e835af1df2df50640e1421d7b41d8923b5caae1aae97",
+          "locator": "/{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]/{urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2}LegalMonetaryTotal[1]",
+          "locator_version": "expanded-qname-index-v1",
+          "parser_version": "expat_2.7.3"
+        },
+        {
+          "artifact_sha256": "e19d97be0bfd1f15ddd4e835af1df2df50640e1421d7b41d8923b5caae1aae97",
+          "locator": "/{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]/{urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2}LegalMonetaryTotal[1]/{urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}PayableAmount[1]",
+          "locator_version": "expanded-qname-index-v1",
+          "parser_version": "expat_2.7.3"
+        }
+      ]
+    },
+    {
+      "rule": "PD-MONEY-001",
+      "revision": 1,
+      "subject": "PAIR",
+      "context": "[\"SYN-T\",\"2026-02\",\"SYN-C\",\"1.2\"]",
+      "applicability": "APPLIES",
+      "verdict": "FAIL",
+      "reason": "EXACT_DIFFERENT",
+      "certification": "NOT_CERTIFIED",
+      "difference": {
+        "coefficient": "1",
+        "scale": 3
+      },
+      "evidence": [
+        {
+          "artifact_sha256": "9a4b813a1bc75c565dce43660b8490a33234828ce930b21c6294eac9113f5901",
+          "locator": "/{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]/{urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2}LegalMonetaryTotal[1]/{urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}PayableAmount[1]",
+          "locator_version": "expanded-qname-index-v1",
+          "parser_version": "expat_2.7.3"
+        },
+        {
+          "artifact_sha256": "e19d97be0bfd1f15ddd4e835af1df2df50640e1421d7b41d8923b5caae1aae97",
+          "locator": "/{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]/{urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2}LegalMonetaryTotal[1]/{urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}PayableAmount[1]",
+          "locator_version": "expanded-qname-index-v1",
+          "parser_version": "expat_2.7.3"
+        }
+      ],
+      "projection": [
+        {
+          "lexical": "100.001",
+          "currency": "SYN-A",
+          "coefficient": "100001",
+          "scale": 3
+        },
+        {
+          "lexical": "100.00",
+          "currency": "SYN-A",
+          "coefficient": "10000",
+          "scale": 2
+        }
+      ]
+    }
+  ],
+  "aggregate": {
+    "status": "FAIL",
+    "coverage_complete": true,
+    "expected": 9,
+    "findings": 9
+  }
+}

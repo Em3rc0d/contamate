@@ -1,6 +1,6 @@
 {
-  "phase": "MK2-PRE-D",
-  "status": "SOURCE_MAPPING_PASS_TECHNICAL_ACCEPTANCE_GOLD_HOLD",
+  "phase": "MK2-D-PROTOTYPE",
+  "status": "ISOLATED_PROTOTYPE_BUILT_EXPERIMENTAL_VALIDATION_PASS_PRODUCT_HOLD",
   "baseline": "1a3f05f0535920bff3ce2e28f2bac887d21586d7",
   "as_of": "2026-12-15",
   "source_candidates": 13,
@@ -18,12 +18,12 @@
   "tests_executed": 0,
   "implementation_allowed": false,
   "commercial_allowed": false,
-  "next": "EXPLICIT_TECHNICAL_GATE_DECISION",
+  "next": "MK2-D_PROTOTYPE_DEMONSTRATION_AND_BOUNDED_ACCEPTANCE",
   "blockers": [
-    "Exact-package Claude review failed with budget exhaustion; independent acceptance unavailable",
-    "Restricted rights/owner license decision not accepted",
-    "Proposed semantics and adapter revision 1 not accepted; independent Gold not frozen",
-    "Explicit D scope authorization absent; normative and commercial held"
+    "Independent technical acceptance and independent Gold not obtained; prototype exception only",
+    "Source rights/notice and project license decisions remain open for distribution",
+    "Prototype narrower than full adapter; no automatic matching, production authorization/security or resource certification",
+    "No normative certification or real-record integration; explicit separate gate required"
   ],
   "acquisition_counts": {
     "verified": 29,
@@ -135,5 +135,18 @@
   "professional_accounting_validation": false,
   "pre_d_source_declarations_matched": 4,
   "pre_d_review_attempts_failed": 1,
-  "gold_coverage_intents": 45
+  "gold_coverage_intents": 45,
+  "prototype_gate": "MK2-D-PROTOTYPE-GATE-001",
+  "prototype_implementation_allowed": true,
+  "prototype_version": "0.1.0",
+  "prototype_checks_implemented": 5,
+  "prototype_evaluation_cases": 45,
+  "prototype_evaluation_matches": 45,
+  "prototype_evaluation_sealed": true,
+  "prototype_evaluation_sha256": "73c15bd06f51857b297c22ca5ba796b31c91882033a2842390881ab592dd4742",
+  "prototype_adversarial_checks": 24,
+  "prototype_adversarial_matches": 24,
+  "prototype_source_mutants": 13,
+  "prototype_source_mutants_killed": 13,
+  "prototype_cli_demo": "PASS_REPORT_GENERATED_AGGREGATE_FAIL_EXACT_DIFFERENCE"
 }

@@ -1,0 +1,939 @@
+{
+  "status": "PASS",
+  "python": "3.14.2",
+  "evaluation_sha256": "73c15bd06f51857b297c22ca5ba796b31c91882033a2842390881ab592dd4742",
+  "engine_sha256": "f3184e06786625647cf23774a71fc9b6cfbfcf52eab7bd2aa583cb42cfc6722b",
+  "evaluation": {
+    "total": 45,
+    "matched": 45,
+    "per_rule": {
+      "PD-STRUCT-001": {
+        "total": 9,
+        "matched": 9
+      },
+      "PD-STRUCT-002": {
+        "total": 9,
+        "matched": 9
+      },
+      "PD-STRUCT-003": {
+        "total": 9,
+        "matched": 9
+      },
+      "PD-STRUCT-004": {
+        "total": 9,
+        "matched": 9
+      },
+      "PD-MONEY-001": {
+        "total": 9,
+        "matched": 9
+      }
+    },
+    "rows": [
+      {
+        "id": "G-PD-STRUCT-001-POSITIVE-1",
+        "matched": true,
+        "expected": {
+          "applicability": "APPLIES",
+          "count": 1,
+          "reason": "COUNT_EXACT",
+          "verdict": "PASS"
+        },
+        "observed": {
+          "applicability": "APPLIES",
+          "count": 1,
+          "reason": "COUNT_EXACT",
+          "verdict": "PASS"
+        },
+        "admission": "ADMITTED"
+      },
+      {
+        "id": "G-PD-STRUCT-001-POSITIVE-2",
+        "matched": true,
+        "expected": {
+          "applicability": "APPLIES",
+          "count": 1,
+          "reason": "COUNT_EXACT",
+          "verdict": "PASS"
+        },
+        "observed": {
+          "applicability": "APPLIES",
+          "count": 1,
+          "reason": "COUNT_EXACT",
+          "verdict": "PASS"
+        },
+        "admission": "ADMITTED"
+      },
+      {
+        "id": "G-PD-STRUCT-001-POSITIVE-3",
+        "matched": true,
+        "expected": {
+          "applicability": "APPLIES",
+          "count": 1,
+          "reason": "COUNT_EXACT",
+          "verdict": "PASS"
+        },
+        "observed": {
+          "applicability": "APPLIES",
+          "count": 1,
+          "reason": "COUNT_EXACT",
+          "verdict": "PASS"
+        },
+        "admission": "ADMITTED"
+      },
+      {
+        "id": "G-PD-STRUCT-001-NEGATIVE-1",
+        "matched": true,
+        "expected": {
+          "applicability": "APPLIES",
+          "count": 0,
+          "reason": "COUNT_MISMATCH",
+          "verdict": "FAIL"
+        },
+        "observed": {
+          "applicability": "APPLIES",
+          "count": 0,
+          "reason": "COUNT_MISMATCH",
+          "verdict": "FAIL"
+        },
+        "admission": "ADMITTED"
+      },
+      {
+        "id": "G-PD-STRUCT-001-NEGATIVE-2",
+        "matched": true,
+        "expected": {
+          "applicability": "APPLIES",
+          "count": 2,
+          "reason": "COUNT_MISMATCH",
+          "verdict": "FAIL"
+        },
+        "observed": {
+          "applicability": "APPLIES",
+          "count": 2,
+          "reason": "COUNT_MISMATCH",
+          "verdict": "FAIL"
+        },
+        "admission": "ADMITTED"
+      },
+      {
+        "id": "G-PD-STRUCT-001-NEGATIVE-3",
+        "matched": true,
+        "expected": {
+          "applicability": "APPLIES",
+          "count": 0,
+          "reason": "COUNT_MISMATCH",
+          "verdict": "FAIL"
+        },
+        "observed": {
+          "applicability": "APPLIES",
+          "count": 0,
+          "reason": "COUNT_MISMATCH",
+          "verdict": "FAIL"
+        },
+        "admission": "ADMITTED"
+      },
+      {
+        "id": "G-PD-STRUCT-001-BOUNDARY_OR_ABSTENTION-1",
+        "matched": true,
+        "expected": null,
+        "observed": null,
+        "admission": "UNSUPPORTED"
+      },
+      {
+        "id": "G-PD-STRUCT-001-BOUNDARY_OR_ABSTENTION-2",
+        "matched": true,
+        "expected": null,
+        "observed": null,
+        "admission": "UNSUPPORTED"
+      },
+      {
+        "id": "G-PD-STRUCT-001-BOUNDARY_OR_ABSTENTION-3",
+        "matched": true,
+        "expected": null,
+        "observed": null,
+        "admission": "REJECTED"
+      },
+      {
+        "id": "G-PD-STRUCT-002-POSITIVE-1",
+        "matched": true,
+        "expected": {
+          "applicability": "APPLIES",
+          "count": 1,
+          "reason": "COUNT_EXACT",
+          "verdict": "PASS"
+        },
+        "observed": {
+          "applicability": "APPLIES",
+          "count": 1,
+          "reason": "COUNT_EXACT",
+          "verdict": "PASS"
+        },
+        "admission": "ADMITTED"
+      },
+      {
+        "id": "G-PD-STRUCT-002-POSITIVE-2",
+        "matched": true,
+        "expected": {
+          "applicability": "APPLIES",
+          "count": 1,
+          "reason": "COUNT_EXACT",
+          "verdict": "PASS"
+        },
+        "observed": {
+          "applicability": "APPLIES",
+          "count": 1,
+          "reason": "COUNT_EXACT",
+          "verdict": "PASS"
+        },
+        "admission": "ADMITTED"
+      },
+      {
+        "id": "G-PD-STRUCT-002-POSITIVE-3",
+        "matched": true,
+        "expected": {
+          "applicability": "APPLIES",
+          "count": 1,
+          "reason": "COUNT_EXACT",
+          "verdict": "PASS"
+        },
+        "observed": {
+          "applicability": "APPLIES",
+          "count": 1,
+          "reason": "COUNT_EXACT",
+          "verdict": "PASS"
+        },
+        "admission": "ADMITTED"
+      },
+      {
+        "id": "G-PD-STRUCT-002-NEGATIVE-1",
+        "matched": true,
+        "expected": {
+          "applicability": "APPLIES",
+          "count": 0,
+          "reason": "COUNT_MISMATCH",
+          "verdict": "FAIL"
+        },
+        "observed": {
+          "applicability": "APPLIES",
+          "count": 0,
+          "reason": "COUNT_MISMATCH",
+          "verdict": "FAIL"
+        },
+        "admission": "ADMITTED"
+      },
+      {
+        "id": "G-PD-STRUCT-002-NEGATIVE-2",
+        "matched": true,
+        "expected": {
+          "applicability": "APPLIES",
+          "count": 2,
+          "reason": "COUNT_MISMATCH",
+          "verdict": "FAIL"
+        },
+        "observed": {
+          "applicability": "APPLIES",
+          "count": 2,
+          "reason": "COUNT_MISMATCH",
+          "verdict": "FAIL"
+        },
+        "admission": "ADMITTED"
+      },
+      {
+        "id": "G-PD-STRUCT-002-NEGATIVE-3",
+        "matched": true,
+        "expected": {
+          "applicability": "APPLIES",
+          "count": 0,
+          "reason": "COUNT_MISMATCH",
+          "verdict": "FAIL"
+        },
+        "observed": {
+          "applicability": "APPLIES",
+          "count": 0,
+          "reason": "COUNT_MISMATCH",
+          "verdict": "FAIL"
+        },
+        "admission": "ADMITTED"
+      },
+      {
+        "id": "G-PD-STRUCT-002-BOUNDARY_OR_ABSTENTION-1",
+        "matched": true,
+        "expected": null,
+        "observed": null,
+        "admission": "UNSUPPORTED"
+      },
+      {
+        "id": "G-PD-STRUCT-002-BOUNDARY_OR_ABSTENTION-2",
+        "matched": true,
+        "expected": null,
+        "observed": null,
+        "admission": "UNSUPPORTED"
+      },
+      {
+        "id": "G-PD-STRUCT-002-BOUNDARY_OR_ABSTENTION-3",
+        "matched": true,
+        "expected": null,
+        "observed": null,
+        "admission": "REJECTED"
+      },
+      {
+        "id": "G-PD-STRUCT-003-POSITIVE-1",
+        "matched": true,
+        "expected": {
+          "applicability": "APPLIES",
+          "count": 1,
+          "reason": "COUNT_EXACT",
+          "verdict": "PASS"
+        },
+        "observed": {
+          "applicability": "APPLIES",
+          "count": 1,
+          "reason": "COUNT_EXACT",
+          "verdict": "PASS"
+        },
+        "admission": "ADMITTED"
+      },
+      {
+        "id": "G-PD-STRUCT-003-POSITIVE-2",
+        "matched": true,
+        "expected": {
+          "applicability": "APPLIES",
+          "count": 1,
+          "reason": "COUNT_EXACT",
+          "verdict": "PASS"
+        },
+        "observed": {
+          "applicability": "APPLIES",
+          "count": 1,
+          "reason": "COUNT_EXACT",
+          "verdict": "PASS"
+        },
+        "admission": "ADMITTED"
+      },
+      {
+        "id": "G-PD-STRUCT-003-POSITIVE-3",
+        "matched": true,
+        "expected": {
+          "applicability": "APPLIES",
+          "count": 1,
+          "reason": "COUNT_EXACT",
+          "verdict": "PASS"
+        },
+        "observed": {
+          "applicability": "APPLIES",
+          "count": 1,
+          "reason": "COUNT_EXACT",
+          "verdict": "PASS"
+        },
+        "admission": "ADMITTED"
+      },
+      {
+        "id": "G-PD-STRUCT-003-NEGATIVE-1",
+        "matched": true,
+        "expected": {
+          "applicability": "APPLIES",
+          "count": 0,
+          "reason": "COUNT_MISMATCH",
+          "verdict": "FAIL"
+        },
+        "observed": {
+          "applicability": "APPLIES",
+          "count": 0,
+          "reason": "COUNT_MISMATCH",
+          "verdict": "FAIL"
+        },
+        "admission": "ADMITTED"
+      },
+      {
+        "id": "G-PD-STRUCT-003-NEGATIVE-2",
+        "matched": true,
+        "expected": {
+          "applicability": "APPLIES",
+          "count": 2,
+          "reason": "COUNT_MISMATCH",
+          "verdict": "FAIL"
+        },
+        "observed": {
+          "applicability": "APPLIES",
+          "count": 2,
+          "reason": "COUNT_MISMATCH",
+          "verdict": "FAIL"
+        },
+        "admission": "ADMITTED"
+      },
+      {
+        "id": "G-PD-STRUCT-003-NEGATIVE-3",
+        "matched": true,
+        "expected": {
+          "applicability": "APPLIES",
+          "count": 0,
+          "reason": "COUNT_MISMATCH",
+          "verdict": "FAIL"
+        },
+        "observed": {
+          "applicability": "APPLIES",
+          "count": 0,
+          "reason": "COUNT_MISMATCH",
+          "verdict": "FAIL"
+        },
+        "admission": "ADMITTED"
+      },
+      {
+        "id": "G-PD-STRUCT-003-BOUNDARY_OR_ABSTENTION-1",
+        "matched": true,
+        "expected": null,
+        "observed": null,
+        "admission": "UNSUPPORTED"
+      },
+      {
+        "id": "G-PD-STRUCT-003-BOUNDARY_OR_ABSTENTION-2",
+        "matched": true,
+        "expected": null,
+        "observed": null,
+        "admission": "UNSUPPORTED"
+      },
+      {
+        "id": "G-PD-STRUCT-003-BOUNDARY_OR_ABSTENTION-3",
+        "matched": true,
+        "expected": null,
+        "observed": null,
+        "admission": "REJECTED"
+      },
+      {
+        "id": "G-PD-STRUCT-004-POSITIVE-1",
+        "matched": true,
+        "expected": {
+          "applicability": "APPLIES",
+          "count": 1,
+          "reason": "COUNT_EXACT",
+          "verdict": "PASS"
+        },
+        "observed": {
+          "applicability": "APPLIES",
+          "count": 1,
+          "reason": "COUNT_EXACT",
+          "verdict": "PASS"
+        },
+        "admission": "ADMITTED"
+      },
+      {
+        "id": "G-PD-STRUCT-004-POSITIVE-2",
+        "matched": true,
+        "expected": {
+          "applicability": "APPLIES",
+          "count": 1,
+          "reason": "COUNT_EXACT",
+          "verdict": "PASS"
+        },
+        "observed": {
+          "applicability": "APPLIES",
+          "count": 1,
+          "reason": "COUNT_EXACT",
+          "verdict": "PASS"
+        },
+        "admission": "ADMITTED"
+      },
+      {
+        "id": "G-PD-STRUCT-004-POSITIVE-3",
+        "matched": true,
+        "expected": {
+          "applicability": "APPLIES",
+          "count": 1,
+          "reason": "COUNT_EXACT",
+          "verdict": "PASS"
+        },
+        "observed": {
+          "applicability": "APPLIES",
+          "count": 1,
+          "reason": "COUNT_EXACT",
+          "verdict": "PASS"
+        },
+        "admission": "ADMITTED"
+      },
+      {
+        "id": "G-PD-STRUCT-004-NEGATIVE-1",
+        "matched": true,
+        "expected": {
+          "applicability": "APPLIES",
+          "count": 0,
+          "reason": "COUNT_MISMATCH",
+          "verdict": "FAIL"
+        },
+        "observed": {
+          "applicability": "APPLIES",
+          "count": 0,
+          "reason": "COUNT_MISMATCH",
+          "verdict": "FAIL"
+        },
+        "admission": "ADMITTED"
+      },
+      {
+        "id": "G-PD-STRUCT-004-NEGATIVE-2",
+        "matched": true,
+        "expected": {
+          "applicability": "APPLIES",
+          "count": 2,
+          "reason": "COUNT_MISMATCH",
+          "verdict": "FAIL"
+        },
+        "observed": {
+          "applicability": "APPLIES",
+          "count": 2,
+          "reason": "COUNT_MISMATCH",
+          "verdict": "FAIL"
+        },
+        "admission": "ADMITTED"
+      },
+      {
+        "id": "G-PD-STRUCT-004-NEGATIVE-3",
+        "matched": true,
+        "expected": {
+          "applicability": "APPLIES",
+          "count": 0,
+          "reason": "COUNT_MISMATCH",
+          "verdict": "FAIL"
+        },
+        "observed": {
+          "applicability": "APPLIES",
+          "count": 0,
+          "reason": "COUNT_MISMATCH",
+          "verdict": "FAIL"
+        },
+        "admission": "ADMITTED"
+      },
+      {
+        "id": "G-PD-STRUCT-004-BOUNDARY_OR_ABSTENTION-1",
+        "matched": true,
+        "expected": {
+          "applicability": "DOES_NOT_APPLY",
+          "reason": "PARENT_ABSENT",
+          "verdict": "NOT_APPLICABLE"
+        },
+        "observed": {
+          "applicability": "DOES_NOT_APPLY",
+          "reason": "PARENT_ABSENT",
+          "verdict": "NOT_APPLICABLE"
+        },
+        "admission": "ADMITTED"
+      },
+      {
+        "id": "G-PD-STRUCT-004-BOUNDARY_OR_ABSTENTION-2",
+        "matched": true,
+        "expected": {
+          "applicability": "UNDETERMINED",
+          "reason": "PARENT_AMBIGUOUS",
+          "verdict": "UNKNOWN"
+        },
+        "observed": {
+          "applicability": "UNDETERMINED",
+          "reason": "PARENT_AMBIGUOUS",
+          "verdict": "UNKNOWN"
+        },
+        "admission": "ADMITTED"
+      },
+      {
+        "id": "G-PD-STRUCT-004-BOUNDARY_OR_ABSTENTION-3",
+        "matched": true,
+        "expected": null,
+        "observed": null,
+        "admission": "UNSUPPORTED"
+      },
+      {
+        "id": "G-PD-MONEY-001-POSITIVE-1",
+        "matched": true,
+        "expected": {
+          "applicability": "APPLIES",
+          "difference": {
+            "coefficient": "0",
+            "scale": 4
+          },
+          "reason": "EXACT_EQUAL",
+          "verdict": "PASS"
+        },
+        "observed": {
+          "applicability": "APPLIES",
+          "difference": {
+            "coefficient": "0",
+            "scale": 4
+          },
+          "reason": "EXACT_EQUAL",
+          "verdict": "PASS"
+        },
+        "admission": "ADMITTED"
+      },
+      {
+        "id": "G-PD-MONEY-001-POSITIVE-2",
+        "matched": true,
+        "expected": {
+          "applicability": "APPLIES",
+          "difference": {
+            "coefficient": "0",
+            "scale": 3
+          },
+          "reason": "EXACT_EQUAL",
+          "verdict": "PASS"
+        },
+        "observed": {
+          "applicability": "APPLIES",
+          "difference": {
+            "coefficient": "0",
+            "scale": 3
+          },
+          "reason": "EXACT_EQUAL",
+          "verdict": "PASS"
+        },
+        "admission": "ADMITTED"
+      },
+      {
+        "id": "G-PD-MONEY-001-POSITIVE-3",
+        "matched": true,
+        "expected": {
+          "applicability": "APPLIES",
+          "difference": {
+            "coefficient": "0",
+            "scale": 18
+          },
+          "reason": "EXACT_EQUAL",
+          "verdict": "PASS"
+        },
+        "observed": {
+          "applicability": "APPLIES",
+          "difference": {
+            "coefficient": "0",
+            "scale": 18
+          },
+          "reason": "EXACT_EQUAL",
+          "verdict": "PASS"
+        },
+        "admission": "ADMITTED"
+      },
+      {
+        "id": "G-PD-MONEY-001-NEGATIVE-1",
+        "matched": true,
+        "expected": {
+          "applicability": "APPLIES",
+          "difference": {
+            "coefficient": "1",
+            "scale": 18
+          },
+          "reason": "EXACT_DIFFERENT",
+          "verdict": "FAIL"
+        },
+        "observed": {
+          "applicability": "APPLIES",
+          "difference": {
+            "coefficient": "1",
+            "scale": 18
+          },
+          "reason": "EXACT_DIFFERENT",
+          "verdict": "FAIL"
+        },
+        "admission": "ADMITTED"
+      },
+      {
+        "id": "G-PD-MONEY-001-NEGATIVE-2",
+        "matched": true,
+        "expected": {
+          "applicability": "APPLIES",
+          "difference": {
+            "coefficient": "1",
+            "scale": 0
+          },
+          "reason": "EXACT_DIFFERENT",
+          "verdict": "FAIL"
+        },
+        "observed": {
+          "applicability": "APPLIES",
+          "difference": {
+            "coefficient": "1",
+            "scale": 0
+          },
+          "reason": "EXACT_DIFFERENT",
+          "verdict": "FAIL"
+        },
+        "admission": "ADMITTED"
+      },
+      {
+        "id": "G-PD-MONEY-001-NEGATIVE-3",
+        "matched": true,
+        "expected": {
+          "applicability": "APPLIES",
+          "reason": "VALUE_INVALID",
+          "verdict": "FAIL"
+        },
+        "observed": {
+          "applicability": "APPLIES",
+          "reason": "VALUE_INVALID",
+          "verdict": "FAIL"
+        },
+        "admission": "ADMITTED"
+      },
+      {
+        "id": "G-PD-MONEY-001-BOUNDARY_OR_ABSTENTION-1",
+        "matched": true,
+        "expected": {
+          "applicability": "APPLIES",
+          "reason": "METADATA_MISSING",
+          "verdict": "UNKNOWN"
+        },
+        "observed": {
+          "applicability": "APPLIES",
+          "reason": "METADATA_MISSING",
+          "verdict": "UNKNOWN"
+        },
+        "admission": "ADMITTED"
+      },
+      {
+        "id": "G-PD-MONEY-001-BOUNDARY_OR_ABSTENTION-2",
+        "matched": true,
+        "expected": {
+          "applicability": "APPLIES",
+          "reason": "METADATA_CONFLICT",
+          "verdict": "REQUIRES_REVIEW"
+        },
+        "observed": {
+          "applicability": "APPLIES",
+          "reason": "METADATA_CONFLICT",
+          "verdict": "REQUIRES_REVIEW"
+        },
+        "admission": "ADMITTED"
+      },
+      {
+        "id": "G-PD-MONEY-001-BOUNDARY_OR_ABSTENTION-3",
+        "matched": true,
+        "expected": {
+          "applicability": "APPLIES",
+          "reason": "METADATA_INCOMPATIBLE",
+          "verdict": "UNSUPPORTED"
+        },
+        "observed": {
+          "applicability": "APPLIES",
+          "reason": "METADATA_INCOMPATIBLE",
+          "verdict": "UNSUPPORTED"
+        },
+        "admission": "ADMITTED"
+      }
+    ]
+  },
+  "adversarial": {
+    "total": 24,
+    "matched": 24,
+    "rows": [
+      {
+        "id": "dtd",
+        "matched": true
+      },
+      {
+        "id": "external",
+        "matched": true
+      },
+      {
+        "id": "xinclude",
+        "matched": true
+      },
+      {
+        "id": "depth",
+        "matched": true
+      },
+      {
+        "id": "oversize",
+        "matched": true
+      },
+      {
+        "id": "non_utf8_declaration",
+        "matched": true
+      },
+      {
+        "id": "duplicate_version",
+        "matched": true
+      },
+      {
+        "id": "wrong_root",
+        "matched": true
+      },
+      {
+        "id": "hash_mismatch",
+        "matched": true
+      },
+      {
+        "id": "tenant_mismatch",
+        "matched": true
+      },
+      {
+        "id": "context_mismatch",
+        "matched": true
+      },
+      {
+        "id": "pin_mismatch",
+        "matched": true
+      },
+      {
+        "id": "ambiguous_side",
+        "matched": true
+      },
+      {
+        "id": "absent_counterpart",
+        "matched": true
+      },
+      {
+        "id": "absent_mapping",
+        "matched": true
+      },
+      {
+        "id": "header_currency_no_fallback",
+        "matched": true
+      },
+      {
+        "id": "complex_scalar",
+        "matched": true
+      },
+      {
+        "id": "scale_cap",
+        "matched": true
+      },
+      {
+        "id": "empty_expected",
+        "matched": true
+      },
+      {
+        "id": "stale_revision",
+        "matched": true
+      },
+      {
+        "id": "duplicate_findings",
+        "matched": true
+      },
+      {
+        "id": "configured_fail_with_missing",
+        "matched": true
+      },
+      {
+        "id": "configured_fail_with_unknown",
+        "matched": true
+      },
+      {
+        "id": "unexpected_fail",
+        "matched": true
+      }
+    ]
+  },
+  "mutations": {
+    "total": 13,
+    "killed": 13,
+    "rows": [
+      {
+        "id": "local_name_only",
+        "status": "KILLED",
+        "witnesses": [
+          "G-PD-STRUCT-001-NEGATIVE-3",
+          "G-PD-STRUCT-002-NEGATIVE-3",
+          "G-PD-STRUCT-003-NEGATIVE-3",
+          "G-PD-STRUCT-004-NEGATIVE-3"
+        ]
+      },
+      {
+        "id": "missing_count_pass",
+        "status": "KILLED",
+        "witnesses": [
+          "G-PD-STRUCT-001-NEGATIVE-1",
+          "G-PD-STRUCT-001-NEGATIVE-3",
+          "G-PD-STRUCT-002-NEGATIVE-1",
+          "G-PD-STRUCT-002-NEGATIVE-3",
+          "G-PD-STRUCT-003-NEGATIVE-1",
+          "G-PD-STRUCT-003-NEGATIVE-3",
+          "G-PD-STRUCT-004-NEGATIVE-1",
+          "G-PD-STRUCT-004-NEGATIVE-3"
+        ]
+      },
+      {
+        "id": "duplicate_count_pass",
+        "status": "KILLED",
+        "witnesses": [
+          "G-PD-STRUCT-001-NEGATIVE-2",
+          "G-PD-STRUCT-002-NEGATIVE-2",
+          "G-PD-STRUCT-003-NEGATIVE-2",
+          "G-PD-STRUCT-004-NEGATIVE-2"
+        ]
+      },
+      {
+        "id": "absent_parent_pass",
+        "status": "KILLED",
+        "witnesses": [
+          "G-PD-STRUCT-004-BOUNDARY_OR_ABSTENTION-1"
+        ]
+      },
+      {
+        "id": "currency_fallback",
+        "status": "KILLED",
+        "witnesses": [
+          "G-PD-MONEY-001-BOUNDARY_OR_ABSTENTION-1",
+          "header_currency_no_fallback"
+        ]
+      },
+      {
+        "id": "rounding",
+        "status": "KILLED",
+        "witnesses": [
+          "G-PD-MONEY-001-NEGATIVE-1"
+        ]
+      },
+      {
+        "id": "float_coercion",
+        "status": "KILLED",
+        "witnesses": [
+          "G-PD-MONEY-001-NEGATIVE-1",
+          "G-PD-MONEY-001-NEGATIVE-2"
+        ]
+      },
+      {
+        "id": "scale_alignment",
+        "status": "KILLED",
+        "witnesses": [
+          "G-PD-MONEY-001-POSITIVE-1",
+          "G-PD-MONEY-001-NEGATIVE-1"
+        ]
+      },
+      {
+        "id": "cross_scope",
+        "status": "KILLED",
+        "witnesses": [
+          "tenant_mismatch",
+          "context_mismatch"
+        ]
+      },
+      {
+        "id": "ambiguous_side",
+        "status": "KILLED",
+        "witnesses": [
+          "ambiguous_side"
+        ]
+      },
+      {
+        "id": "empty_config_pass",
+        "status": "KILLED",
+        "witnesses": [
+          "empty_expected"
+        ]
+      },
+      {
+        "id": "stale_expected",
+        "status": "KILLED",
+        "witnesses": [
+          "stale_revision"
+        ]
+      },
+      {
+        "id": "mask_failure",
+        "status": "KILLED",
+        "witnesses": [
+          "configured_fail_with_missing",
+          "configured_fail_with_unknown"
+        ]
+      }
+    ]
+  },
+  "limitations": [
+    "Coordinator-generated sealed cases, not independent Gold; DOM and Fraction oracle for selected labels.",
+    "Mutations of isolated prototype source only, no production security or full UBL validation.",
+    "No professional/normative certification, real data or production integration."
+  ]
+}
