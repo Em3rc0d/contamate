@@ -1,6 +1,6 @@
 {
-  "phase": "MK2-A-R3",
-  "status": "TECHNICAL_RESEARCH_SCOPE_FROZEN_NORMATIVE_HOLD",
+  "phase": "MK2-B-TECH",
+  "status": "COORDINATOR_EXTRACTION_COMPLETE_INDEPENDENT_REVIEW_OPEN",
   "baseline": "1a3f05f0535920bff3ce2e28f2bac887d21586d7",
   "as_of": "2026-12-15",
   "source_candidates": 13,
@@ -18,13 +18,13 @@
   "tests_executed": 0,
   "implementation_allowed": false,
   "commercial_allowed": false,
-  "next": "MK2-B-TECH",
+  "next": "MK2-B-TECH-REVIEW",
   "blockers": [
-    "SUNAT XSD/XSL HTTP 403; no equivalence proven",
-    "remaining portal snapshots and primary publication unavailable; PVSIRE deferred",
-    "normative temporal/amendment and rights closure; historical period not frozen",
-    "source-specific rights and independent/professional review",
-    "schema compilation, gold corpus and architecture approval",
+    "independent reviewers not yet accepted; Claude dispatched via public sources, Gemini unavailable",
+    "candidate ontology and extraction not independently reconciled",
+    "source-specific redistribution rights",
+    "schema compilation and frozen gold corpus",
+    "SUNAT-specific XSD/XSL unavailable; normative temporal closure open",
     "existing MK0/MK1 acceptance"
   ],
   "acquisition_counts": {
@@ -34,5 +34,8 @@
   },
   "technical_pilot": "MK2-PILOT-TECH-001",
   "technical_research_allowed": true,
-  "normative_extraction_allowed": false
+  "normative_extraction_allowed": false,
+  "technical_extraction_observations": 31,
+  "technical_candidate_assertions": 40,
+  "technical_ontology": "DRAFT"
 }

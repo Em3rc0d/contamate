@@ -1,3 +1,6 @@
 # MK2-B-TECH — independent extraction handoff (prepared, not dispatched)
 
 Consume PILOT_SCOPE.json, pinned DOC-038 and dependency manifest. Two independent reviewers propose a minimal generic Invoice ontology, exact source locators, conditions, candidate assertions, counterexamples and unknowns. Distinguish schema constraints, synthetic comparison definitions and arithmetic invariants. No SUNAT normative assertions, gold labels, implementation or external transmission without rights/authorization. Preserve blind outputs. No independent reviewer executed yet.
+
+## Dispatch record
+Claude Code fresh restricted session invoked using public official URLs and WebFetch only; no coordinator extraction, prior conclusions or private source bytes supplied. Result pending at coordinator publication. Gemini not available. Both independent review and reconciliation remain open.

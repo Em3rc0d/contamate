@@ -1,5 +1,5 @@
 # MK2 — Peruvian Accounting Knowledge & Formal Verification
 
-Status: MK2-A-R3 TECHNICAL RESEARCH SCOPE FROZEN / NORMATIVE HOLD / IMPLEMENTATION HOLD / COMMERCIAL HOLD.
+Status: MK2-B-TECH coordinator extraction complete / independent review open / normative HOLD / implementation HOLD / commercial HOLD.
 
-29/38 references acquired; zero certified rules. See [R3 report](mining-site/A-R3-REPORT.md), [pilot scope](PILOT_SCOPE.json), [manifest](mining-site/document-manifest.json), [preregistration](PREREG.md), [state](STATE.json), [plan](plan/README.md). Next: bounded MK2-B-TECH; normative recovery open. Originals held locally; no runtime changes.
+29/38 references acquired; 31 selected schema cardinality observations; zero certified rules. See [coordinator report](quarries/B-TECH-COORDINATOR.md), [technical ontology](design/TECHNICAL_ONTOLOGY.md), [candidate assertions](quarries/tech-candidate-assertions.json), [pilot scope](PILOT_SCOPE.json), [state](STATE.json). Original bytes private; no runtime changes.

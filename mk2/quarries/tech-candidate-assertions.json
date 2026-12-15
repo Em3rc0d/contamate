@@ -1,0 +1,881 @@
+{
+  "scope": "MK2-PILOT-TECH-001",
+  "status": "NOT_CERTIFIED",
+  "count": 40,
+  "assertions": [
+    {
+      "id": "TECH-XSD-001",
+      "kind": "SCHEMA_DECLARATION",
+      "level": "L1",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/maindoc/UBL-Invoice-2.1.xsd",
+        "sha256": "40fae8cb436f3a9506d7acce65ba162caef3b0bed4d5cbc0992b2153ded4edf4",
+        "locator": "xs:schema/xs:complexType[@name='InvoiceType']/xs:sequence/xs:element[@ref='cbc:UBLVersionID']"
+      },
+      "parent_type": "InvoiceType",
+      "child_ref": "cbc:UBLVersionID",
+      "cardinality": {
+        "min": 0,
+        "max": 1
+      },
+      "sequence_index": 2,
+      "conditions": [
+        "parent is present and has declared type",
+        "count direct children by expanded QName, not local-name alone"
+      ],
+      "counterexample": "Duplicate optional occurrence; selected declaration violated",
+      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+    },
+    {
+      "id": "TECH-XSD-002",
+      "kind": "SCHEMA_DECLARATION",
+      "level": "L1",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/maindoc/UBL-Invoice-2.1.xsd",
+        "sha256": "40fae8cb436f3a9506d7acce65ba162caef3b0bed4d5cbc0992b2153ded4edf4",
+        "locator": "xs:schema/xs:complexType[@name='InvoiceType']/xs:sequence/xs:element[@ref='cbc:ID']"
+      },
+      "parent_type": "InvoiceType",
+      "child_ref": "cbc:ID",
+      "cardinality": {
+        "min": 1,
+        "max": 1
+      },
+      "sequence_index": 6,
+      "conditions": [
+        "parent is present and has declared type",
+        "count direct children by expanded QName, not local-name alone"
+      ],
+      "counterexample": "Remove required occurrence; selected declaration violated",
+      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+    },
+    {
+      "id": "TECH-XSD-003",
+      "kind": "SCHEMA_DECLARATION",
+      "level": "L1",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/maindoc/UBL-Invoice-2.1.xsd",
+        "sha256": "40fae8cb436f3a9506d7acce65ba162caef3b0bed4d5cbc0992b2153ded4edf4",
+        "locator": "xs:schema/xs:complexType[@name='InvoiceType']/xs:sequence/xs:element[@ref='cbc:IssueDate']"
+      },
+      "parent_type": "InvoiceType",
+      "child_ref": "cbc:IssueDate",
+      "cardinality": {
+        "min": 1,
+        "max": 1
+      },
+      "sequence_index": 9,
+      "conditions": [
+        "parent is present and has declared type",
+        "count direct children by expanded QName, not local-name alone"
+      ],
+      "counterexample": "Remove required occurrence; selected declaration violated",
+      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+    },
+    {
+      "id": "TECH-XSD-004",
+      "kind": "SCHEMA_DECLARATION",
+      "level": "L1",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/maindoc/UBL-Invoice-2.1.xsd",
+        "sha256": "40fae8cb436f3a9506d7acce65ba162caef3b0bed4d5cbc0992b2153ded4edf4",
+        "locator": "xs:schema/xs:complexType[@name='InvoiceType']/xs:sequence/xs:element[@ref='cbc:InvoiceTypeCode']"
+      },
+      "parent_type": "InvoiceType",
+      "child_ref": "cbc:InvoiceTypeCode",
+      "cardinality": {
+        "min": 0,
+        "max": 1
+      },
+      "sequence_index": 12,
+      "conditions": [
+        "parent is present and has declared type",
+        "count direct children by expanded QName, not local-name alone"
+      ],
+      "counterexample": "Duplicate optional occurrence; selected declaration violated",
+      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+    },
+    {
+      "id": "TECH-XSD-005",
+      "kind": "SCHEMA_DECLARATION",
+      "level": "L1",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/maindoc/UBL-Invoice-2.1.xsd",
+        "sha256": "40fae8cb436f3a9506d7acce65ba162caef3b0bed4d5cbc0992b2153ded4edf4",
+        "locator": "xs:schema/xs:complexType[@name='InvoiceType']/xs:sequence/xs:element[@ref='cbc:DocumentCurrencyCode']"
+      },
+      "parent_type": "InvoiceType",
+      "child_ref": "cbc:DocumentCurrencyCode",
+      "cardinality": {
+        "min": 0,
+        "max": 1
+      },
+      "sequence_index": 15,
+      "conditions": [
+        "parent is present and has declared type",
+        "count direct children by expanded QName, not local-name alone"
+      ],
+      "counterexample": "Duplicate optional occurrence; selected declaration violated",
+      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+    },
+    {
+      "id": "TECH-XSD-006",
+      "kind": "SCHEMA_DECLARATION",
+      "level": "L1",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/maindoc/UBL-Invoice-2.1.xsd",
+        "sha256": "40fae8cb436f3a9506d7acce65ba162caef3b0bed4d5cbc0992b2153ded4edf4",
+        "locator": "xs:schema/xs:complexType[@name='InvoiceType']/xs:sequence/xs:element[@ref='cac:AccountingSupplierParty']"
+      },
+      "parent_type": "InvoiceType",
+      "child_ref": "cac:AccountingSupplierParty",
+      "cardinality": {
+        "min": 1,
+        "max": 1
+      },
+      "sequence_index": 35,
+      "conditions": [
+        "parent is present and has declared type",
+        "count direct children by expanded QName, not local-name alone"
+      ],
+      "counterexample": "Remove required occurrence; selected declaration violated",
+      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+    },
+    {
+      "id": "TECH-XSD-007",
+      "kind": "SCHEMA_DECLARATION",
+      "level": "L1",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/maindoc/UBL-Invoice-2.1.xsd",
+        "sha256": "40fae8cb436f3a9506d7acce65ba162caef3b0bed4d5cbc0992b2153ded4edf4",
+        "locator": "xs:schema/xs:complexType[@name='InvoiceType']/xs:sequence/xs:element[@ref='cac:AccountingCustomerParty']"
+      },
+      "parent_type": "InvoiceType",
+      "child_ref": "cac:AccountingCustomerParty",
+      "cardinality": {
+        "min": 1,
+        "max": 1
+      },
+      "sequence_index": 36,
+      "conditions": [
+        "parent is present and has declared type",
+        "count direct children by expanded QName, not local-name alone"
+      ],
+      "counterexample": "Remove required occurrence; selected declaration violated",
+      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+    },
+    {
+      "id": "TECH-XSD-008",
+      "kind": "SCHEMA_DECLARATION",
+      "level": "L1",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/maindoc/UBL-Invoice-2.1.xsd",
+        "sha256": "40fae8cb436f3a9506d7acce65ba162caef3b0bed4d5cbc0992b2153ded4edf4",
+        "locator": "xs:schema/xs:complexType[@name='InvoiceType']/xs:sequence/xs:element[@ref='cac:TaxTotal']"
+      },
+      "parent_type": "InvoiceType",
+      "child_ref": "cac:TaxTotal",
+      "cardinality": {
+        "min": 0,
+        "max": null
+      },
+      "sequence_index": 51,
+      "conditions": [
+        "parent is present and has declared type",
+        "count direct children by expanded QName, not local-name alone"
+      ],
+      "counterexample": "Absence is allowed by this selected declaration; must not infer zero or validity of whole instance",
+      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+    },
+    {
+      "id": "TECH-XSD-009",
+      "kind": "SCHEMA_DECLARATION",
+      "level": "L1",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/maindoc/UBL-Invoice-2.1.xsd",
+        "sha256": "40fae8cb436f3a9506d7acce65ba162caef3b0bed4d5cbc0992b2153ded4edf4",
+        "locator": "xs:schema/xs:complexType[@name='InvoiceType']/xs:sequence/xs:element[@ref='cac:LegalMonetaryTotal']"
+      },
+      "parent_type": "InvoiceType",
+      "child_ref": "cac:LegalMonetaryTotal",
+      "cardinality": {
+        "min": 1,
+        "max": 1
+      },
+      "sequence_index": 53,
+      "conditions": [
+        "parent is present and has declared type",
+        "count direct children by expanded QName, not local-name alone"
+      ],
+      "counterexample": "Remove required occurrence; selected declaration violated",
+      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+    },
+    {
+      "id": "TECH-XSD-010",
+      "kind": "SCHEMA_DECLARATION",
+      "level": "L1",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/maindoc/UBL-Invoice-2.1.xsd",
+        "sha256": "40fae8cb436f3a9506d7acce65ba162caef3b0bed4d5cbc0992b2153ded4edf4",
+        "locator": "xs:schema/xs:complexType[@name='InvoiceType']/xs:sequence/xs:element[@ref='cac:InvoiceLine']"
+      },
+      "parent_type": "InvoiceType",
+      "child_ref": "cac:InvoiceLine",
+      "cardinality": {
+        "min": 1,
+        "max": null
+      },
+      "sequence_index": 54,
+      "conditions": [
+        "parent is present and has declared type",
+        "count direct children by expanded QName, not local-name alone"
+      ],
+      "counterexample": "Remove required occurrence; selected declaration violated",
+      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+    },
+    {
+      "id": "TECH-XSD-011",
+      "kind": "SCHEMA_DECLARATION",
+      "level": "L1",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+        "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+        "locator": "xs:schema/xs:complexType[@name='CustomerPartyType']/xs:sequence/xs:element[@ref='cac:Party']"
+      },
+      "parent_type": "CustomerPartyType",
+      "child_ref": "cac:Party",
+      "cardinality": {
+        "min": 0,
+        "max": 1
+      },
+      "sequence_index": 4,
+      "conditions": [
+        "parent is present and has declared type",
+        "count direct children by expanded QName, not local-name alone"
+      ],
+      "counterexample": "Duplicate optional occurrence; selected declaration violated",
+      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+    },
+    {
+      "id": "TECH-XSD-012",
+      "kind": "SCHEMA_DECLARATION",
+      "level": "L1",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+        "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+        "locator": "xs:schema/xs:complexType[@name='InvoiceLineType']/xs:sequence/xs:element[@ref='cbc:ID']"
+      },
+      "parent_type": "InvoiceLineType",
+      "child_ref": "cbc:ID",
+      "cardinality": {
+        "min": 1,
+        "max": 1
+      },
+      "sequence_index": 1,
+      "conditions": [
+        "parent is present and has declared type",
+        "count direct children by expanded QName, not local-name alone"
+      ],
+      "counterexample": "Remove required occurrence; selected declaration violated",
+      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+    },
+    {
+      "id": "TECH-XSD-013",
+      "kind": "SCHEMA_DECLARATION",
+      "level": "L1",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+        "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+        "locator": "xs:schema/xs:complexType[@name='InvoiceLineType']/xs:sequence/xs:element[@ref='cbc:InvoicedQuantity']"
+      },
+      "parent_type": "InvoiceLineType",
+      "child_ref": "cbc:InvoicedQuantity",
+      "cardinality": {
+        "min": 0,
+        "max": 1
+      },
+      "sequence_index": 4,
+      "conditions": [
+        "parent is present and has declared type",
+        "count direct children by expanded QName, not local-name alone"
+      ],
+      "counterexample": "Duplicate optional occurrence; selected declaration violated",
+      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+    },
+    {
+      "id": "TECH-XSD-014",
+      "kind": "SCHEMA_DECLARATION",
+      "level": "L1",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+        "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+        "locator": "xs:schema/xs:complexType[@name='InvoiceLineType']/xs:sequence/xs:element[@ref='cbc:LineExtensionAmount']"
+      },
+      "parent_type": "InvoiceLineType",
+      "child_ref": "cbc:LineExtensionAmount",
+      "cardinality": {
+        "min": 1,
+        "max": 1
+      },
+      "sequence_index": 5,
+      "conditions": [
+        "parent is present and has declared type",
+        "count direct children by expanded QName, not local-name alone"
+      ],
+      "counterexample": "Remove required occurrence; selected declaration violated",
+      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+    },
+    {
+      "id": "TECH-XSD-015",
+      "kind": "SCHEMA_DECLARATION",
+      "level": "L1",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+        "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+        "locator": "xs:schema/xs:complexType[@name='InvoiceLineType']/xs:sequence/xs:element[@ref='cac:TaxTotal']"
+      },
+      "parent_type": "InvoiceLineType",
+      "child_ref": "cac:TaxTotal",
+      "cardinality": {
+        "min": 0,
+        "max": null
+      },
+      "sequence_index": 22,
+      "conditions": [
+        "parent is present and has declared type",
+        "count direct children by expanded QName, not local-name alone"
+      ],
+      "counterexample": "Absence is allowed by this selected declaration; must not infer zero or validity of whole instance",
+      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+    },
+    {
+      "id": "TECH-XSD-016",
+      "kind": "SCHEMA_DECLARATION",
+      "level": "L1",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+        "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+        "locator": "xs:schema/xs:complexType[@name='InvoiceLineType']/xs:sequence/xs:element[@ref='cac:Item']"
+      },
+      "parent_type": "InvoiceLineType",
+      "child_ref": "cac:Item",
+      "cardinality": {
+        "min": 1,
+        "max": 1
+      },
+      "sequence_index": 24,
+      "conditions": [
+        "parent is present and has declared type",
+        "count direct children by expanded QName, not local-name alone"
+      ],
+      "counterexample": "Remove required occurrence; selected declaration violated",
+      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+    },
+    {
+      "id": "TECH-XSD-017",
+      "kind": "SCHEMA_DECLARATION",
+      "level": "L1",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+        "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+        "locator": "xs:schema/xs:complexType[@name='InvoiceLineType']/xs:sequence/xs:element[@ref='cac:Price']"
+      },
+      "parent_type": "InvoiceLineType",
+      "child_ref": "cac:Price",
+      "cardinality": {
+        "min": 0,
+        "max": 1
+      },
+      "sequence_index": 25,
+      "conditions": [
+        "parent is present and has declared type",
+        "count direct children by expanded QName, not local-name alone"
+      ],
+      "counterexample": "Duplicate optional occurrence; selected declaration violated",
+      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+    },
+    {
+      "id": "TECH-XSD-018",
+      "kind": "SCHEMA_DECLARATION",
+      "level": "L1",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+        "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+        "locator": "xs:schema/xs:complexType[@name='MonetaryTotalType']/xs:sequence/xs:element[@ref='cbc:LineExtensionAmount']"
+      },
+      "parent_type": "MonetaryTotalType",
+      "child_ref": "cbc:LineExtensionAmount",
+      "cardinality": {
+        "min": 0,
+        "max": 1
+      },
+      "sequence_index": 1,
+      "conditions": [
+        "parent is present and has declared type",
+        "count direct children by expanded QName, not local-name alone"
+      ],
+      "counterexample": "Duplicate optional occurrence; selected declaration violated",
+      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+    },
+    {
+      "id": "TECH-XSD-019",
+      "kind": "SCHEMA_DECLARATION",
+      "level": "L1",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+        "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+        "locator": "xs:schema/xs:complexType[@name='MonetaryTotalType']/xs:sequence/xs:element[@ref='cbc:TaxExclusiveAmount']"
+      },
+      "parent_type": "MonetaryTotalType",
+      "child_ref": "cbc:TaxExclusiveAmount",
+      "cardinality": {
+        "min": 0,
+        "max": 1
+      },
+      "sequence_index": 2,
+      "conditions": [
+        "parent is present and has declared type",
+        "count direct children by expanded QName, not local-name alone"
+      ],
+      "counterexample": "Duplicate optional occurrence; selected declaration violated",
+      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+    },
+    {
+      "id": "TECH-XSD-020",
+      "kind": "SCHEMA_DECLARATION",
+      "level": "L1",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+        "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+        "locator": "xs:schema/xs:complexType[@name='MonetaryTotalType']/xs:sequence/xs:element[@ref='cbc:TaxInclusiveAmount']"
+      },
+      "parent_type": "MonetaryTotalType",
+      "child_ref": "cbc:TaxInclusiveAmount",
+      "cardinality": {
+        "min": 0,
+        "max": 1
+      },
+      "sequence_index": 3,
+      "conditions": [
+        "parent is present and has declared type",
+        "count direct children by expanded QName, not local-name alone"
+      ],
+      "counterexample": "Duplicate optional occurrence; selected declaration violated",
+      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+    },
+    {
+      "id": "TECH-XSD-021",
+      "kind": "SCHEMA_DECLARATION",
+      "level": "L1",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+        "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+        "locator": "xs:schema/xs:complexType[@name='MonetaryTotalType']/xs:sequence/xs:element[@ref='cbc:AllowanceTotalAmount']"
+      },
+      "parent_type": "MonetaryTotalType",
+      "child_ref": "cbc:AllowanceTotalAmount",
+      "cardinality": {
+        "min": 0,
+        "max": 1
+      },
+      "sequence_index": 4,
+      "conditions": [
+        "parent is present and has declared type",
+        "count direct children by expanded QName, not local-name alone"
+      ],
+      "counterexample": "Duplicate optional occurrence; selected declaration violated",
+      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+    },
+    {
+      "id": "TECH-XSD-022",
+      "kind": "SCHEMA_DECLARATION",
+      "level": "L1",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+        "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+        "locator": "xs:schema/xs:complexType[@name='MonetaryTotalType']/xs:sequence/xs:element[@ref='cbc:ChargeTotalAmount']"
+      },
+      "parent_type": "MonetaryTotalType",
+      "child_ref": "cbc:ChargeTotalAmount",
+      "cardinality": {
+        "min": 0,
+        "max": 1
+      },
+      "sequence_index": 5,
+      "conditions": [
+        "parent is present and has declared type",
+        "count direct children by expanded QName, not local-name alone"
+      ],
+      "counterexample": "Duplicate optional occurrence; selected declaration violated",
+      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+    },
+    {
+      "id": "TECH-XSD-023",
+      "kind": "SCHEMA_DECLARATION",
+      "level": "L1",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+        "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+        "locator": "xs:schema/xs:complexType[@name='MonetaryTotalType']/xs:sequence/xs:element[@ref='cbc:PrepaidAmount']"
+      },
+      "parent_type": "MonetaryTotalType",
+      "child_ref": "cbc:PrepaidAmount",
+      "cardinality": {
+        "min": 0,
+        "max": 1
+      },
+      "sequence_index": 6,
+      "conditions": [
+        "parent is present and has declared type",
+        "count direct children by expanded QName, not local-name alone"
+      ],
+      "counterexample": "Duplicate optional occurrence; selected declaration violated",
+      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+    },
+    {
+      "id": "TECH-XSD-024",
+      "kind": "SCHEMA_DECLARATION",
+      "level": "L1",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+        "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+        "locator": "xs:schema/xs:complexType[@name='MonetaryTotalType']/xs:sequence/xs:element[@ref='cbc:PayableRoundingAmount']"
+      },
+      "parent_type": "MonetaryTotalType",
+      "child_ref": "cbc:PayableRoundingAmount",
+      "cardinality": {
+        "min": 0,
+        "max": 1
+      },
+      "sequence_index": 7,
+      "conditions": [
+        "parent is present and has declared type",
+        "count direct children by expanded QName, not local-name alone"
+      ],
+      "counterexample": "Duplicate optional occurrence; selected declaration violated",
+      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+    },
+    {
+      "id": "TECH-XSD-025",
+      "kind": "SCHEMA_DECLARATION",
+      "level": "L1",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+        "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+        "locator": "xs:schema/xs:complexType[@name='MonetaryTotalType']/xs:sequence/xs:element[@ref='cbc:PayableAmount']"
+      },
+      "parent_type": "MonetaryTotalType",
+      "child_ref": "cbc:PayableAmount",
+      "cardinality": {
+        "min": 1,
+        "max": 1
+      },
+      "sequence_index": 8,
+      "conditions": [
+        "parent is present and has declared type",
+        "count direct children by expanded QName, not local-name alone"
+      ],
+      "counterexample": "Remove required occurrence; selected declaration violated",
+      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+    },
+    {
+      "id": "TECH-XSD-026",
+      "kind": "SCHEMA_DECLARATION",
+      "level": "L1",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+        "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+        "locator": "xs:schema/xs:complexType[@name='PartyType']/xs:sequence/xs:element[@ref='cac:PartyIdentification']"
+      },
+      "parent_type": "PartyType",
+      "child_ref": "cac:PartyIdentification",
+      "cardinality": {
+        "min": 0,
+        "max": null
+      },
+      "sequence_index": 7,
+      "conditions": [
+        "parent is present and has declared type",
+        "count direct children by expanded QName, not local-name alone"
+      ],
+      "counterexample": "Absence is allowed by this selected declaration; must not infer zero or validity of whole instance",
+      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+    },
+    {
+      "id": "TECH-XSD-027",
+      "kind": "SCHEMA_DECLARATION",
+      "level": "L1",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+        "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+        "locator": "xs:schema/xs:complexType[@name='PartyType']/xs:sequence/xs:element[@ref='cac:PartyTaxScheme']"
+      },
+      "parent_type": "PartyType",
+      "child_ref": "cac:PartyTaxScheme",
+      "cardinality": {
+        "min": 0,
+        "max": null
+      },
+      "sequence_index": 12,
+      "conditions": [
+        "parent is present and has declared type",
+        "count direct children by expanded QName, not local-name alone"
+      ],
+      "counterexample": "Absence is allowed by this selected declaration; must not infer zero or validity of whole instance",
+      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+    },
+    {
+      "id": "TECH-XSD-028",
+      "kind": "SCHEMA_DECLARATION",
+      "level": "L1",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+        "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+        "locator": "xs:schema/xs:complexType[@name='PartyIdentificationType']/xs:sequence/xs:element[@ref='cbc:ID']"
+      },
+      "parent_type": "PartyIdentificationType",
+      "child_ref": "cbc:ID",
+      "cardinality": {
+        "min": 1,
+        "max": 1
+      },
+      "sequence_index": 1,
+      "conditions": [
+        "parent is present and has declared type",
+        "count direct children by expanded QName, not local-name alone"
+      ],
+      "counterexample": "Remove required occurrence; selected declaration violated",
+      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+    },
+    {
+      "id": "TECH-XSD-029",
+      "kind": "SCHEMA_DECLARATION",
+      "level": "L1",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+        "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+        "locator": "xs:schema/xs:complexType[@name='SupplierPartyType']/xs:sequence/xs:element[@ref='cac:Party']"
+      },
+      "parent_type": "SupplierPartyType",
+      "child_ref": "cac:Party",
+      "cardinality": {
+        "min": 0,
+        "max": 1
+      },
+      "sequence_index": 4,
+      "conditions": [
+        "parent is present and has declared type",
+        "count direct children by expanded QName, not local-name alone"
+      ],
+      "counterexample": "Duplicate optional occurrence; selected declaration violated",
+      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+    },
+    {
+      "id": "TECH-XSD-030",
+      "kind": "SCHEMA_DECLARATION",
+      "level": "L1",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+        "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+        "locator": "xs:schema/xs:complexType[@name='TaxTotalType']/xs:sequence/xs:element[@ref='cbc:TaxAmount']"
+      },
+      "parent_type": "TaxTotalType",
+      "child_ref": "cbc:TaxAmount",
+      "cardinality": {
+        "min": 1,
+        "max": 1
+      },
+      "sequence_index": 1,
+      "conditions": [
+        "parent is present and has declared type",
+        "count direct children by expanded QName, not local-name alone"
+      ],
+      "counterexample": "Remove required occurrence; selected declaration violated",
+      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+    },
+    {
+      "id": "TECH-XSD-031",
+      "kind": "SCHEMA_DECLARATION",
+      "level": "L1",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+        "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+        "locator": "xs:schema/xs:complexType[@name='TaxTotalType']/xs:sequence/xs:element[@ref='cac:TaxSubtotal']"
+      },
+      "parent_type": "TaxTotalType",
+      "child_ref": "cac:TaxSubtotal",
+      "cardinality": {
+        "min": 0,
+        "max": null
+      },
+      "sequence_index": 5,
+      "conditions": [
+        "parent is present and has declared type",
+        "count direct children by expanded QName, not local-name alone"
+      ],
+      "counterexample": "Absence is allowed by this selected declaration; must not infer zero or validity of whole instance",
+      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+    },
+    {
+      "id": "TECH-TYPE-001",
+      "kind": "SCHEMA_TYPE_CHAIN",
+      "level": "L1",
+      "statement": "Selected monetary amounts derive from xsd:decimal; currencyID required by UBL unqualified AmountType.",
+      "source": {
+        "id": "DOC-038",
+        "members": [
+          "xsd/common/UBL-CommonBasicComponents-2.1.xsd",
+          "xsd/common/UBL-UnqualifiedDataTypes-2.1.xsd",
+          "xsd/common/CCTS_CCT_SchemaModule-2.1.xsd"
+        ],
+        "locator": "PayableAmountType, LineExtensionAmountType, TaxAmountType → udt:AmountType restriction → ccts-cct:AmountType"
+      },
+      "counterexample": "Missing currencyID or decimal value in exponent notation; do not treat decimal as binary float.",
+      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+    },
+    {
+      "id": "TECH-TYPE-002",
+      "kind": "SCHEMA_TYPE_CHAIN",
+      "level": "L1",
+      "statement": "IssueDateType derives from xsd:date; local date comparison must specify supported lexical subset.",
+      "source": {
+        "id": "DOC-038",
+        "members": [
+          "xsd/common/UBL-CommonBasicComponents-2.1.xsd",
+          "xsd/common/UBL-UnqualifiedDataTypes-2.1.xsd"
+        ],
+        "locator": "IssueDateType → udt:DateType → xsd:date"
+      },
+      "counterexample": "Invalid date; timezone-bearing date must not be silently truncated by local comparator.",
+      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+    },
+    {
+      "id": "TECH-TYPE-003",
+      "kind": "SCHEMA_TYPE_CHAIN",
+      "level": "L1",
+      "statement": "IDType derives from IdentifierType based on normalizedString; optional schemeID does not establish Peruvian RUC semantics.",
+      "source": {
+        "id": "DOC-038",
+        "members": [
+          "xsd/common/UBL-CommonBasicComponents-2.1.xsd",
+          "xsd/common/UBL-UnqualifiedDataTypes-2.1.xsd",
+          "xsd/common/CCTS_CCT_SchemaModule-2.1.xsd"
+        ],
+        "locator": "IDType → udt:IdentifierType → ccts-cct:IdentifierType"
+      },
+      "counterexample": "Two identifiers with same lexical value but different schemes cannot be assumed equivalent.",
+      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+    },
+    {
+      "id": "TECH-STD-001",
+      "kind": "ADDITIONAL_STANDARD_CONSTRAINT",
+      "level": "L1",
+      "statement": "XSD validation is necessary but not sufficient: generic standard separately constrains declaration encoding and empty elements.",
+      "source": {
+        "id": "DOC-038",
+        "member": "UBL-2.1.html",
+        "sha256": "d9905e7a48148e5b5ee9fedf73d9a7e920df56566d5b178d48a91f1a9a798ae8",
+        "locator": "sections 4.1–4.3, IND1/IND2/IND5",
+        "public_url": "https://docs.oasis-open.org/ubl/os-UBL-2.1/UBL-2.1.html",
+        "verification": "public standard text inspected; archived member hash recorded, text parity not tested"
+      },
+      "counterexample": "A container with no children may satisfy a selected cardinality but fail additional empty-element restriction. ExtensionContent exception must be handled.",
+      "status": "CANDIDATE_WEB_OBSERVED_NOT_CERTIFIED"
+    },
+    {
+      "id": "TECH-STD-002",
+      "kind": "ADDITIONAL_STANDARD_CONSTRAINT",
+      "level": "L1",
+      "statement": "Missing optional data cannot by itself establish a business fact.",
+      "source": {
+        "id": "DOC-038",
+        "member": "UBL-2.1.html",
+        "sha256": "d9905e7a48148e5b5ee9fedf73d9a7e920df56566d5b178d48a91f1a9a798ae8",
+        "locator": "section 4.3 IND6",
+        "public_url": "https://docs.oasis-open.org/ubl/os-UBL-2.1/UBL-2.1.html",
+        "verification": "public standard text inspected; archived member hash recorded, text parity not tested"
+      },
+      "counterexample": "Missing TaxTotal does not establish zero tax or exemption.",
+      "status": "CANDIDATE_WEB_OBSERVED_NOT_CERTIFIED"
+    },
+    {
+      "id": "TECH-LOCAL-001",
+      "kind": "LOCAL_DEFINITION",
+      "level": "L1",
+      "statement": "Synthetic matching key includes tenant, declared period, kind, issuer scheme/value, document ID and recipient scheme/value. All values required for this local contract, not a UBL rule.",
+      "source": {
+        "id": "LOCAL-CONTRACT-V0",
+        "locator": "design/TECHNICAL_ONTOLOGY.md § Matching"
+      },
+      "counterexample": "Same document ID from different issuer, scheme or tenant must not merge.",
+      "status": "PROPOSED_NOT_CERTIFIED"
+    },
+    {
+      "id": "TECH-LOCAL-002",
+      "kind": "LOCAL_DEFINITION",
+      "level": "L1",
+      "statement": "Missing/ambiguous key prevents matching; multiple nonidentical candidates per side produce conflict/review; duplicate identical bytes are evidence duplicates, not proof of same accounting event.",
+      "source": {
+        "id": "LOCAL-CONTRACT-V0",
+        "locator": "design/TECHNICAL_ONTOLOGY.md § Matching"
+      },
+      "counterexample": "Two invoices with same key but different values must not silently choose first.",
+      "status": "PROPOSED_NOT_CERTIFIED"
+    },
+    {
+      "id": "TECH-LOCAL-003",
+      "kind": "LOCAL_DEFINITION",
+      "level": "L2",
+      "statement": "Exact decimal equality/difference only for declared same currency and comparable amounts; no rounding, conversions or statutory rates.",
+      "source": {
+        "id": "LOCAL-CONTRACT-V0",
+        "locator": "design/TECHNICAL_ONTOLOGY.md § Money"
+      },
+      "counterexample": "1.000 versus 1.00 equal in value; 1.001 versus 1.00 not equal; 1 PEN and 1 USD not comparable.",
+      "status": "PROPOSED_NOT_CERTIFIED"
+    },
+    {
+      "id": "TECH-LOCAL-004",
+      "kind": "MATHEMATICAL_DEFINITION",
+      "level": "L2",
+      "statement": "For exact rational amounts a,b of same currency, delta=a-b; equality iff delta=0. This is a candidate invariant, not a Lean proof or tax calculation.",
+      "source": {
+        "id": "LOCAL-CONTRACT-V0",
+        "locator": "design/TECHNICAL_ONTOLOGY.md § Money"
+      },
+      "counterexample": "Rounded difference can be zero for distinct amounts; binary float can yield nonzero for exact equality.",
+      "status": "PROPOSED_NOT_CERTIFIED"
+    }
+  ]
+}

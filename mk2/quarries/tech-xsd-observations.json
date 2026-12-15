@@ -1,0 +1,573 @@
+{
+  "archive_sha256": "60b80d76394a8a2add90723ecb8e0e2e9d826775de9749df37a72d60703f86ed",
+  "verified_members": 14,
+  "method": "ElementTree direct sequence declaration inspection; not schema compilation",
+  "rows": [
+    {
+      "member": "xsd/maindoc/UBL-Invoice-2.1.xsd",
+      "sha256": "40fae8cb436f3a9506d7acce65ba162caef3b0bed4d5cbc0992b2153ded4edf4",
+      "type": "InvoiceType",
+      "ref": "cbc:UBLVersionID",
+      "min": "0",
+      "max": "1",
+      "sequence_index": 2,
+      "locator": "xs:schema/xs:complexType[@name='InvoiceType']/xs:sequence/xs:element[@ref='cbc:UBLVersionID']"
+    },
+    {
+      "member": "xsd/maindoc/UBL-Invoice-2.1.xsd",
+      "sha256": "40fae8cb436f3a9506d7acce65ba162caef3b0bed4d5cbc0992b2153ded4edf4",
+      "type": "InvoiceType",
+      "ref": "cbc:ID",
+      "min": "1",
+      "max": "1",
+      "sequence_index": 6,
+      "locator": "xs:schema/xs:complexType[@name='InvoiceType']/xs:sequence/xs:element[@ref='cbc:ID']"
+    },
+    {
+      "member": "xsd/maindoc/UBL-Invoice-2.1.xsd",
+      "sha256": "40fae8cb436f3a9506d7acce65ba162caef3b0bed4d5cbc0992b2153ded4edf4",
+      "type": "InvoiceType",
+      "ref": "cbc:IssueDate",
+      "min": "1",
+      "max": "1",
+      "sequence_index": 9,
+      "locator": "xs:schema/xs:complexType[@name='InvoiceType']/xs:sequence/xs:element[@ref='cbc:IssueDate']"
+    },
+    {
+      "member": "xsd/maindoc/UBL-Invoice-2.1.xsd",
+      "sha256": "40fae8cb436f3a9506d7acce65ba162caef3b0bed4d5cbc0992b2153ded4edf4",
+      "type": "InvoiceType",
+      "ref": "cbc:InvoiceTypeCode",
+      "min": "0",
+      "max": "1",
+      "sequence_index": 12,
+      "locator": "xs:schema/xs:complexType[@name='InvoiceType']/xs:sequence/xs:element[@ref='cbc:InvoiceTypeCode']"
+    },
+    {
+      "member": "xsd/maindoc/UBL-Invoice-2.1.xsd",
+      "sha256": "40fae8cb436f3a9506d7acce65ba162caef3b0bed4d5cbc0992b2153ded4edf4",
+      "type": "InvoiceType",
+      "ref": "cbc:DocumentCurrencyCode",
+      "min": "0",
+      "max": "1",
+      "sequence_index": 15,
+      "locator": "xs:schema/xs:complexType[@name='InvoiceType']/xs:sequence/xs:element[@ref='cbc:DocumentCurrencyCode']"
+    },
+    {
+      "member": "xsd/maindoc/UBL-Invoice-2.1.xsd",
+      "sha256": "40fae8cb436f3a9506d7acce65ba162caef3b0bed4d5cbc0992b2153ded4edf4",
+      "type": "InvoiceType",
+      "ref": "cac:AccountingSupplierParty",
+      "min": "1",
+      "max": "1",
+      "sequence_index": 35,
+      "locator": "xs:schema/xs:complexType[@name='InvoiceType']/xs:sequence/xs:element[@ref='cac:AccountingSupplierParty']"
+    },
+    {
+      "member": "xsd/maindoc/UBL-Invoice-2.1.xsd",
+      "sha256": "40fae8cb436f3a9506d7acce65ba162caef3b0bed4d5cbc0992b2153ded4edf4",
+      "type": "InvoiceType",
+      "ref": "cac:AccountingCustomerParty",
+      "min": "1",
+      "max": "1",
+      "sequence_index": 36,
+      "locator": "xs:schema/xs:complexType[@name='InvoiceType']/xs:sequence/xs:element[@ref='cac:AccountingCustomerParty']"
+    },
+    {
+      "member": "xsd/maindoc/UBL-Invoice-2.1.xsd",
+      "sha256": "40fae8cb436f3a9506d7acce65ba162caef3b0bed4d5cbc0992b2153ded4edf4",
+      "type": "InvoiceType",
+      "ref": "cac:TaxTotal",
+      "min": "0",
+      "max": "unbounded",
+      "sequence_index": 51,
+      "locator": "xs:schema/xs:complexType[@name='InvoiceType']/xs:sequence/xs:element[@ref='cac:TaxTotal']"
+    },
+    {
+      "member": "xsd/maindoc/UBL-Invoice-2.1.xsd",
+      "sha256": "40fae8cb436f3a9506d7acce65ba162caef3b0bed4d5cbc0992b2153ded4edf4",
+      "type": "InvoiceType",
+      "ref": "cac:LegalMonetaryTotal",
+      "min": "1",
+      "max": "1",
+      "sequence_index": 53,
+      "locator": "xs:schema/xs:complexType[@name='InvoiceType']/xs:sequence/xs:element[@ref='cac:LegalMonetaryTotal']"
+    },
+    {
+      "member": "xsd/maindoc/UBL-Invoice-2.1.xsd",
+      "sha256": "40fae8cb436f3a9506d7acce65ba162caef3b0bed4d5cbc0992b2153ded4edf4",
+      "type": "InvoiceType",
+      "ref": "cac:InvoiceLine",
+      "min": "1",
+      "max": "unbounded",
+      "sequence_index": 54,
+      "locator": "xs:schema/xs:complexType[@name='InvoiceType']/xs:sequence/xs:element[@ref='cac:InvoiceLine']"
+    },
+    {
+      "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+      "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+      "type": "CustomerPartyType",
+      "ref": "cac:Party",
+      "min": "0",
+      "max": "1",
+      "sequence_index": 4,
+      "locator": "xs:schema/xs:complexType[@name='CustomerPartyType']/xs:sequence/xs:element[@ref='cac:Party']"
+    },
+    {
+      "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+      "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+      "type": "InvoiceLineType",
+      "ref": "cbc:ID",
+      "min": "1",
+      "max": "1",
+      "sequence_index": 1,
+      "locator": "xs:schema/xs:complexType[@name='InvoiceLineType']/xs:sequence/xs:element[@ref='cbc:ID']"
+    },
+    {
+      "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+      "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+      "type": "InvoiceLineType",
+      "ref": "cbc:InvoicedQuantity",
+      "min": "0",
+      "max": "1",
+      "sequence_index": 4,
+      "locator": "xs:schema/xs:complexType[@name='InvoiceLineType']/xs:sequence/xs:element[@ref='cbc:InvoicedQuantity']"
+    },
+    {
+      "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+      "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+      "type": "InvoiceLineType",
+      "ref": "cbc:LineExtensionAmount",
+      "min": "1",
+      "max": "1",
+      "sequence_index": 5,
+      "locator": "xs:schema/xs:complexType[@name='InvoiceLineType']/xs:sequence/xs:element[@ref='cbc:LineExtensionAmount']"
+    },
+    {
+      "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+      "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+      "type": "InvoiceLineType",
+      "ref": "cac:TaxTotal",
+      "min": "0",
+      "max": "unbounded",
+      "sequence_index": 22,
+      "locator": "xs:schema/xs:complexType[@name='InvoiceLineType']/xs:sequence/xs:element[@ref='cac:TaxTotal']"
+    },
+    {
+      "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+      "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+      "type": "InvoiceLineType",
+      "ref": "cac:Item",
+      "min": "1",
+      "max": "1",
+      "sequence_index": 24,
+      "locator": "xs:schema/xs:complexType[@name='InvoiceLineType']/xs:sequence/xs:element[@ref='cac:Item']"
+    },
+    {
+      "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+      "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+      "type": "InvoiceLineType",
+      "ref": "cac:Price",
+      "min": "0",
+      "max": "1",
+      "sequence_index": 25,
+      "locator": "xs:schema/xs:complexType[@name='InvoiceLineType']/xs:sequence/xs:element[@ref='cac:Price']"
+    },
+    {
+      "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+      "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+      "type": "MonetaryTotalType",
+      "ref": "cbc:LineExtensionAmount",
+      "min": "0",
+      "max": "1",
+      "sequence_index": 1,
+      "locator": "xs:schema/xs:complexType[@name='MonetaryTotalType']/xs:sequence/xs:element[@ref='cbc:LineExtensionAmount']"
+    },
+    {
+      "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+      "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+      "type": "MonetaryTotalType",
+      "ref": "cbc:TaxExclusiveAmount",
+      "min": "0",
+      "max": "1",
+      "sequence_index": 2,
+      "locator": "xs:schema/xs:complexType[@name='MonetaryTotalType']/xs:sequence/xs:element[@ref='cbc:TaxExclusiveAmount']"
+    },
+    {
+      "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+      "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+      "type": "MonetaryTotalType",
+      "ref": "cbc:TaxInclusiveAmount",
+      "min": "0",
+      "max": "1",
+      "sequence_index": 3,
+      "locator": "xs:schema/xs:complexType[@name='MonetaryTotalType']/xs:sequence/xs:element[@ref='cbc:TaxInclusiveAmount']"
+    },
+    {
+      "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+      "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+      "type": "MonetaryTotalType",
+      "ref": "cbc:AllowanceTotalAmount",
+      "min": "0",
+      "max": "1",
+      "sequence_index": 4,
+      "locator": "xs:schema/xs:complexType[@name='MonetaryTotalType']/xs:sequence/xs:element[@ref='cbc:AllowanceTotalAmount']"
+    },
+    {
+      "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+      "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+      "type": "MonetaryTotalType",
+      "ref": "cbc:ChargeTotalAmount",
+      "min": "0",
+      "max": "1",
+      "sequence_index": 5,
+      "locator": "xs:schema/xs:complexType[@name='MonetaryTotalType']/xs:sequence/xs:element[@ref='cbc:ChargeTotalAmount']"
+    },
+    {
+      "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+      "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+      "type": "MonetaryTotalType",
+      "ref": "cbc:PrepaidAmount",
+      "min": "0",
+      "max": "1",
+      "sequence_index": 6,
+      "locator": "xs:schema/xs:complexType[@name='MonetaryTotalType']/xs:sequence/xs:element[@ref='cbc:PrepaidAmount']"
+    },
+    {
+      "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+      "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+      "type": "MonetaryTotalType",
+      "ref": "cbc:PayableRoundingAmount",
+      "min": "0",
+      "max": "1",
+      "sequence_index": 7,
+      "locator": "xs:schema/xs:complexType[@name='MonetaryTotalType']/xs:sequence/xs:element[@ref='cbc:PayableRoundingAmount']"
+    },
+    {
+      "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+      "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+      "type": "MonetaryTotalType",
+      "ref": "cbc:PayableAmount",
+      "min": "1",
+      "max": "1",
+      "sequence_index": 8,
+      "locator": "xs:schema/xs:complexType[@name='MonetaryTotalType']/xs:sequence/xs:element[@ref='cbc:PayableAmount']"
+    },
+    {
+      "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+      "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+      "type": "PartyType",
+      "ref": "cac:PartyIdentification",
+      "min": "0",
+      "max": "unbounded",
+      "sequence_index": 7,
+      "locator": "xs:schema/xs:complexType[@name='PartyType']/xs:sequence/xs:element[@ref='cac:PartyIdentification']"
+    },
+    {
+      "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+      "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+      "type": "PartyType",
+      "ref": "cac:PartyTaxScheme",
+      "min": "0",
+      "max": "unbounded",
+      "sequence_index": 12,
+      "locator": "xs:schema/xs:complexType[@name='PartyType']/xs:sequence/xs:element[@ref='cac:PartyTaxScheme']"
+    },
+    {
+      "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+      "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+      "type": "PartyIdentificationType",
+      "ref": "cbc:ID",
+      "min": "1",
+      "max": "1",
+      "sequence_index": 1,
+      "locator": "xs:schema/xs:complexType[@name='PartyIdentificationType']/xs:sequence/xs:element[@ref='cbc:ID']"
+    },
+    {
+      "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+      "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+      "type": "SupplierPartyType",
+      "ref": "cac:Party",
+      "min": "0",
+      "max": "1",
+      "sequence_index": 4,
+      "locator": "xs:schema/xs:complexType[@name='SupplierPartyType']/xs:sequence/xs:element[@ref='cac:Party']"
+    },
+    {
+      "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+      "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+      "type": "TaxTotalType",
+      "ref": "cbc:TaxAmount",
+      "min": "1",
+      "max": "1",
+      "sequence_index": 1,
+      "locator": "xs:schema/xs:complexType[@name='TaxTotalType']/xs:sequence/xs:element[@ref='cbc:TaxAmount']"
+    },
+    {
+      "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+      "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+      "type": "TaxTotalType",
+      "ref": "cac:TaxSubtotal",
+      "min": "0",
+      "max": "unbounded",
+      "sequence_index": 5,
+      "locator": "xs:schema/xs:complexType[@name='TaxTotalType']/xs:sequence/xs:element[@ref='cac:TaxSubtotal']"
+    }
+  ],
+  "basic": [
+    {
+      "member": "xsd/common/UBL-CommonBasicComponents-2.1.xsd",
+      "name": "DocumentCurrencyCode",
+      "type": "DocumentCurrencyCodeType"
+    },
+    {
+      "member": "xsd/common/UBL-CommonBasicComponents-2.1.xsd",
+      "name": "ID",
+      "type": "IDType"
+    },
+    {
+      "member": "xsd/common/UBL-CommonBasicComponents-2.1.xsd",
+      "name": "InvoicedQuantity",
+      "type": "InvoicedQuantityType"
+    },
+    {
+      "member": "xsd/common/UBL-CommonBasicComponents-2.1.xsd",
+      "name": "IssueDate",
+      "type": "IssueDateType"
+    },
+    {
+      "member": "xsd/common/UBL-CommonBasicComponents-2.1.xsd",
+      "name": "LineExtensionAmount",
+      "type": "LineExtensionAmountType"
+    },
+    {
+      "member": "xsd/common/UBL-CommonBasicComponents-2.1.xsd",
+      "name": "PayableAmount",
+      "type": "PayableAmountType"
+    },
+    {
+      "member": "xsd/common/UBL-CommonBasicComponents-2.1.xsd",
+      "name": "TaxAmount",
+      "type": "TaxAmountType"
+    }
+  ],
+  "types": [
+    {
+      "member": "xsd/common/UBL-XAdESv132-2.1.xsd",
+      "name": "IdentifierType",
+      "base": "xsd:anyURI",
+      "derivation": "extension",
+      "attributes": [
+        {
+          "name": "Qualifier",
+          "type": "QualifierType",
+          "use": "optional"
+        }
+      ]
+    },
+    {
+      "member": "xsd/common/UBL-CommonBasicComponents-2.1.xsd",
+      "name": "AmountType",
+      "base": "udt:AmountType",
+      "derivation": "extension",
+      "attributes": []
+    },
+    {
+      "member": "xsd/common/UBL-CommonBasicComponents-2.1.xsd",
+      "name": "DateType",
+      "base": "udt:DateType",
+      "derivation": "extension",
+      "attributes": []
+    },
+    {
+      "member": "xsd/common/UBL-CommonBasicComponents-2.1.xsd",
+      "name": "DocumentCurrencyCodeType",
+      "base": "udt:CodeType",
+      "derivation": "extension",
+      "attributes": []
+    },
+    {
+      "member": "xsd/common/UBL-CommonBasicComponents-2.1.xsd",
+      "name": "IDType",
+      "base": "udt:IdentifierType",
+      "derivation": "extension",
+      "attributes": []
+    },
+    {
+      "member": "xsd/common/UBL-CommonBasicComponents-2.1.xsd",
+      "name": "IssueDateType",
+      "base": "udt:DateType",
+      "derivation": "extension",
+      "attributes": []
+    },
+    {
+      "member": "xsd/common/UBL-CommonBasicComponents-2.1.xsd",
+      "name": "LineExtensionAmountType",
+      "base": "udt:AmountType",
+      "derivation": "extension",
+      "attributes": []
+    },
+    {
+      "member": "xsd/common/UBL-CommonBasicComponents-2.1.xsd",
+      "name": "PayableAmountType",
+      "base": "udt:AmountType",
+      "derivation": "extension",
+      "attributes": []
+    },
+    {
+      "member": "xsd/common/UBL-CommonBasicComponents-2.1.xsd",
+      "name": "TaxAmountType",
+      "base": "udt:AmountType",
+      "derivation": "extension",
+      "attributes": []
+    },
+    {
+      "member": "xsd/common/UBL-UnqualifiedDataTypes-2.1.xsd",
+      "name": "AmountType",
+      "base": "ccts-cct:AmountType",
+      "derivation": "restriction",
+      "attributes": [
+        {
+          "name": "currencyID",
+          "type": "xsd:normalizedString",
+          "use": "required"
+        }
+      ]
+    },
+    {
+      "member": "xsd/common/UBL-UnqualifiedDataTypes-2.1.xsd",
+      "name": "CodeType",
+      "base": "ccts-cct:CodeType",
+      "derivation": "extension",
+      "attributes": []
+    },
+    {
+      "member": "xsd/common/UBL-UnqualifiedDataTypes-2.1.xsd",
+      "name": "DateType",
+      "base": "xsd:date",
+      "derivation": "extension",
+      "attributes": []
+    },
+    {
+      "member": "xsd/common/UBL-UnqualifiedDataTypes-2.1.xsd",
+      "name": "IdentifierType",
+      "base": "ccts-cct:IdentifierType",
+      "derivation": "extension",
+      "attributes": []
+    },
+    {
+      "member": "xsd/common/CCTS_CCT_SchemaModule-2.1.xsd",
+      "name": "AmountType",
+      "base": "xsd:decimal",
+      "derivation": "extension",
+      "attributes": [
+        {
+          "name": "currencyID",
+          "type": "xsd:normalizedString",
+          "use": "optional"
+        },
+        {
+          "name": "currencyCodeListVersionID",
+          "type": "xsd:normalizedString",
+          "use": "optional"
+        }
+      ]
+    },
+    {
+      "member": "xsd/common/CCTS_CCT_SchemaModule-2.1.xsd",
+      "name": "CodeType",
+      "base": "xsd:normalizedString",
+      "derivation": "extension",
+      "attributes": [
+        {
+          "name": "listID",
+          "type": "xsd:normalizedString",
+          "use": "optional"
+        },
+        {
+          "name": "listAgencyID",
+          "type": "xsd:normalizedString",
+          "use": "optional"
+        },
+        {
+          "name": "listAgencyName",
+          "type": "xsd:string",
+          "use": "optional"
+        },
+        {
+          "name": "listName",
+          "type": "xsd:string",
+          "use": "optional"
+        },
+        {
+          "name": "listVersionID",
+          "type": "xsd:normalizedString",
+          "use": "optional"
+        },
+        {
+          "name": "name",
+          "type": "xsd:string",
+          "use": "optional"
+        },
+        {
+          "name": "languageID",
+          "type": "xsd:language",
+          "use": "optional"
+        },
+        {
+          "name": "listURI",
+          "type": "xsd:anyURI",
+          "use": "optional"
+        },
+        {
+          "name": "listSchemeURI",
+          "type": "xsd:anyURI",
+          "use": "optional"
+        }
+      ]
+    },
+    {
+      "member": "xsd/common/CCTS_CCT_SchemaModule-2.1.xsd",
+      "name": "IdentifierType",
+      "base": "xsd:normalizedString",
+      "derivation": "extension",
+      "attributes": [
+        {
+          "name": "schemeID",
+          "type": "xsd:normalizedString",
+          "use": "optional"
+        },
+        {
+          "name": "schemeName",
+          "type": "xsd:string",
+          "use": "optional"
+        },
+        {
+          "name": "schemeAgencyID",
+          "type": "xsd:normalizedString",
+          "use": "optional"
+        },
+        {
+          "name": "schemeAgencyName",
+          "type": "xsd:string",
+          "use": "optional"
+        },
+        {
+          "name": "schemeVersionID",
+          "type": "xsd:normalizedString",
+          "use": "optional"
+        },
+        {
+          "name": "schemeDataURI",
+          "type": "xsd:anyURI",
+          "use": "optional"
+        },
+        {
+          "name": "schemeURI",
+          "type": "xsd:anyURI",
+          "use": "optional"
+        }
+      ]
+    }
+  ]
+}

@@ -4,3 +4,6 @@ DL 822 art.9(b) excludes official legislative, administrative and judicial texts
 
 ## R3 — OASIS
 DOC-038 held privately. Review OASIS notice and individual module licenses before redistribution. No archive/schema copied into Git.
+
+## B-TECH — source notices
+OASIS official standard notices (https://docs.oasis-open.org/ubl/os-UBL-2.1/UBL-2.1.html) identify conditions for copies and implementation-related explanatory derivatives. Keep original binaries private and preserve attribution; no blanket redistribution clearance of archive/modules or ContaMate license. Derived technical observations and local definitions only.

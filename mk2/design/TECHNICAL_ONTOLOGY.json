@@ -1,0 +1,223 @@
+{
+  "id": "CONTAMATE-TECH-ONTOLOGY",
+  "revision": 0,
+  "status": "DRAFT_COORDINATOR_ONLY",
+  "scope": "MK2-PILOT-TECH-001",
+  "namespaces": {
+    "inv": "urn:oasis:names:specification:ubl:schema:xsd:Invoice-2",
+    "cbc": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
+    "cac": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2"
+  },
+  "entities": [
+    {
+      "name": "EvidenceArtifact",
+      "kind": "provenance",
+      "fields": [
+        "sha256",
+        "byte_length",
+        "source_id",
+        "member_path",
+        "retrieved_at"
+      ],
+      "relations": [
+        "supports Observation"
+      ]
+    },
+    {
+      "name": "Observation",
+      "kind": "provenance",
+      "fields": [
+        "artifact_id",
+        "locator",
+        "raw_lexical_value",
+        "expanded_qname",
+        "presence_status"
+      ],
+      "relations": [
+        "supports CandidateAssertion or Fact"
+      ]
+    },
+    {
+      "name": "Invoice",
+      "kind": "document",
+      "fields": [
+        "document_id",
+        "issue_date",
+        "document_currency?",
+        "invoice_type_code?",
+        "ubl_version_id?"
+      ],
+      "relations": [
+        "1 supplier_role",
+        "1 customer_role",
+        "1 monetary_total",
+        "1..n invoice_line",
+        "0..n tax_total"
+      ]
+    },
+    {
+      "name": "PartyRole",
+      "kind": "document",
+      "fields": [
+        "role",
+        "party?"
+      ],
+      "relations": [
+        "0..1 Party"
+      ]
+    },
+    {
+      "name": "Party",
+      "kind": "document",
+      "fields": [
+        "identifiers[]",
+        "tax_schemes[]"
+      ],
+      "relations": [
+        "0..n PartyIdentifier"
+      ]
+    },
+    {
+      "name": "PartyIdentifier",
+      "kind": "document",
+      "fields": [
+        "value",
+        "scheme_id?",
+        "scheme_agency?"
+      ],
+      "relations": []
+    },
+    {
+      "name": "InvoiceLine",
+      "kind": "document",
+      "fields": [
+        "id",
+        "quantity?",
+        "line_extension_amount",
+        "item",
+        "price?",
+        "tax_totals[]"
+      ],
+      "relations": [
+        "1 Money (line extension)",
+        "1 item"
+      ]
+    },
+    {
+      "name": "MonetaryTotal",
+      "kind": "document",
+      "fields": [
+        "payable_amount",
+        "other_selected_amounts?"
+      ],
+      "relations": [
+        "1 Money (payable)"
+      ]
+    },
+    {
+      "name": "TaxTotal",
+      "kind": "document",
+      "fields": [
+        "tax_amount",
+        "subtotals[]"
+      ],
+      "relations": [
+        "1 Money",
+        "0..n TaxSubtotal"
+      ]
+    },
+    {
+      "name": "Money",
+      "kind": "value",
+      "fields": [
+        "lexical_decimal",
+        "exact_coefficient",
+        "scale",
+        "currency_id",
+        "presence_status"
+      ],
+      "relations": []
+    },
+    {
+      "name": "SyntheticRecord",
+      "kind": "local",
+      "fields": [
+        "tenant",
+        "period",
+        "document_kind",
+        "issuer_scheme",
+        "issuer_value",
+        "recipient_scheme",
+        "recipient_value",
+        "document_id",
+        "comparable_amount",
+        "evidence_ref"
+      ],
+      "relations": []
+    },
+    {
+      "name": "MatchDecision",
+      "kind": "local",
+      "fields": [
+        "key",
+        "left_evidence",
+        "right_evidence",
+        "verdict",
+        "reason"
+      ],
+      "relations": [
+        "0..n Observation"
+      ]
+    },
+    {
+      "name": "CandidateAssertion",
+      "kind": "research",
+      "fields": [
+        "rule_id",
+        "kind",
+        "source_locator",
+        "conditions",
+        "counterexample",
+        "review_status"
+      ],
+      "relations": [
+        "1..n Observation"
+      ]
+    },
+    {
+      "name": "Finding",
+      "kind": "research",
+      "fields": [
+        "candidate_id",
+        "facts",
+        "verdict",
+        "reason",
+        "limitations",
+        "certification_status"
+      ],
+      "relations": [
+        "1 CandidateAssertion"
+      ]
+    }
+  ],
+  "presence_states": [
+    "PRESENT",
+    "ABSENT",
+    "AMBIGUOUS",
+    "INVALID",
+    "UNSUPPORTED"
+  ],
+  "verdicts": [
+    "PASS",
+    "FAIL",
+    "UNKNOWN",
+    "UNSUPPORTED",
+    "REQUIRES_REVIEW"
+  ],
+  "notes": [
+    "Selected partial view, not full schema.",
+    "No actual RUC inference or tax rate.",
+    "Schema cardinality only within parent; absence of parent is not a pass of whole invoice.",
+    "No default amount, currency or identification."
+  ]
+}
