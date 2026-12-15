@@ -1,6 +1,6 @@
 {
   "schema_version": "0.2.0",
-  "stage": "DOCUMENT_DISCOVERY_PARTIAL",
+  "stage": "PARTIAL_BYTE_ACQUISITION",
   "observed_on": "2026-12-15",
   "counts": {
     "VIEWED_PDF": 4,
@@ -8,7 +8,7 @@
     "INDEX_OR_EXCERPT": 7,
     "VIEWED_HTML": 7
   },
-  "pinned_sources": 0,
+  "pinned_sources": 15,
   "documents": [
     {
       "id": "DOC-001",
@@ -23,15 +23,20 @@
       "kind": "normative",
       "cohort": "C02",
       "observed_on": "2026-12-15",
-      "raw_bytes_acquired": false,
-      "sha256": null,
-      "byte_length": null,
-      "retrieved_at": null,
+      "raw_bytes_acquired": true,
+      "sha256": "66fec296355e6fff2bacbd38a4efb2c3e37c2e7872909c65956ba32f951d4f37",
+      "byte_length": 194762,
+      "retrieved_at": "2026-12-15T15:05:41.195195+00:00",
       "effective_from": null,
       "effective_until": null,
       "amendment_closure": "OPEN",
       "redistribution": "OFFICIAL_TEXT_EXCLUSION_CANDIDATE_REVIEW_REQUIRED",
-      "certification": "NOT_CERTIFIED"
+      "certification": "NOT_CERTIFIED",
+      "final_url": "https://www.sunat.gob.pe/legislacion/superin/2021/112-2021.pdf",
+      "media_type": "application/pdf",
+      "acquisition_status": "BYTE_VERIFIED",
+      "rehash_match": true,
+      "storage_filename": "66fec296355e6fff2bacbd38a4efb2c3e37c2e7872909c65956ba32f951d4f37.pdf"
     },
     {
       "id": "DOC-002",
@@ -46,15 +51,20 @@
       "kind": "normative",
       "cohort": "C02",
       "observed_on": "2026-12-15",
-      "raw_bytes_acquired": false,
-      "sha256": null,
-      "byte_length": null,
-      "retrieved_at": null,
+      "raw_bytes_acquired": true,
+      "sha256": "9c9d484266a4eb261b7b22b5ea736dc477edd4c0827dfbc545ef81073ed6b987",
+      "byte_length": 977467,
+      "retrieved_at": "2026-12-15T15:06:05.716516+00:00",
       "effective_from": null,
       "effective_until": null,
       "amendment_closure": "OPEN",
       "redistribution": "OFFICIAL_TEXT_EXCLUSION_CANDIDATE_REVIEW_REQUIRED",
-      "certification": "NOT_CERTIFIED"
+      "certification": "NOT_CERTIFIED",
+      "final_url": "https://www.sunat.gob.pe/legislacion/superin/2021/anexo-112-2021.pdf",
+      "media_type": "application/pdf",
+      "acquisition_status": "BYTE_VERIFIED",
+      "rehash_match": true,
+      "storage_filename": "9c9d484266a4eb261b7b22b5ea736dc477edd4c0827dfbc545ef81073ed6b987.pdf"
     },
     {
       "id": "DOC-003",
@@ -69,15 +79,20 @@
       "kind": "normative",
       "cohort": "C02",
       "observed_on": "2026-12-15",
-      "raw_bytes_acquired": false,
-      "sha256": null,
-      "byte_length": null,
-      "retrieved_at": null,
+      "raw_bytes_acquired": true,
+      "sha256": "0c232155256dc4269486c3fe930c872b9b36e5c70b8e228ad176858cd27871c9",
+      "byte_length": 200625,
+      "retrieved_at": "2026-12-15T15:05:41.195460+00:00",
       "effective_from": null,
       "effective_until": null,
       "amendment_closure": "OPEN",
       "redistribution": "OFFICIAL_TEXT_EXCLUSION_CANDIDATE_REVIEW_REQUIRED",
-      "certification": "NOT_CERTIFIED"
+      "certification": "NOT_CERTIFIED",
+      "final_url": "https://www.sunat.gob.pe/legislacion/superin/2022/040-2022.pdf",
+      "media_type": "application/pdf",
+      "acquisition_status": "BYTE_VERIFIED",
+      "rehash_match": true,
+      "storage_filename": "0c232155256dc4269486c3fe930c872b9b36e5c70b8e228ad176858cd27871c9.pdf"
     },
     {
       "id": "DOC-004",
@@ -92,15 +107,20 @@
       "kind": "normative",
       "cohort": "C02",
       "observed_on": "2026-12-15",
-      "raw_bytes_acquired": false,
-      "sha256": null,
-      "byte_length": null,
-      "retrieved_at": null,
+      "raw_bytes_acquired": true,
+      "sha256": "a84532acdf8af0ea8dbad56af6071ae21be922c5ba1f36e6f0234e9375d38c8a",
+      "byte_length": 1011418,
+      "retrieved_at": "2026-12-15T15:05:41.775293+00:00",
       "effective_from": null,
       "effective_until": null,
       "amendment_closure": "OPEN",
       "redistribution": "OFFICIAL_TEXT_EXCLUSION_CANDIDATE_REVIEW_REQUIRED",
-      "certification": "NOT_CERTIFIED"
+      "certification": "NOT_CERTIFIED",
+      "final_url": "https://www.sunat.gob.pe/legislacion/superin/2022/anexo-040-2022.pdf",
+      "media_type": "application/pdf",
+      "acquisition_status": "BYTE_VERIFIED",
+      "rehash_match": true,
+      "storage_filename": "a84532acdf8af0ea8dbad56af6071ae21be922c5ba1f36e6f0234e9375d38c8a.pdf"
     },
     {
       "id": "DOC-005",
@@ -115,15 +135,20 @@
       "kind": "normative",
       "cohort": "C02",
       "observed_on": "2026-12-15",
-      "raw_bytes_acquired": false,
-      "sha256": null,
-      "byte_length": null,
-      "retrieved_at": null,
+      "raw_bytes_acquired": true,
+      "sha256": "08cab8f4a3e879bcfc0bdd68483983a3395faebba272f79e6fcec694184fbc16",
+      "byte_length": 88864,
+      "retrieved_at": "2026-12-15T15:06:04.936031+00:00",
       "effective_from": null,
       "effective_until": null,
       "amendment_closure": "OPEN",
       "redistribution": "OFFICIAL_TEXT_EXCLUSION_CANDIDATE_REVIEW_REQUIRED",
-      "certification": "NOT_CERTIFIED"
+      "certification": "NOT_CERTIFIED",
+      "final_url": "https://www.sunat.gob.pe/legislacion/superin/2023/000138-2023.pdf",
+      "media_type": "application/pdf",
+      "acquisition_status": "BYTE_VERIFIED",
+      "rehash_match": true,
+      "storage_filename": "08cab8f4a3e879bcfc0bdd68483983a3395faebba272f79e6fcec694184fbc16.pdf"
     },
     {
       "id": "DOC-006",
@@ -138,15 +163,20 @@
       "kind": "technical",
       "cohort": "C01",
       "observed_on": "2026-12-15",
-      "raw_bytes_acquired": false,
-      "sha256": null,
-      "byte_length": null,
-      "retrieved_at": null,
+      "raw_bytes_acquired": true,
+      "sha256": "5cd43c9168e4f9700c162db2183e06875e143bce8998eb6af474448b07b2286d",
+      "byte_length": 2070772,
+      "retrieved_at": "2026-12-15T15:05:41.171814+00:00",
       "effective_from": null,
       "effective_until": null,
       "amendment_closure": "OPEN",
       "redistribution": "METADATA_ONLY_PENDING_RIGHTS",
-      "certification": "NOT_CERTIFIED"
+      "certification": "NOT_CERTIFIED",
+      "final_url": "https://cpe.sunat.gob.pe/sites/default/files/inline-files/guia%2Bxml%2Bfactura%2Bversion%202-1%2B1%2B0%20%282%29_0%20%282%29.pdf",
+      "media_type": "application/pdf",
+      "acquisition_status": "BYTE_VERIFIED",
+      "rehash_match": true,
+      "storage_filename": "5cd43c9168e4f9700c162db2183e06875e143bce8998eb6af474448b07b2286d.pdf"
     },
     {
       "id": "DOC-007",
@@ -169,7 +199,9 @@
       "effective_until": null,
       "amendment_closure": "OPEN",
       "redistribution": "METADATA_ONLY_PENDING_RIGHTS",
-      "certification": "NOT_CERTIFIED"
+      "certification": "NOT_CERTIFIED",
+      "acquisition_status": "FAILED",
+      "acquisition_error": "HTTP Error 403: Forbidden"
     },
     {
       "id": "DOC-008",
@@ -192,7 +224,9 @@
       "effective_until": null,
       "amendment_closure": "OPEN",
       "redistribution": "METADATA_ONLY_PENDING_RIGHTS",
-      "certification": "NOT_CERTIFIED"
+      "certification": "NOT_CERTIFIED",
+      "acquisition_status": "FAILED",
+      "acquisition_error": "HTTP Error 403: Forbidden"
     },
     {
       "id": "DOC-009",
@@ -207,15 +241,20 @@
       "kind": "technical",
       "cohort": "C01",
       "observed_on": "2026-12-15",
-      "raw_bytes_acquired": false,
-      "sha256": null,
-      "byte_length": null,
-      "retrieved_at": null,
+      "raw_bytes_acquired": true,
+      "sha256": "97f399ecc589971661385b396ca58c42440c1d4e8756f1cb103c1599e2afd4fb",
+      "byte_length": 854673,
+      "retrieved_at": "2026-12-15T15:05:41.859867+00:00",
       "effective_from": null,
       "effective_until": null,
       "amendment_closure": "OPEN",
       "redistribution": "METADATA_ONLY_PENDING_RIGHTS",
-      "certification": "NOT_CERTIFIED"
+      "certification": "NOT_CERTIFIED",
+      "final_url": "https://cpe.sunat.gob.pe/sites/default/files/2026-11/AjustesValidacionesCPEv20261125.xlsx",
+      "media_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "acquisition_status": "BYTE_VERIFIED",
+      "rehash_match": true,
+      "storage_filename": "97f399ecc589971661385b396ca58c42440c1d4e8756f1cb103c1599e2afd4fb.xlsx"
     },
     {
       "id": "DOC-010",
@@ -238,7 +277,9 @@
       "effective_until": null,
       "amendment_closure": "OPEN",
       "redistribution": "OFFICIAL_TEXT_EXCLUSION_CANDIDATE_REVIEW_REQUIRED",
-      "certification": "NOT_CERTIFIED"
+      "certification": "NOT_CERTIFIED",
+      "acquisition_status": "FAILED",
+      "acquisition_error": "<urlopen error timed out>"
     },
     {
       "id": "DOC-011",
@@ -253,15 +294,20 @@
       "kind": "normative",
       "cohort": "C03",
       "observed_on": "2026-12-15",
-      "raw_bytes_acquired": false,
-      "sha256": null,
-      "byte_length": null,
-      "retrieved_at": null,
+      "raw_bytes_acquired": true,
+      "sha256": "b865f191d3327673cb9197f34b61dd97c44be91b635b8995adb47054fb0c120a",
+      "byte_length": 268831,
+      "retrieved_at": "2026-12-15T15:05:43.630686+00:00",
       "effective_from": null,
       "effective_until": null,
       "amendment_closure": "OPEN",
       "redistribution": "OFFICIAL_TEXT_EXCLUSION_CANDIDATE_REVIEW_REQUIRED",
-      "certification": "NOT_CERTIFIED"
+      "certification": "NOT_CERTIFIED",
+      "final_url": "https://leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/32387-TXM.pdf",
+      "media_type": "application/pdf",
+      "acquisition_status": "BYTE_VERIFIED",
+      "rehash_match": true,
+      "storage_filename": "b865f191d3327673cb9197f34b61dd97c44be91b635b8995adb47054fb0c120a.pdf"
     },
     {
       "id": "DOC-012",
@@ -276,15 +322,20 @@
       "kind": "normative",
       "cohort": "C03",
       "observed_on": "2026-12-15",
-      "raw_bytes_acquired": false,
-      "sha256": null,
-      "byte_length": null,
-      "retrieved_at": null,
+      "raw_bytes_acquired": true,
+      "sha256": "d74eadde4d9970a350b6413052144a53f10f6d0697291b0df02e3e76d41cf9d9",
+      "byte_length": 194967,
+      "retrieved_at": "2026-12-15T15:06:05.108220+00:00",
       "effective_from": null,
       "effective_until": null,
       "amendment_closure": "OPEN",
       "redistribution": "OFFICIAL_TEXT_EXCLUSION_CANDIDATE_REVIEW_REQUIRED",
-      "certification": "NOT_CERTIFIED"
+      "certification": "NOT_CERTIFIED",
+      "final_url": "https://www.sunat.gob.pe/legislacion/igv/ley/capitul5.pdf",
+      "media_type": "application/pdf",
+      "acquisition_status": "BYTE_VERIFIED",
+      "rehash_match": true,
+      "storage_filename": "d74eadde4d9970a350b6413052144a53f10f6d0697291b0df02e3e76d41cf9d9.pdf"
     },
     {
       "id": "DOC-013",
@@ -299,15 +350,20 @@
       "kind": "normative",
       "cohort": "C03",
       "observed_on": "2026-12-15",
-      "raw_bytes_acquired": false,
-      "sha256": null,
-      "byte_length": null,
-      "retrieved_at": null,
+      "raw_bytes_acquired": true,
+      "sha256": "91b24c219daef30a579ad93b976e759625cf107e4e5485da27c76d9c8264b099",
+      "byte_length": 34105,
+      "retrieved_at": "2026-12-15T15:06:04.870135+00:00",
       "effective_from": null,
       "effective_until": null,
       "amendment_closure": "OPEN",
       "redistribution": "OFFICIAL_TEXT_EXCLUSION_CANDIDATE_REVIEW_REQUIRED",
-      "certification": "NOT_CERTIFIED"
+      "certification": "NOT_CERTIFIED",
+      "final_url": "https://www.sunat.gob.pe/legislacion/igv/ley/capitul5.htm",
+      "media_type": "text/html",
+      "acquisition_status": "BYTE_VERIFIED",
+      "rehash_match": true,
+      "storage_filename": "91b24c219daef30a579ad93b976e759625cf107e4e5485da27c76d9c8264b099.html"
     },
     {
       "id": "DOC-014",
@@ -322,15 +378,20 @@
       "kind": "technical",
       "cohort": "C02",
       "observed_on": "2026-12-15",
-      "raw_bytes_acquired": false,
-      "sha256": null,
-      "byte_length": null,
-      "retrieved_at": null,
+      "raw_bytes_acquired": true,
+      "sha256": "4fee48db0d583df7a76b3a1149ded08f774726ee6abb157cbdcc17985c284ea4",
+      "byte_length": 1817068,
+      "retrieved_at": "2026-12-15T15:06:05.666243+00:00",
       "effective_from": null,
       "effective_until": null,
       "amendment_closure": "OPEN",
       "redistribution": "METADATA_ONLY_PENDING_RIGHTS",
-      "certification": "NOT_CERTIFIED"
+      "certification": "NOT_CERTIFIED",
+      "final_url": "https://www2.sunat.gob.pe/orientacion/librosRegistros-Electronicos/descarga2/migeLibros/manuales/ManualUsuarioPVSIRE.pdf",
+      "media_type": "application/pdf",
+      "acquisition_status": "BYTE_VERIFIED",
+      "rehash_match": true,
+      "storage_filename": "4fee48db0d583df7a76b3a1149ded08f774726ee6abb157cbdcc17985c284ea4.pdf"
     },
     {
       "id": "DOC-015",
@@ -353,7 +414,8 @@
       "effective_until": null,
       "amendment_closure": "OPEN",
       "redistribution": "METADATA_ONLY_PENDING_RIGHTS",
-      "certification": "NOT_CERTIFIED"
+      "certification": "NOT_CERTIFIED",
+      "acquisition_status": "NOT_ATTEMPTED_SOFTWARE"
     },
     {
       "id": "DOC-016",
@@ -368,15 +430,20 @@
       "kind": "index",
       "cohort": "C03",
       "observed_on": "2026-12-15",
-      "raw_bytes_acquired": false,
-      "sha256": null,
-      "byte_length": null,
-      "retrieved_at": null,
+      "raw_bytes_acquired": true,
+      "sha256": "2f284353645d2ee8a37e560126c814397b4c5785e998457edc1897bd49cbbf64",
+      "byte_length": 17352,
+      "retrieved_at": "2026-12-15T15:06:05.290226+00:00",
       "effective_from": null,
       "effective_until": null,
       "amendment_closure": "OPEN",
       "redistribution": "METADATA_ONLY_PENDING_RIGHTS",
-      "certification": "NOT_CERTIFIED"
+      "certification": "NOT_CERTIFIED",
+      "final_url": "https://www.sunat.gob.pe/legislacion/igv/reglamento.html",
+      "media_type": "text/html",
+      "acquisition_status": "BYTE_VERIFIED",
+      "rehash_match": true,
+      "storage_filename": "2f284353645d2ee8a37e560126c814397b4c5785e998457edc1897bd49cbbf64.html"
     },
     {
       "id": "DOC-017",
@@ -399,7 +466,9 @@
       "effective_until": null,
       "amendment_closure": "OPEN",
       "redistribution": "METADATA_ONLY_PENDING_RIGHTS",
-      "certification": "NOT_CERTIFIED"
+      "certification": "NOT_CERTIFIED",
+      "acquisition_status": "FAILED",
+      "acquisition_error": "HTTP Error 403: Forbidden"
     },
     {
       "id": "DOC-018",
@@ -422,7 +491,9 @@
       "effective_until": null,
       "amendment_closure": "OPEN",
       "redistribution": "METADATA_ONLY_PENDING_RIGHTS",
-      "certification": "NOT_CERTIFIED"
+      "certification": "NOT_CERTIFIED",
+      "acquisition_status": "FAILED",
+      "acquisition_error": "HTTP Error 403: Forbidden"
     },
     {
       "id": "DOC-019",
@@ -437,15 +508,20 @@
       "kind": "index",
       "cohort": "C02",
       "observed_on": "2026-12-15",
-      "raw_bytes_acquired": false,
-      "sha256": null,
-      "byte_length": null,
-      "retrieved_at": null,
+      "raw_bytes_acquired": true,
+      "sha256": "e949908f2d6558e609407668ab0a55d1f65b90f287cbfdfd5a13e6786f200617",
+      "byte_length": 135464,
+      "retrieved_at": "2026-12-15T15:06:06.159409+00:00",
       "effective_from": null,
       "effective_until": null,
       "amendment_closure": "OPEN",
       "redistribution": "METADATA_ONLY_PENDING_RIGHTS",
-      "certification": "NOT_CERTIFIED"
+      "certification": "NOT_CERTIFIED",
+      "final_url": "https://www2.sunat.gob.pe/pdt/pdtdown/independientes/independientes.htm",
+      "media_type": "text/html; charset=utf-8",
+      "acquisition_status": "BYTE_VERIFIED",
+      "rehash_match": true,
+      "storage_filename": "e949908f2d6558e609407668ab0a55d1f65b90f287cbfdfd5a13e6786f200617.html"
     },
     {
       "id": "DOC-020",
@@ -460,15 +536,20 @@
       "kind": "guidance",
       "cohort": "C03",
       "observed_on": "2026-12-15",
-      "raw_bytes_acquired": false,
-      "sha256": null,
-      "byte_length": null,
-      "retrieved_at": null,
+      "raw_bytes_acquired": true,
+      "sha256": "4956464e7d5d6b20e87fecdc44799433fdd5977e0519c9052676e858e89d8a9a",
+      "byte_length": 92150,
+      "retrieved_at": "2026-12-15T15:06:06.561978+00:00",
       "effective_from": null,
       "effective_until": null,
       "amendment_closure": "OPEN",
       "redistribution": "METADATA_ONLY_PENDING_RIGHTS",
-      "certification": "NOT_CERTIFIED"
+      "certification": "NOT_CERTIFIED",
+      "final_url": "https://orientacion.sunat.gob.pe/3053-concepto-tasa-y-operaciones-gravadas-igv-empresas",
+      "media_type": "text/html; charset=UTF-8",
+      "acquisition_status": "BYTE_VERIFIED",
+      "rehash_match": true,
+      "storage_filename": "4956464e7d5d6b20e87fecdc44799433fdd5977e0519c9052676e858e89d8a9a.html"
     },
     {
       "id": "DOC-021",
@@ -483,15 +564,20 @@
       "kind": "index",
       "cohort": "context",
       "observed_on": "2026-12-15",
-      "raw_bytes_acquired": false,
-      "sha256": null,
-      "byte_length": null,
-      "retrieved_at": null,
+      "raw_bytes_acquired": true,
+      "sha256": "66b865ecc56632dca4060e8bec49ef3489b01f42bcadcda0b3a462c14d0573ba",
+      "byte_length": 7855,
+      "retrieved_at": "2026-12-15T15:06:06.736169+00:00",
       "effective_from": null,
       "effective_until": null,
       "amendment_closure": "OPEN",
       "redistribution": "METADATA_ONLY_PENDING_RIGHTS",
-      "certification": "NOT_CERTIFIED"
+      "certification": "NOT_CERTIFIED",
+      "final_url": "https://leyes.congreso.gob.pe/DetLeyNume_1p.aspx?xNorma=3&xNumero=822&xTipoNorma=3",
+      "media_type": "text/html; charset=utf-8",
+      "acquisition_status": "BYTE_VERIFIED",
+      "rehash_match": true,
+      "storage_filename": "66b865ecc56632dca4060e8bec49ef3489b01f42bcadcda0b3a462c14d0573ba.html"
     },
     {
       "id": "DOC-022",
@@ -514,7 +600,9 @@
       "effective_until": null,
       "amendment_closure": "OPEN",
       "redistribution": "METADATA_ONLY_PENDING_RIGHTS",
-      "certification": "NOT_CERTIFIED"
+      "certification": "NOT_CERTIFIED",
+      "acquisition_status": "FAILED",
+      "acquisition_error": "HTTP Error 403: Forbidden"
     },
     {
       "id": "DOC-023",
@@ -537,7 +625,14 @@
       "effective_until": null,
       "amendment_closure": "OPEN",
       "redistribution": "METADATA_ONLY_PENDING_RIGHTS",
-      "certification": "NOT_CERTIFIED"
+      "certification": "NOT_CERTIFIED",
+      "acquisition_status": "FAILED",
+      "acquisition_error": "HTTP Error 403: Forbidden"
     }
-  ]
+  ],
+  "acquisition_counts": {
+    "verified": 15,
+    "failed": 7,
+    "not_attempted": 1
+  }
 }

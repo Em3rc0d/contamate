@@ -11,7 +11,7 @@
     "INDEX_OR_EXCERPT": 7,
     "VIEWED_HTML": 7
   },
-  "pinned_sources": 0,
+  "pinned_sources": 15,
   "extracted_rules": 0,
   "certified_rules": 0,
   "independent_reviews": 0,
@@ -20,11 +20,17 @@
   "commercial_allowed": false,
   "next": "MK2-A-R1-CONTINUE",
   "blockers": [
-    "raw bytes unavailable: local DNS/download failure and remote device offline",
-    "source-specific rights and amendment closure",
+    "XSD/XSL and portal HTTP 403; El Peruano timeout",
+    "PVSIRE binary intentionally deferred",
+    "document identity/content review; source-specific rights and amendment closure",
     "applicable pilot period not frozen",
     "independent reviews and professional validation",
     "tool selection and gold corpus",
     "existing MK0/MK1 acceptance"
-  ]
+  ],
+  "acquisition_counts": {
+    "verified": 15,
+    "failed": 7,
+    "not_attempted": 1
+  }
 }
