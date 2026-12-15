@@ -1,0 +1,107 @@
+{
+  "old_rehash": [
+    {
+      "id": "DOC-011",
+      "status": "MATCH",
+      "sha256": "b865f191d3327673cb9197f34b61dd97c44be91b635b8995adb47054fb0c120a",
+      "bytes": 268831
+    },
+    {
+      "id": "DOC-012",
+      "status": "MATCH",
+      "sha256": "d74eadde4d9970a350b6413052144a53f10f6d0697291b0df02e3e76d41cf9d9",
+      "bytes": 194967
+    }
+  ],
+  "new_acquisitions": [
+    {
+      "id": "NORM-001",
+      "url": "https://www.mef.gob.pe/contenidos/conta_publ/documentac/Resolucion_CNC002_2019EF30.pdf",
+      "status": "FAILED",
+      "error": "unexpected content"
+    },
+    {
+      "id": "NORM-002",
+      "url": "https://www.mef.gob.pe/contenidos/conta_publ/documentac/PCGE_2019.pdf",
+      "status": "FAILED",
+      "error": "unexpected content"
+    },
+    {
+      "id": "NORM-003",
+      "url": "https://orientacion.sunat.gob.pe/3053-concepto-tasa-y-operaciones-gravadas-igv-empresas",
+      "final_url": "https://orientacion.sunat.gob.pe/3053-concepto-tasa-y-operaciones-gravadas-igv-empresas",
+      "status": "BYTES_PINNED_NOT_SEMANTICALLY_REVIEWED",
+      "sha256": "4956464e7d5d6b20e87fecdc44799433fdd5977e0519c9052676e858e89d8a9a",
+      "bytes": 92150,
+      "media_type": "text/html; charset=UTF-8",
+      "retrieved_at": "2026-12-15T22:20:24.085686+00:00",
+      "storage_filename": "4956464e7d5d6b20e87fecdc44799433fdd5977e0519c9052676e858e89d8a9a.html"
+    },
+    {
+      "id": "NORM-004",
+      "url": "https://orientacion.sunat.gob.pe/reduccion-del-igv-para-restaurantes-hoteles-y-alojamiento-turisticos-1",
+      "final_url": "https://orientacion.sunat.gob.pe/reduccion-del-igv-para-restaurantes-hoteles-y-alojamiento-turisticos-1",
+      "status": "BYTES_PINNED_NOT_SEMANTICALLY_REVIEWED",
+      "sha256": "432d7b16aee9301af6cacd847c8a9a79bcd5e5afd8ddff2bdd0bd0c5e396a432",
+      "bytes": 91288,
+      "media_type": "text/html; charset=UTF-8",
+      "retrieved_at": "2026-12-15T22:20:24.081607+00:00",
+      "storage_filename": "432d7b16aee9301af6cacd847c8a9a79bcd5e5afd8ddff2bdd0bd0c5e396a432.html"
+    },
+    {
+      "id": "NORM-001-ALT",
+      "url": "https://busquedas.elperuano.pe/dispositivo/NL/1772236-1",
+      "status": "FAILED",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "id": "NORM-002-ALT",
+      "url": "https://www.mef.gob.pe/contenidos/conta_publ/pcge/PCGE_2019.pdf",
+      "status": "FAILED",
+      "error": "unexpected content"
+    },
+    {
+      "id": "NORM-005",
+      "url": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjQ1ODk3/pdf",
+      "final_url": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjQ1ODk3/pdf",
+      "status": "BYTES_PINNED_NOT_SEMANTICALLY_REVIEWED",
+      "sha256": "1be30ee5771c51251cad8fec1f54aacf9bbb4f5a5f77357e65e0dfc7fc5c4c2b",
+      "bytes": 381182,
+      "media_type": "application/pdf; charset=UTF-8",
+      "retrieved_at": "2026-12-15T22:20:58.578349+00:00",
+      "storage_filename": "1be30ee5771c51251cad8fec1f54aacf9bbb4f5a5f77357e65e0dfc7fc5c4c2b.pdf"
+    }
+  ],
+  "note": "Originals remain private; byte receipt only; no semantic validity implied.",
+  "pdf_anchor_checks": [
+    {
+      "id": "DOC-011",
+      "pages": 6,
+      "selected_pages_zero_based": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "anchors": {
+        "0.5 %": true,
+        "Vacatio legis": true,
+        "Artículo 76": true,
+        "14 %": true
+      }
+    },
+    {
+      "id": "DOC-012",
+      "pages": 6,
+      "selected_pages_zero_based": [
+        0,
+        5
+      ],
+      "anchors": {
+        "32387": true,
+        "base imponible": true,
+        "14 %": true
+      }
+    }
+  ]
+}

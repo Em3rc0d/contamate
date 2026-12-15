@@ -33,3 +33,6 @@ User rejects external accountant review. Under MK2-PRE-D-SCOPE-002, technical pi
 
 ## Revision 4 — isolated prototype authorization
 MK2-D-PROTOTYPE-GATE-001 records user GO to build an isolated synthetic technical prototype with coordinator-sealed cases and separate deterministic oracle. Does not claim independently accepted Gold, relax normative certification or authorize product implementation/integration. Previous gates retained for stronger claims.
+
+## Revision 5 — bounded normative source research
+MK2-E-NORMATIVE-SCOPE-001 opens separate candidate source research for PE-N01 and acquisition for PE-N02. No admitted normative rules, engine extraction or implementation. Proposed February 2026 period not closed. User's no-external-accountant decision retained; no professional signoff claimed. All prior normative certification gates remain.

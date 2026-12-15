@@ -1,0 +1,5 @@
+# Normative mining — scope gate
+
+2026-12-15. Bounded research GO only; no admitted statutory rules. Rehashed DOC-011 and DOC-012 and checked selected PDF anchors; inspected official web PDF page images and text. Three additional sources stored privately; four acquisition attempts failed (MEF resolution PDF, PCGE two URLs and alternative El Peruano resolution). Web text was available for resolution and plan, not local bytes. Do not equate hash with legal validity or assume web text equals newly downloaded bytes until reconciled. See normative-source-receipt.json and MK2-E-NORMATIVE-SCOPE-001.json.
+
+First cohort: 2026-02 proposed historical scope for conditional general IGV/IPM composition and exact arithmetic only. The observed 2026 general components are 15.5% and 2.5%; Ley32219 and SUNAT guidance give a special 10.5% combined counterexample for eligible MYPE. Future rate schedule not guaranteed. PCGE edition/code lookup is a separate accounting cohort, held pending byte acquisition and authority closure. No external accountant under user decision, no independent review or certification. No implementation. All originals private; no redistributed source bytes.

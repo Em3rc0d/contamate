@@ -1,0 +1,215 @@
+{
+  "id": "MK2-E-NORMATIVE-SCOPE-001",
+  "date": "2026-12-15",
+  "baseline_commit": "452070996ab44cb61e9238f2f3ffef130d7aaa7e",
+  "decision": "GO_BOUNDED_SOURCE_RESEARCH_ONLY_NORMATIVE_ADMISSION_HOLD",
+  "authority": "User authorized normative knowledge mining and scope gate; existing no-external-accountant direction retained. Research of source facts and candidate hypotheses only, no normative admission or implementation.",
+  "historical_period_candidate": {
+    "from": "2026-02-01",
+    "through": "2026-02-28",
+    "status": "PROPOSED_NOT_CLOSED",
+    "reason": "Completed historic month after observed phase-in; compatible with synthetic lab declared period. Not a legal applicability finding."
+  },
+  "first_cohort": {
+    "id": "PE-N01",
+    "name": "General IGV/IPM rate composition and conditional exact gross tax",
+    "status": "GO_RESEARCH_ONLY",
+    "constraints": [
+      "Synthetic domestic ordinary general-rate operation as explicit premise; no automatic tax classification",
+      "Separate date of tax event from document date; missing or conflicting evidence abstains",
+      "No rounded amount evaluation until authoritative rule and precision semantics settled; exact cent-representable subset only",
+      "No filing, credit, fiscal compliance, real records or automatic accounting posting"
+    ]
+  },
+  "second_cohort": {
+    "id": "PE-N02",
+    "name": "PCGE 2019 edition and account-code catalog",
+    "status": "HOLD_BYTE_ACQUISITION",
+    "constraints": [
+      "Edition-specific exact lookup, not automatic account assignment or accounting validity",
+      "Respect entity-defined extensions and SBS exclusion",
+      "No NIIF text redistribution"
+    ]
+  },
+  "sources": [
+    {
+      "id": "DOC-011",
+      "role": "PRIMARY_LEGISLATION",
+      "url": "https://leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/32387-TXM.pdf",
+      "locators": [
+        "PDF p.1 art.2",
+        "PDF p.3 cuarta DCF",
+        "PDF p.4 primera DCM, art.76 DL776",
+        "PDF p.5 tercera DCM, art.17 DL821"
+      ],
+      "status": "LOCAL_HASH_REVERIFIED_WEB_TEXT_AND_PAGE_IMAGES_OBSERVED",
+      "sha256": "b865f191d3327673cb9197f34b61dd97c44be91b635b8995adb47054fb0c120a"
+    },
+    {
+      "id": "DOC-012",
+      "role": "OFFICIAL_COMPILATION",
+      "url": "https://www.sunat.gob.pe/legislacion/igv/ley/capitul5.pdf",
+      "locators": [
+        "PDF p.1 arts.12–13",
+        "PDF pp.5–6 art.17 and amendment notes"
+      ],
+      "status": "LOCAL_HASH_REVERIFIED_WEB_TEXT_AND_PAGE_IMAGES_OBSERVED",
+      "sha256": "d74eadde4d9970a350b6413052144a53f10f6d0697291b0df02e3e76d41cf9d9"
+    },
+    {
+      "id": "NORM-003",
+      "role": "OFFICIAL_GUIDANCE",
+      "url": "https://orientacion.sunat.gob.pe/3053-concepto-tasa-y-operaciones-gravadas-igv-empresas",
+      "locators": [
+        "Concepto, tasa y operaciones gravadas; table by fiscal year"
+      ],
+      "status": "LOCAL_BYTES_PINNED_WEB_OBSERVED_NOT_BYTE_CONTENT_RECONCILED",
+      "sha256": "4956464e7d5d6b20e87fecdc44799433fdd5977e0519c9052676e858e89d8a9a"
+    },
+    {
+      "id": "NORM-004",
+      "role": "OFFICIAL_GUIDANCE",
+      "url": "https://orientacion.sunat.gob.pe/reduccion-del-igv-para-restaurantes-hoteles-y-alojamiento-turisticos-1",
+      "locators": [
+        "2026/2027 rate table; eligibility and loss/reentry guidance"
+      ],
+      "status": "LOCAL_BYTES_PINNED_WEB_OBSERVED_NOT_BYTE_CONTENT_RECONCILED",
+      "sha256": "432d7b16aee9301af6cacd847c8a9a79bcd5e5afd8ddff2bdd0bd0c5e396a432"
+    },
+    {
+      "id": "NORM-005",
+      "role": "PRIMARY_PUBLICATION_COPY",
+      "url": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjQ1ODk3/pdf",
+      "locators": [
+        "El Peruano printed p.8, 2024-12-29; Ley 32219 art. único modifying arts.1,3,4 Ley31556"
+      ],
+      "status": "LOCAL_BYTES_PINNED_WEB_TEXT_OBSERVED_NOT_BYTE_CONTENT_RECONCILED",
+      "sha256": "1be30ee5771c51251cad8fec1f54aacf9bbb4f5a5f77357e65e0dfc7fc5c4c2b"
+    },
+    {
+      "id": "NORM-001",
+      "role": "PRIMARY_RESOLUTION",
+      "url": "https://www.mef.gob.pe/contenidos/conta_publ/documentac/Resolucion_CNC002_2019EF30.pdf",
+      "locators": [
+        "PDF pp.1–2 arts.1–3"
+      ],
+      "status": "WEB_PAGE_OBSERVED_LOCAL_ACQUISITION_FAILED",
+      "sha256": null
+    },
+    {
+      "id": "NORM-002-ALT",
+      "role": "OFFICIAL_APPROVED_PLAN_CANDIDATE",
+      "url": "https://www.mef.gob.pe/contenidos/conta_publ/pcge/PCGE_2019.pdf",
+      "locators": [
+        "PDF p.1 cover; p.5 introduction; p.17 chapter I E; chapter II catalog"
+      ],
+      "status": "WEB_PAGE_OBSERVED_LOCAL_ACQUISITION_FAILED",
+      "sha256": null
+    }
+  ],
+  "candidates": [
+    {
+      "id": "PE-IGV-C01",
+      "kind": "TEMPORAL_REFERENCE",
+      "claim": "General rate composition under observed Ley32387 schedule; 2026 IGV 1550 basis points, IPM 250, combined 1800.",
+      "sources": [
+        "DOC-011",
+        "DOC-012",
+        "NORM-003"
+      ],
+      "conditions": [
+        "Explicit general-rate treatment as a synthetic premise; relevant tax event date within proposed February 2026 period",
+        "No exemptions, non-taxable, export, special rate, mixed operation or unresolved facts"
+      ],
+      "remaining": [
+        "Prior baseline and all applicable amendments/exception chain to target date",
+        "Confirm pinned guidance content",
+        "Separate tax-event date from invoice issue date"
+      ],
+      "status": "CANDIDATE_NOT_ADMITTED"
+    },
+    {
+      "id": "PE-IGV-C02",
+      "kind": "CONDITIONAL_ARITHMETIC",
+      "claim": "Article 12 relates gross tax to applicable rate and taxable base. Conditional exact comparison can be modeled only after tax base and rate are independently established as premises.",
+      "sources": [
+        "DOC-012",
+        "DOC-011"
+      ],
+      "conditions": [
+        "Declared nonnegative PEN taxable base; declared known general-rate operation",
+        "Exact rational result representable in cents; otherwise abstain until rounding authority established"
+      ],
+      "remaining": [
+        "Base determination and taxable event dependencies; rounding and CPE mapping not admitted",
+        "Do not compute credit or payable liability"
+      ],
+      "status": "CANDIDATE_NOT_ADMITTED"
+    },
+    {
+      "id": "PE-IGV-C03",
+      "kind": "COUNTEREXAMPLE",
+      "claim": "Special eligible MYPE regime in 2026 uses IGV 800 basis points; observed guidance combined with IPM 250 = 1050.",
+      "sources": [
+        "NORM-005",
+        "NORM-004",
+        "DOC-011"
+      ],
+      "conditions": [
+        "Eligibility not inferred from sector alone"
+      ],
+      "remaining": [
+        "Ley31556 art.2, DS237-2022-EF and amendments, effective date and eligibility chain"
+      ],
+      "status": "EXCLUSION_WITNESS_NOT_EXECUTABLE"
+    },
+    {
+      "id": "PE-PCGE-C01",
+      "kind": "EDITION_REFERENCE",
+      "claim": "Resolution 002-2019-EF/30 approved PCGE with mandatory use beginning 2020-01-01 where applicable and specific SBS-supervised regime.",
+      "sources": [
+        "NORM-001",
+        "NORM-002-ALT"
+      ],
+      "conditions": [
+        "Entity scope and plan edition explicitly known"
+      ],
+      "remaining": [
+        "Acquire exact bytes and review later resolutions and rights"
+      ],
+      "status": "WEB_OBSERVATION_ONLY"
+    },
+    {
+      "id": "PE-PCGE-C02",
+      "kind": "CATALOG_RESEARCH",
+      "claim": "PCGE account existence/hierarchy lookup is distinct from correct posting, policy selection or tax treatment; allow entity-defined detail where applicable.",
+      "sources": [
+        "NORM-002-ALT"
+      ],
+      "conditions": [
+        "Exact approved edition and catalog locator; distinguish official code from local extension"
+      ],
+      "remaining": [
+        "Pin approved plan and distinguish catalog content from NIIF references; no redistribution pending review"
+      ],
+      "status": "WEB_OBSERVATION_ONLY"
+    }
+  ],
+  "counterexamples": [
+    "Final amended IGV 14% is not the 2026 component due to fourth DCF progressive implementation",
+    "18% cannot be universal for all invoices; special rates and exclusions",
+    "IssueDate alone does not establish taxable event",
+    "A code present in PCGE does not establish correct recognition or journal entry"
+  ],
+  "gates": {
+    "source_research": "GO",
+    "formal_candidate_research": "GO_WITHIN_SCOPE",
+    "normative_rule_admission": "HOLD",
+    "normative_extraction_into_engine": "HOLD",
+    "implementation": "HOLD",
+    "certification": "HOLD",
+    "commercial": "HOLD"
+  },
+  "next": "PE-N01 source closure and adversarial candidate model: acquire prior IGV/IPM provisions, eligibility and relevant temporal dependencies, reconcile exact pinned bytes, establish conditions and explicit abstentions; do not reopen GUI. PCGE alternative official acquisition can proceed in parallel.",
+  "limits": "No independent review, no external accountant, no complete temporal authority or rights closure; no tax advice/certification. Three new files pinned, four acquisition attempts failed; two prior hashes/selected anchor checks matched. No change to technical engine or existing corpus manifest; separate acquisition supplement."
+}

@@ -10,3 +10,6 @@ OASIS official standard notices (https://docs.oasis-open.org/ubl/os-UBL-2.1/UBL-
 
 ## PRE-D notice inventory
 See PRE-D-RIGHTS.json; 14 members rehashed, notice indicators observed. No blanket clearance or project license choice.
+
+## Normative source research supplement
+Three additional files privately acquired under MK2-E-NORMATIVE-SCOPE-001; no distribution of originals, no blanket license. Official guidance and PCGE/NIIF references require differentiated rights handling. See normative-source-receipt.json.
