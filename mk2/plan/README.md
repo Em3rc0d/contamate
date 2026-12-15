@@ -12,3 +12,6 @@
 | G | Controlled pilot | professional review, existing MK0/MK1 blockers addressed |
 
 Work order for next phase MK2-A-R1: coordinator owns public source acquisition and evidence manifest only; independent reviewers receive source versions and extraction task, not other reviewers' answers. Produce manifest, extraction provenance, amendment graph, rights decisions, blockers and independent review handoff. No private records or production code. Independent reviewer acceptance requires actual reviewer outputs, not coordinator simulation. No claim of their availability.
+
+## R3 decision
+MK2-B-TECH may investigate the frozen technical pilot conditional on lawful source use and independent review. Normative B and implementation remain blocked. Track recovery separately.

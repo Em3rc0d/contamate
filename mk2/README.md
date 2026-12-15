@@ -1,5 +1,5 @@
 # MK2 — Peruvian Accounting Knowledge & Formal Verification
 
-Status: MK2-A-R2 PARTIAL / TEMPORAL_AUTHORITY_HOLD / IMPLEMENTATION_HOLD / COMMERCIAL_HOLD.
+Status: MK2-A-R3 TECHNICAL RESEARCH SCOPE FROZEN / NORMATIVE HOLD / IMPLEMENTATION HOLD / COMMERCIAL HOLD.
 
-28/37 document references acquired and rehashed; zero certified rules. Originals held locally, not in Git. See [R2 report](mining-site/A-R2-REPORT.md), [manifest](mining-site/document-manifest.json), [temporal authority](mining-site/TEMPORAL_AUTHORITY.json), [state](STATE.json), [PREREG](PREREG.md), [epistemic boundary](WHAT_LEAN_PROVES.md), [plan](plan/README.md) and [gates](test/README.md). MK0/MK1 remain open; no production changes. Next: resolve missing technical artifacts and temporal/rights closure before B.
+29/38 references acquired; zero certified rules. See [R3 report](mining-site/A-R3-REPORT.md), [pilot scope](PILOT_SCOPE.json), [manifest](mining-site/document-manifest.json), [preregistration](PREREG.md), [state](STATE.json), [plan](plan/README.md). Next: bounded MK2-B-TECH; normative recovery open. Originals held locally; no runtime changes.

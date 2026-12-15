@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-15",
-  "status": "NOT_CLOSED",
+  "status": "NORMATIVE_NOT_CLOSED",
   "pilot_period": null,
   "observations": [
     {
@@ -43,5 +43,7 @@
       "status": "VERSION_COMPATIBILITY_OPEN",
       "url": "https://cpe.sunat.gob.pe/guias-y-manuales"
     }
-  ]
+  ],
+  "technical_pilot_scope": "MK2-PILOT-TECH-001",
+  "technical_baseline_date": "2013-11-04"
 }

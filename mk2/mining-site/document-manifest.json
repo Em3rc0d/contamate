@@ -1,5 +1,5 @@
 {
-  "schema_version": "0.3.0",
+  "schema_version": "0.4.0",
   "stage": "PARTIAL_BYTE_ACQUISITION",
   "observed_on": "2026-12-15",
   "counts": {
@@ -8,7 +8,7 @@
     "INDEX_OR_EXCERPT": 7,
     "VIEWED_HTML": 7
   },
-  "pinned_sources": 28,
+  "pinned_sources": 29,
   "documents": [
     {
       "id": "DOC-001",
@@ -201,7 +201,8 @@
       "redistribution": "METADATA_ONLY_PENDING_RIGHTS",
       "certification": "NOT_CERTIFIED",
       "acquisition_status": "FAILED",
-      "acquisition_error": "HTTP Error 403: Forbidden"
+      "acquisition_error": "HTTP Error 403: Forbidden",
+      "last_attempt_phase": "MK2-A-R3"
     },
     {
       "id": "DOC-008",
@@ -226,7 +227,8 @@
       "redistribution": "METADATA_ONLY_PENDING_RIGHTS",
       "certification": "NOT_CERTIFIED",
       "acquisition_status": "FAILED",
-      "acquisition_error": "HTTP Error 403: Forbidden"
+      "acquisition_error": "HTTP Error 403: Forbidden",
+      "last_attempt_phase": "MK2-A-R3"
     },
     {
       "id": "DOC-009",
@@ -1017,10 +1019,39 @@
       "retrieved_at": null,
       "acquisition_status": "FAILED",
       "acquisition_error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "DOC-038",
+      "authority": "OASIS Open",
+      "title": "Universal Business Language 2.1 official distribution",
+      "url": "https://docs.oasis-open.org/ubl/os-UBL-2.1/UBL-2.1.zip",
+      "format": "ZIP",
+      "kind": "technical_standard",
+      "cohort": "C01",
+      "scope": "GENERIC_UBL_ONLY_NOT_SUNAT_PROFILE",
+      "observed_on": "2026-12-15",
+      "version_observed": "OASIS Standard 2013-11-04",
+      "locator": "xsd/maindoc/UBL-Invoice-2.1.xsd",
+      "access_status": "BYTE_VERIFIED",
+      "raw_bytes_acquired": true,
+      "sha256": "60b80d76394a8a2add90723ecb8e0e2e9d826775de9749df37a72d60703f86ed",
+      "byte_length": 57926016,
+      "retrieved_at": "2026-12-15T15:28:29.062058+00:00",
+      "final_url": "https://docs.oasis-open.org/ubl/os-UBL-2.1/UBL-2.1.zip",
+      "media_type": "application/zip",
+      "acquisition_status": "BYTE_VERIFIED",
+      "rehash_match": true,
+      "storage_filename": "60b80d76394a8a2add90723ecb8e0e2e9d826775de9749df37a72d60703f86ed.zip",
+      "publication_date": "2013-11-04",
+      "effective_from": null,
+      "effective_until": null,
+      "amendment_closure": "NOT_APPLICABLE_TO_VERSION_PINNED_GENERIC_SCHEMA",
+      "redistribution": "METADATA_ONLY_PENDING_RIGHTS",
+      "certification": "NOT_CERTIFIED"
     }
   ],
   "acquisition_counts": {
-    "verified": 28,
+    "verified": 29,
     "failed": 8,
     "not_attempted": 1
   }

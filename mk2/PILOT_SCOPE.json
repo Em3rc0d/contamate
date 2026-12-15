@@ -1,0 +1,48 @@
+{
+  "id": "MK2-PILOT-TECH-001",
+  "revision": 1,
+  "status": "FROZEN_RESEARCH_SCOPE_ONLY",
+  "decision": "PIVOT_STRUCTURAL_ONLY_WITH_NORMATIVE_TRACK_HELD",
+  "date": "2026-12-15",
+  "source_baseline": [
+    {
+      "id": "DOC-038",
+      "sha256": "60b80d76394a8a2add90723ecb8e0e2e9d826775de9749df37a72d60703f86ed",
+      "invoice_member": "xsd/maindoc/UBL-Invoice-2.1.xsd",
+      "member_sha256": "40fae8cb436f3a9506d7acce65ba162caef3b0bed4d5cbc0992b2153ded4edf4",
+      "dependency_manifest": "mining-site/oasis-invoice-dependencies.json"
+    },
+    {
+      "id": "DOC-009",
+      "sha256": "97f399ecc589971661385b396ca58c42440c1d4e8756f1cb103c1599e2afd4fb",
+      "role": "inspection only; excluded from normative validation"
+    }
+  ],
+  "levels": [
+    "L0",
+    "L1",
+    "L2"
+  ],
+  "in_scope": [
+    "hash/byte provenance and exact field locators",
+    "generic OASIS UBL 2.1 Invoice structural semantics against pinned distribution (no Peru-profile conformance claim)",
+    "synthetic cross-document reconciliation using explicitly declared internal comparison contract",
+    "exact arithmetic over declared synthetic inputs; no statutory tax rates or rounded tax calculations"
+  ],
+  "out_of_scope": [
+    "SUNAT-specific XSD/XSL conformity",
+    "RCE/SIRE normative file conformance or obligation",
+    "IGV applicability, credit, rate and tax calculation",
+    "acceptance by SUNAT, signatures, real records, submission, SOL",
+    "production integration"
+  ],
+  "historical_tax_period": null,
+  "period_rationale": "generic technical edition pinned; legal period remains open",
+  "gold_labels_frozen": false,
+  "implementation_allowed": false,
+  "commercial_allowed": false,
+  "technical_research_allowed": true,
+  "normative_extraction_allowed": false,
+  "certification_allowed": false,
+  "rights": "private originals; no redistribution; source-specific rights review open"
+}

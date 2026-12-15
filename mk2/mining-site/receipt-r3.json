@@ -1,0 +1,63 @@
+{
+  "rows": [
+    {
+      "id": "DOC-007",
+      "url": "https://cpe.sunat.gob.pe/sites/default/files/inline-files/Archivos%20XSD%20%281%29.zip",
+      "status": "FAILED",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "DOC-008",
+      "url": "https://cpe.sunat.gob.pe/sites/default/files/2026-11/XSL%20Actualizado%20al%2017112026_2.zip",
+      "status": "FAILED",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "DOC-038",
+      "url": "https://docs.oasis-open.org/ubl/os-UBL-2.1/UBL-2.1.zip",
+      "final_url": "https://docs.oasis-open.org/ubl/os-UBL-2.1/UBL-2.1.zip",
+      "http_status": 200,
+      "media_type": "application/zip",
+      "retrieved_at": "2026-12-15T15:28:29.062058+00:00",
+      "archive_members": 1715,
+      "invoice_schema_member": "xsd/maindoc/UBL-Invoice-2.1.xsd",
+      "invoice_schema_sha256": "40fae8cb436f3a9506d7acce65ba162caef3b0bed4d5cbc0992b2153ded4edf4",
+      "status": "BYTE_VERIFIED",
+      "sha256": "60b80d76394a8a2add90723ecb8e0e2e9d826775de9749df37a72d60703f86ed",
+      "byte_length": 57926016,
+      "filename": "60b80d76394a8a2add90723ecb8e0e2e9d826775de9749df37a72d60703f86ed.zip",
+      "rehash_match": true
+    }
+  ],
+  "workbook_metadata": {
+    "id": "DOC-009",
+    "sha256": "97f399ecc589971661385b396ca58c42440c1d4e8756f1cb103c1599e2afd4fb",
+    "crc_ok": true,
+    "sheets": [
+      "General ",
+      "Firma",
+      "Retenciones1_0",
+      "Percepciones1_0",
+      "Comunicación de Baja1_0",
+      "Resumen Diario1_1",
+      "Resumen de reversiones1_0",
+      "Factura2_0",
+      "Boleta2_0",
+      "NotaCredito2_0",
+      "NotaDebito2_0",
+      "LiquidacionCompra2_0",
+      "DAE-Adquirente2_0",
+      "DAE-Operador2_0",
+      "DAE-SEAE",
+      "DOAE-Atribución",
+      "CDR-OSE-Resumen",
+      "CDR-OSE-Comprobante",
+      "CódigosRetorno",
+      "Catálogos",
+      "Listados",
+      "Parámetros",
+      "Control de Cambios"
+    ],
+    "sheet_count": 23
+  }
+}
