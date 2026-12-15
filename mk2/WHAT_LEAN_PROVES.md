@@ -1,0 +1,11 @@
+# Epistemic boundary (proposed, not a proof report)
+
+| Level | Permitted claim | Required evidence |
+|---|---|---|
+| L0 | Identity and integrity of a retrieved artifact | Original bytes, source URI, SHA-256, acquisition time; hash alone does not prove authenticity |
+| L1 | Document conforms to specified structural checks | Pinned schema, parser, cases, exact field location |
+| L2 | An arithmetic invariant holds for given inputs | Exact decimal/integer/rational semantics, explicit rounding and tests/proof |
+| L3 | A modeled rule follows from explicit premises | Reviewed normative mapping, time/applicability, executable check and/or proof |
+| L4 | Professional accounting/tax judgment | Qualified human review; no automatic certification |
+
+Lean 4 is a candidate for universal invariants and conditional rules, not yet selected or installed. If adopted, forbid sorry/admit and unapproved axioms; audit transitive dependencies; use negative mutations and compare generated formal model against runtime. Proving a theorem does not prove parser correctness, legal interpretation, source validity, completeness or actual SUNAT acceptance. A sample check is not a universally quantified proof. PASS is local to one rule and input, never COMPLIANT. Separate verdict (PASS/FAIL/UNKNOWN/UNSUPPORTED/REQUIRES_REVIEW) from certification status. Missing facts, uncertain applicability or conflicting authoritative sources do not default to PASS.

@@ -1,0 +1,14 @@
+# Phase plan and authority
+
+| Phase | Deliverable | Exit evidence |
+|---|---|---|
+| A0 | Prospective preregistration, source discovery | initial protocol and candidate registry |
+| A-R1 | Source acquisition / rights / temporal closure | pinned bytes and locators, rights assessment, amendment graph |
+| B | Independent extraction and domain modeling | rule candidates, exceptions, discrepancy ledger |
+| C | Formal design and verification-tool selection | typed schema, ADR, frozen gold suite, professional review |
+| D | Bounded implementation after explicit gate | deterministic checks, optional Lean proofs |
+| E | Adversarial certification | mutation results, axiom audit if Lean, parity and external check reports |
+| F | Integration feasibility | offline security, regression and measured benefit |
+| G | Controlled pilot | professional review, existing MK0/MK1 blockers addressed |
+
+Work order for next phase MK2-A-R1: coordinator owns public source acquisition and evidence manifest only; independent reviewers receive source versions and extraction task, not other reviewers' answers. Produce manifest, extraction provenance, amendment graph, rights decisions, blockers and independent review handoff. No private records or production code. Independent reviewer acceptance requires actual reviewer outputs, not coordinator simulation. No claim of their availability.

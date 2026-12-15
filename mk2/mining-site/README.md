@@ -1,0 +1,3 @@
+# Mining site — discovery only
+
+See sources.json. 13 official portal entries located on 2026-12-15; this is a candidate source index, NOT downloaded or hashed originals. Eight pilot entries, three context entries and two expansion entries (verify counts from registry). Each acquisition must distinguish legal authority from guidance and technical specifications, verify publication and effective dates, exact document revision, amendments, archival reproducibility and redistribution rights. Cross-check normative provisions against official publication. Do not infer current legal applicability from web crawl date. PVSIRE validates only supported parametric checks and is not a tax-compliance oracle. No downloads, live SUNAT calls, or credentials in A0.
