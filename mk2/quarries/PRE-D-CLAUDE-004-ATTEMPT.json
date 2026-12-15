@@ -1,0 +1,18 @@
+{
+  "id": "PRE-D-CLAUDE-004-ATTEMPT",
+  "status": "FAILED_BUDGET_NO_REVIEW_RETURN",
+  "reviewed_commit": "1e233fa90a90d8aab9be1821eaa8def652ad6ae6",
+  "model_reported": "claude-opus-5-5",
+  "session_id": "49e3b9d6-765d-48fa-831d-ae909829be6c",
+  "input": "Exact text of seven public versioned technical documents; no private records, source archive bytes or Gold supplied.",
+  "initial_attempt": "Windows command argument exceeded length limit; retried with stdin.",
+  "cli_exit": 1,
+  "terminal_reason": "budget_exhausted",
+  "configured_max_budget_usd": 0.2,
+  "reported_list_cost_usd": 0.2920496,
+  "actual_charge": "UNKNOWN",
+  "review_return": false,
+  "accepted": false,
+  "second_family": "Gemini CLI and Ollama not found on current Windows check.",
+  "decision": "No automatic paid retry. Do not increment completed/accepted independent reviews."
+}

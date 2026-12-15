@@ -1,0 +1,53 @@
+{
+  "id": "MK2-PRE-D-SEMANTICS-V1",
+  "status": "PROPOSED_REVIEW_REQUIRED",
+  "scope": "Technical-only synthetic subset, no full schema/UBL/SUNAT validation.",
+  "baseline_commit": "1e233fa90a90d8aab9be1821eaa8def652ad6ae6",
+  "namespace_map": {
+    "cbc": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
+    "cac": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
+    "inv": "urn:oasis:names:specification:ubl:schema:xsd:Invoice-2"
+  },
+  "admission": {
+    "source_version": "Trusted fixture manifest explicitly pins DOC-038 UBL 2.1 and member digest; root namespace alone is not a version identifier. Optional UBLVersionID may be absent; if present exactly one supported simple text '2.1' is required by this proposed local policy. Duplicate/ambiguous version => INCOMPLETE with reason VERSION_AMBIGUOUS, different version => UNSUPPORTED admission.",
+    "root": "Require expanded Invoice QName; unknown root => UNSUPPORTED admission, no fabricated PASS/FAIL on child cardinality.",
+    "overrides": "Reject xsi:type and xsi:nil on root, selected parent or selected scalar observation as unsupported projection; no claim that those XML features are invalid UBL.",
+    "security": "Malformed XML, prohibited DTD/entities, XInclude, resource caps, artifact/hash mismatch or untrusted tenant => no evaluation of affected artifact; admission status and reason separate from findings. Aggregate remains incomplete unless configured applicable failure from other admitted subjects is observed. Admission rejection is not automatically a rule FAIL."
+  },
+  "structure": {
+    "parent_subjects": "PD-STRUCT-001/002/003 one configured subject per admitted Invoice artifact occurrence. PD-STRUCT-004 one expected subject per Invoice artifact, with explicit parent resolution. Exactly one selected LegalMonetaryTotal establishes parent under declared mapping. No parent and complete parse => DOES_NOT_APPLY/NOT_APPLICABLE with PARENT_ABSENT; parent count >1 => UNDETERMINED/UNKNOWN with PARENT_AMBIGUOUS, PD-STRUCT-003 separately FAIL. Incomplete observation => UNDETERMINED/UNKNOWN. Never choose first.",
+    "counting": "Count exact expanded QName direct children only, ignoring same local name in other namespaces and nested lookalikes. Empty content counts as occurrence; no statement about value, order or whole document validity.",
+    "result": "APPLIES + PASS/FAIL on count 1 vs otherwise. Evidence locator for parent, count and child locators; missing child evidence uses parent locator and count zero; no invented node locator."
+  },
+  "money": {
+    "scope": "Only configured synthetic PAYABLE pairs. No implicit subject selection, no actual accounting interpretation. Explicit tenant/context and subject mapping required. Declared pair with unresolved data returns abstention, not skipped success. Invalid or ambiguous XML projections never become zero.",
+    "precedence": "V1 presence matrix, V1.1 valid parse requirement, V1.2 metadata precedence; invalid input FAIL only for an applicable declared local comparison rule, not an invalid invoice generally. If applicability itself undetermined, UNKNOWN. Explicit conflict REQUIRES_REVIEW, incompatible UNSUPPORTED, missing UNKNOWN. Only eligible pair returns exact delta and equality verdict.",
+    "raw": "Parsed XML character data separate from original bytes. Reject child elements inside scalar and xsi overrides from local projection. currencyID from amount only; no header fallback. Decimal output signed coefficient string, scale common; no implicit rounding."
+  },
+  "reason_codes": [
+    "COUNT_EXACT",
+    "COUNT_MISMATCH",
+    "PARENT_ABSENT",
+    "PARENT_AMBIGUOUS",
+    "PARENT_UNRESOLVED",
+    "ROOT_UNSUPPORTED",
+    "VERSION_UNSUPPORTED",
+    "VERSION_AMBIGUOUS",
+    "TYPE_OVERRIDE_UNSUPPORTED",
+    "SCALAR_UNSUPPORTED",
+    "INPUT_REJECTED",
+    "RESOURCE_LIMIT",
+    "TENANT_REJECTED",
+    "EVIDENCE_MISMATCH",
+    "VALUE_INVALID",
+    "VALUE_ABSENT",
+    "VALUE_AMBIGUOUS",
+    "VALUE_UNSUPPORTED",
+    "METADATA_CONFLICT",
+    "METADATA_INCOMPATIBLE",
+    "METADATA_MISSING",
+    "EXACT_EQUAL",
+    "EXACT_DIFFERENT"
+  ],
+  "limitation": "Draft resolves coordinator-observed ambiguities before independent fixture labeling. Not reviewed by Claude or independent evaluator; no change to normative scope, no implementation authority."
+}

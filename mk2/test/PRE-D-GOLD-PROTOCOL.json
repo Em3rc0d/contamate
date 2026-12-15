@@ -1,6 +1,6 @@
 {
   "id": "MK2-PRE-D-GOLD-PROTOCOL-V0",
-  "status": "PROTOCOL_PREPARED_NO_FIXTURES_NO_LABELS",
+  "status": "COVERAGE_DESIGN_PREPARED_NO_FIXTURES_NO_LABELS",
   "scope": "MK2-PRE-D-SUBSET-V0",
   "slots": [
     {
@@ -10,7 +10,8 @@
       "fixture_ref": null,
       "expected_result": null,
       "reviewer": null,
-      "status": "UNASSIGNED"
+      "status": "UNASSIGNED",
+      "coverage_intent": "one exact direct occurrence in default prefixes"
     },
     {
       "slot_id": "G-PD-STRUCT-001-POSITIVE-2",
@@ -19,7 +20,8 @@
       "fixture_ref": null,
       "expected_result": null,
       "reviewer": null,
-      "status": "UNASSIGNED"
+      "status": "UNASSIGNED",
+      "coverage_intent": "one exact direct occurrence with alternate prefix bindings"
     },
     {
       "slot_id": "G-PD-STRUCT-001-POSITIVE-3",
@@ -28,7 +30,8 @@
       "fixture_ref": null,
       "expected_result": null,
       "reviewer": null,
-      "status": "UNASSIGNED"
+      "status": "UNASSIGNED",
+      "coverage_intent": "one exact direct occurrence with unrelated sibling or lexical variation"
     },
     {
       "slot_id": "G-PD-STRUCT-001-NEGATIVE-1",
@@ -37,7 +40,8 @@
       "fixture_ref": null,
       "expected_result": null,
       "reviewer": null,
-      "status": "UNASSIGNED"
+      "status": "UNASSIGNED",
+      "coverage_intent": "required child omitted"
     },
     {
       "slot_id": "G-PD-STRUCT-001-NEGATIVE-2",
@@ -46,7 +50,8 @@
       "fixture_ref": null,
       "expected_result": null,
       "reviewer": null,
-      "status": "UNASSIGNED"
+      "status": "UNASSIGNED",
+      "coverage_intent": "required child duplicated"
     },
     {
       "slot_id": "G-PD-STRUCT-001-NEGATIVE-3",
@@ -55,7 +60,8 @@
       "fixture_ref": null,
       "expected_result": null,
       "reviewer": null,
-      "status": "UNASSIGNED"
+      "status": "UNASSIGNED",
+      "coverage_intent": "only wrong expanded QName or nested lookalike"
     },
     {
       "slot_id": "G-PD-STRUCT-001-BOUNDARY_OR_ABSTENTION-1",
@@ -64,7 +70,8 @@
       "fixture_ref": null,
       "expected_result": null,
       "reviewer": null,
-      "status": "UNASSIGNED"
+      "status": "UNASSIGNED",
+      "coverage_intent": "unsupported root/version admission"
     },
     {
       "slot_id": "G-PD-STRUCT-001-BOUNDARY_OR_ABSTENTION-2",
@@ -73,7 +80,8 @@
       "fixture_ref": null,
       "expected_result": null,
       "reviewer": null,
-      "status": "UNASSIGNED"
+      "status": "UNASSIGNED",
+      "coverage_intent": "unsupported xsi override or incomplete observation"
     },
     {
       "slot_id": "G-PD-STRUCT-001-BOUNDARY_OR_ABSTENTION-3",
@@ -82,7 +90,8 @@
       "fixture_ref": null,
       "expected_result": null,
       "reviewer": null,
-      "status": "UNASSIGNED"
+      "status": "UNASSIGNED",
+      "coverage_intent": "parent absence/ambiguity where meaningful; otherwise bounded parse rejection"
     },
     {
       "slot_id": "G-PD-STRUCT-002-POSITIVE-1",
@@ -91,7 +100,8 @@
       "fixture_ref": null,
       "expected_result": null,
       "reviewer": null,
-      "status": "UNASSIGNED"
+      "status": "UNASSIGNED",
+      "coverage_intent": "one exact direct occurrence in default prefixes"
     },
     {
       "slot_id": "G-PD-STRUCT-002-POSITIVE-2",
@@ -100,7 +110,8 @@
       "fixture_ref": null,
       "expected_result": null,
       "reviewer": null,
-      "status": "UNASSIGNED"
+      "status": "UNASSIGNED",
+      "coverage_intent": "one exact direct occurrence with alternate prefix bindings"
     },
     {
       "slot_id": "G-PD-STRUCT-002-POSITIVE-3",
@@ -109,7 +120,8 @@
       "fixture_ref": null,
       "expected_result": null,
       "reviewer": null,
-      "status": "UNASSIGNED"
+      "status": "UNASSIGNED",
+      "coverage_intent": "one exact direct occurrence with unrelated sibling or lexical variation"
     },
     {
       "slot_id": "G-PD-STRUCT-002-NEGATIVE-1",
@@ -118,7 +130,8 @@
       "fixture_ref": null,
       "expected_result": null,
       "reviewer": null,
-      "status": "UNASSIGNED"
+      "status": "UNASSIGNED",
+      "coverage_intent": "required child omitted"
     },
     {
       "slot_id": "G-PD-STRUCT-002-NEGATIVE-2",
@@ -127,7 +140,8 @@
       "fixture_ref": null,
       "expected_result": null,
       "reviewer": null,
-      "status": "UNASSIGNED"
+      "status": "UNASSIGNED",
+      "coverage_intent": "required child duplicated"
     },
     {
       "slot_id": "G-PD-STRUCT-002-NEGATIVE-3",
@@ -136,7 +150,8 @@
       "fixture_ref": null,
       "expected_result": null,
       "reviewer": null,
-      "status": "UNASSIGNED"
+      "status": "UNASSIGNED",
+      "coverage_intent": "only wrong expanded QName or nested lookalike"
     },
     {
       "slot_id": "G-PD-STRUCT-002-BOUNDARY_OR_ABSTENTION-1",
@@ -145,7 +160,8 @@
       "fixture_ref": null,
       "expected_result": null,
       "reviewer": null,
-      "status": "UNASSIGNED"
+      "status": "UNASSIGNED",
+      "coverage_intent": "unsupported root/version admission"
     },
     {
       "slot_id": "G-PD-STRUCT-002-BOUNDARY_OR_ABSTENTION-2",
@@ -154,7 +170,8 @@
       "fixture_ref": null,
       "expected_result": null,
       "reviewer": null,
-      "status": "UNASSIGNED"
+      "status": "UNASSIGNED",
+      "coverage_intent": "unsupported xsi override or incomplete observation"
     },
     {
       "slot_id": "G-PD-STRUCT-002-BOUNDARY_OR_ABSTENTION-3",
@@ -163,7 +180,8 @@
       "fixture_ref": null,
       "expected_result": null,
       "reviewer": null,
-      "status": "UNASSIGNED"
+      "status": "UNASSIGNED",
+      "coverage_intent": "parent absence/ambiguity where meaningful; otherwise bounded parse rejection"
     },
     {
       "slot_id": "G-PD-STRUCT-003-POSITIVE-1",
@@ -172,7 +190,8 @@
       "fixture_ref": null,
       "expected_result": null,
       "reviewer": null,
-      "status": "UNASSIGNED"
+      "status": "UNASSIGNED",
+      "coverage_intent": "one exact direct occurrence in default prefixes"
     },
     {
       "slot_id": "G-PD-STRUCT-003-POSITIVE-2",
@@ -181,7 +200,8 @@
       "fixture_ref": null,
       "expected_result": null,
       "reviewer": null,
-      "status": "UNASSIGNED"
+      "status": "UNASSIGNED",
+      "coverage_intent": "one exact direct occurrence with alternate prefix bindings"
     },
     {
       "slot_id": "G-PD-STRUCT-003-POSITIVE-3",
@@ -190,7 +210,8 @@
       "fixture_ref": null,
       "expected_result": null,
       "reviewer": null,
-      "status": "UNASSIGNED"
+      "status": "UNASSIGNED",
+      "coverage_intent": "one exact direct occurrence with unrelated sibling or lexical variation"
     },
     {
       "slot_id": "G-PD-STRUCT-003-NEGATIVE-1",
@@ -199,7 +220,8 @@
       "fixture_ref": null,
       "expected_result": null,
       "reviewer": null,
-      "status": "UNASSIGNED"
+      "status": "UNASSIGNED",
+      "coverage_intent": "required child omitted"
     },
     {
       "slot_id": "G-PD-STRUCT-003-NEGATIVE-2",
@@ -208,7 +230,8 @@
       "fixture_ref": null,
       "expected_result": null,
       "reviewer": null,
-      "status": "UNASSIGNED"
+      "status": "UNASSIGNED",
+      "coverage_intent": "required child duplicated"
     },
     {
       "slot_id": "G-PD-STRUCT-003-NEGATIVE-3",
@@ -217,7 +240,8 @@
       "fixture_ref": null,
       "expected_result": null,
       "reviewer": null,
-      "status": "UNASSIGNED"
+      "status": "UNASSIGNED",
+      "coverage_intent": "only wrong expanded QName or nested lookalike"
     },
     {
       "slot_id": "G-PD-STRUCT-003-BOUNDARY_OR_ABSTENTION-1",
@@ -226,7 +250,8 @@
       "fixture_ref": null,
       "expected_result": null,
       "reviewer": null,
-      "status": "UNASSIGNED"
+      "status": "UNASSIGNED",
+      "coverage_intent": "unsupported root/version admission"
     },
     {
       "slot_id": "G-PD-STRUCT-003-BOUNDARY_OR_ABSTENTION-2",
@@ -235,7 +260,8 @@
       "fixture_ref": null,
       "expected_result": null,
       "reviewer": null,
-      "status": "UNASSIGNED"
+      "status": "UNASSIGNED",
+      "coverage_intent": "unsupported xsi override or incomplete observation"
     },
     {
       "slot_id": "G-PD-STRUCT-003-BOUNDARY_OR_ABSTENTION-3",
@@ -244,7 +270,8 @@
       "fixture_ref": null,
       "expected_result": null,
       "reviewer": null,
-      "status": "UNASSIGNED"
+      "status": "UNASSIGNED",
+      "coverage_intent": "parent absence/ambiguity where meaningful; otherwise bounded parse rejection"
     },
     {
       "slot_id": "G-PD-STRUCT-004-POSITIVE-1",
@@ -253,7 +280,8 @@
       "fixture_ref": null,
       "expected_result": null,
       "reviewer": null,
-      "status": "UNASSIGNED"
+      "status": "UNASSIGNED",
+      "coverage_intent": "one exact direct occurrence in default prefixes"
     },
     {
       "slot_id": "G-PD-STRUCT-004-POSITIVE-2",
@@ -262,7 +290,8 @@
       "fixture_ref": null,
       "expected_result": null,
       "reviewer": null,
-      "status": "UNASSIGNED"
+      "status": "UNASSIGNED",
+      "coverage_intent": "one exact direct occurrence with alternate prefix bindings"
     },
     {
       "slot_id": "G-PD-STRUCT-004-POSITIVE-3",
@@ -271,7 +300,8 @@
       "fixture_ref": null,
       "expected_result": null,
       "reviewer": null,
-      "status": "UNASSIGNED"
+      "status": "UNASSIGNED",
+      "coverage_intent": "one exact direct occurrence with unrelated sibling or lexical variation"
     },
     {
       "slot_id": "G-PD-STRUCT-004-NEGATIVE-1",
@@ -280,7 +310,8 @@
       "fixture_ref": null,
       "expected_result": null,
       "reviewer": null,
-      "status": "UNASSIGNED"
+      "status": "UNASSIGNED",
+      "coverage_intent": "required child omitted"
     },
     {
       "slot_id": "G-PD-STRUCT-004-NEGATIVE-2",
@@ -289,7 +320,8 @@
       "fixture_ref": null,
       "expected_result": null,
       "reviewer": null,
-      "status": "UNASSIGNED"
+      "status": "UNASSIGNED",
+      "coverage_intent": "required child duplicated"
     },
     {
       "slot_id": "G-PD-STRUCT-004-NEGATIVE-3",
@@ -298,7 +330,8 @@
       "fixture_ref": null,
       "expected_result": null,
       "reviewer": null,
-      "status": "UNASSIGNED"
+      "status": "UNASSIGNED",
+      "coverage_intent": "only wrong expanded QName or nested lookalike"
     },
     {
       "slot_id": "G-PD-STRUCT-004-BOUNDARY_OR_ABSTENTION-1",
@@ -307,7 +340,8 @@
       "fixture_ref": null,
       "expected_result": null,
       "reviewer": null,
-      "status": "UNASSIGNED"
+      "status": "UNASSIGNED",
+      "coverage_intent": "established absent MonetaryTotal; parent check separate"
     },
     {
       "slot_id": "G-PD-STRUCT-004-BOUNDARY_OR_ABSTENTION-2",
@@ -316,7 +350,8 @@
       "fixture_ref": null,
       "expected_result": null,
       "reviewer": null,
-      "status": "UNASSIGNED"
+      "status": "UNASSIGNED",
+      "coverage_intent": "multiple MonetaryTotal parents; no first-parent choice"
     },
     {
       "slot_id": "G-PD-STRUCT-004-BOUNDARY_OR_ABSTENTION-3",
@@ -325,7 +360,8 @@
       "fixture_ref": null,
       "expected_result": null,
       "reviewer": null,
-      "status": "UNASSIGNED"
+      "status": "UNASSIGNED",
+      "coverage_intent": "unsupported selected parent type override or unresolved observation"
     },
     {
       "slot_id": "G-PD-MONEY-001-POSITIVE-1",
@@ -334,7 +370,8 @@
       "fixture_ref": null,
       "expected_result": null,
       "reviewer": null,
-      "status": "UNASSIGNED"
+      "status": "UNASSIGNED",
+      "coverage_intent": "equal different lexical scales"
     },
     {
       "slot_id": "G-PD-MONEY-001-POSITIVE-2",
@@ -343,7 +380,8 @@
       "fixture_ref": null,
       "expected_result": null,
       "reviewer": null,
-      "status": "UNASSIGNED"
+      "status": "UNASSIGNED",
+      "coverage_intent": "equal signed/zero or exact large representation"
     },
     {
       "slot_id": "G-PD-MONEY-001-POSITIVE-3",
@@ -352,7 +390,8 @@
       "fixture_ref": null,
       "expected_result": null,
       "reviewer": null,
-      "status": "UNASSIGNED"
+      "status": "UNASSIGNED",
+      "coverage_intent": "equal different valid representations at permitted boundary"
     },
     {
       "slot_id": "G-PD-MONEY-001-NEGATIVE-1",
@@ -361,7 +400,8 @@
       "fixture_ref": null,
       "expected_result": null,
       "reviewer": null,
-      "status": "UNASSIGNED"
+      "status": "UNASSIGNED",
+      "coverage_intent": "eligible unequal near decimal boundary"
     },
     {
       "slot_id": "G-PD-MONEY-001-NEGATIVE-2",
@@ -370,7 +410,8 @@
       "fixture_ref": null,
       "expected_result": null,
       "reviewer": null,
-      "status": "UNASSIGNED"
+      "status": "UNASSIGNED",
+      "coverage_intent": "eligible unequal large values"
     },
     {
       "slot_id": "G-PD-MONEY-001-NEGATIVE-3",
@@ -379,7 +420,8 @@
       "fixture_ref": null,
       "expected_result": null,
       "reviewer": null,
-      "status": "UNASSIGNED"
+      "status": "UNASSIGNED",
+      "coverage_intent": "applicable invalid numeric projection"
     },
     {
       "slot_id": "G-PD-MONEY-001-BOUNDARY_OR_ABSTENTION-1",
@@ -388,7 +430,8 @@
       "fixture_ref": null,
       "expected_result": null,
       "reviewer": null,
-      "status": "UNASSIGNED"
+      "status": "UNASSIGNED",
+      "coverage_intent": "missing amount or currency"
     },
     {
       "slot_id": "G-PD-MONEY-001-BOUNDARY_OR_ABSTENTION-2",
@@ -397,7 +440,8 @@
       "fixture_ref": null,
       "expected_result": null,
       "reviewer": null,
-      "status": "UNASSIGNED"
+      "status": "UNASSIGNED",
+      "coverage_intent": "explicit conflicting mapping/metadata"
     },
     {
       "slot_id": "G-PD-MONEY-001-BOUNDARY_OR_ABSTENTION-3",
@@ -406,7 +450,8 @@
       "fixture_ref": null,
       "expected_result": null,
       "reviewer": null,
-      "status": "UNASSIGNED"
+      "status": "UNASSIGNED",
+      "coverage_intent": "incompatible currency/kind or out-of-domain value"
     }
   ],
   "minimums": {
@@ -457,7 +502,10 @@
     "accepted_labels": 0,
     "frozen": 0
   },
-  "revision": 1,
+  "revision": 2,
   "authority": "MK2-PRE-D-SCOPE-002",
-  "limitations": "Technical-only synthetic Gold; no accountant certification or legal interpretation. All slots remain unassigned."
+  "limitations": "Technical-only synthetic Gold; no accountant certification or legal interpretation. All slots remain unassigned.",
+  "scope_revision": 1,
+  "semantics_ref": "design/PRE-D-SEMANTICS-V1.json",
+  "coverage_note": "Public intent matrix only, not exact held-out inputs or labels. Independent custodian must choose distinct artifacts and evaluator independently derive expected results after exact scope is accepted. Do not count this matrix as Gold or freeze."
 }

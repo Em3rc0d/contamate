@@ -1,0 +1,57 @@
+{
+  "id": "PRE-D-SOURCE-CHECK-001",
+  "baseline_commit": "1e233fa90a90d8aab9be1821eaa8def652ad6ae6",
+  "status": "PASS_SELECTED_SOURCE_DECLARATIONS_ONLY",
+  "archive_sha256": "60b80d76394a8a2add90723ecb8e0e2e9d826775de9749df37a72d60703f86ed",
+  "method": "Windows local pinned archive SHA-256, all 14 member hashes reverified, lxml XPath direct xs:sequence declarations, root Invoice type and LegalMonetaryTotal type observed; alternative extraction method to prior ElementTree.",
+  "checks": [
+    {
+      "id": "PD-STRUCT-001",
+      "member": "xsd/maindoc/UBL-Invoice-2.1.xsd",
+      "sha256": "40fae8cb436f3a9506d7acce65ba162caef3b0bed4d5cbc0992b2153ded4edf4",
+      "line": 120,
+      "parent_type": "InvoiceType",
+      "expanded_qname": "{urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}ID",
+      "min": 1,
+      "max": 1,
+      "status": "MATCH"
+    },
+    {
+      "id": "PD-STRUCT-002",
+      "member": "xsd/maindoc/UBL-Invoice-2.1.xsd",
+      "sha256": "40fae8cb436f3a9506d7acce65ba162caef3b0bed4d5cbc0992b2153ded4edf4",
+      "line": 170,
+      "parent_type": "InvoiceType",
+      "expanded_qname": "{urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}IssueDate",
+      "min": 1,
+      "max": 1,
+      "status": "MATCH"
+    },
+    {
+      "id": "PD-STRUCT-003",
+      "member": "xsd/maindoc/UBL-Invoice-2.1.xsd",
+      "sha256": "40fae8cb436f3a9506d7acce65ba162caef3b0bed4d5cbc0992b2153ded4edf4",
+      "line": 921,
+      "parent_type": "InvoiceType",
+      "expanded_qname": "{urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2}LegalMonetaryTotal",
+      "min": 1,
+      "max": 1,
+      "status": "MATCH"
+    },
+    {
+      "id": "PD-STRUCT-004",
+      "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+      "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+      "line": 21349,
+      "parent_type": "MonetaryTotalType",
+      "expanded_qname": "{urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}PayableAmount",
+      "min": 1,
+      "max": 1,
+      "status": "MATCH"
+    }
+  ],
+  "invoice_declared_type": "InvoiceType",
+  "legal_monetary_total_declared_type": "MonetaryTotalType",
+  "independence": "Coordinator executed alternate deterministic method, not a new independent reviewer.",
+  "limitations": "No instance conformance, type override handling, complete source/contract acceptance or tax claim."
+}

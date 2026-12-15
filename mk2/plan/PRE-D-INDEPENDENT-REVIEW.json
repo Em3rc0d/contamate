@@ -1,6 +1,6 @@
 {
   "id": "PRE-D-INDEPENDENT-REVIEW-001",
-  "status": "READY_NOT_DISPATCHED",
+  "status": "ATTEMPTED_NO_ACCEPTABLE_RETURN",
   "baseline_commit": "230104e28ad8298c3c18fb470c38205d63d39ab8",
   "review_input_paths": [
     "mk2/plan/PRE-D-RULE-SUBSET.json",
@@ -17,7 +17,8 @@
     "mk2/test/research/Consolidated.lean"
   ],
   "instructions": "Review exact proposed package commit and pinned official source locators, not a coordinator summary. Independently verify selected cardinalities and scope; review adapter for false PASS, resource limits, lexical provenance, comparison/coverage and tenant assumptions. Report each claim with locator, counterexample, severity and PASS/PARTIAL/FAIL with remaining blockers. Reviewers receive same source baseline, not each other's results. No product changes. Independent technical reviewers verify only synthetic comparison definitions, exact arithmetic and generic XML constraints; a separate technical evaluator validates held-out labels against the declared contract. No external accountant participation. Rights review remains separate. No accounting or fiscal validation, no invented signoff.",
-  "availability": "Prior Claude returns PARTIAL; Gemini CLI still not present on authorized host at current check. No new model review dispatched in this task; no independent review accepted. Need reviewer access to actual package and separate gold custodian.",
+  "availability": "Exact package Claude attempt exhausted budget; no valid return. Gemini/Ollama not found. Proposed revision 1 has not been independently reviewed.",
   "revision": 1,
-  "authority": "MK2-PRE-D-SCOPE-002"
+  "authority": "MK2-PRE-D-SCOPE-002",
+  "last_attempt": "PRE-D-CLAUDE-004-ATTEMPT"
 }

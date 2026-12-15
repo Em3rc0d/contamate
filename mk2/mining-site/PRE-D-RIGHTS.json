@@ -1,6 +1,6 @@
 {
   "id": "MK2-PRE-D-RIGHTS-V0",
-  "status": "PRELIMINARY_ASSESSMENT_REVIEW_REQUIRED",
+  "status": "RESTRICTED_USE_PROPOSAL_OWNER_ACCEPTANCE_OPEN",
   "standard": {
     "source": "DOC-038",
     "url": "https://docs.oasis-open.org/ubl/os-UBL-2.1/UBL-2.1.html",
@@ -145,5 +145,7 @@
   "inspection": "Archive SHA-256 and all 14 member SHA-256 verified again on authorized Windows host, notice comments inspected for indicators. This is not rights clearance and keyword markers are not license determinations.",
   "other_sources": "DOC-009 SUNAT workbook not admitted; DOC-007/008 and remaining normative corpus excluded; no PVSIRE or third-party package distribution.",
   "project_license": "UNSELECTED; owner and legal/rights reviewer to decide; no LICENSE file created or third-party rights granted.",
-  "acceptance": "Rights reviewer confirms conditions for each used artifact, retained notices/attribution, permitted intended use/redistribution and project license or explicitly restricts scope. No public original copies. If cannot confirm, exclude or hold."
+  "acceptance": "Rights reviewer confirms conditions for each used artifact, retained notices/attribution, permitted intended use/redistribution and project license or explicitly restricts scope. No public original copies. If cannot confirm, exclude or hold.",
+  "revision": 1,
+  "additional_assessment": "mining-site/PRE-D-RIGHTS-RESTRICTED-V1.json"
 }

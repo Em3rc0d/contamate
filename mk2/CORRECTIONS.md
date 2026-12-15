@@ -22,3 +22,6 @@ No MK2 defects or corrections recorded yet. Do not interpret as absence of defec
 - **CORR-MK2-012** — Exact Unicode token boundaries clarified and tested against format/whitespace/surrogates; no normalization.
 - **CORR-MK2-013** — Conflict vs incompatibility precedence explicit; tested in supplemental model.
 - **CORR-MK2-014** — Empty expected configuration is incomplete; versioned subject/context keys required; fail and coverage reported separately. Supplemental model probes pass. No independent acceptance or production verification.
+
+## PRE-D technical acceptance preparation
+- Stale accountant references in proposed subset corrected per scope decision. Explicit root/version and parent resolution, admission vs findings, selected type overrides and reason codes proposed in PRE-D-SEMANTICS-V1.json. Not independently accepted or regression tested.

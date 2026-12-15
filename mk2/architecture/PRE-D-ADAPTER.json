@@ -45,7 +45,13 @@
         "artifact_sha256",
         "tenant"
       ],
-      "note": "Source XML bytes remain authoritative; parser character data is not byte-exact lexical spelling (entities/line endings); distinguish parsed text from original bytes; no coercion from legacy records."
+      "note": "Source XML bytes remain authoritative; parser character data is not byte-exact lexical spelling (entities/line endings); distinguish parsed text from original bytes; no coercion from legacy records.",
+      "admission_status": [
+        "ADMITTED",
+        "UNSUPPORTED",
+        "REJECTED",
+        "INCOMPLETE"
+      ]
     },
     "money": {
       "fields": [
@@ -90,7 +96,8 @@
         "UNDETERMINED"
       ],
       "certification_status": "NOT_CERTIFIED",
-      "aggregate": "V1.2 expected nonempty unique versioned tuples; exactly one well-formed finding each; configured FAIL retained, coverage independent, no vacuous PASS."
+      "aggregate": "V1.2 expected nonempty unique versioned tuples; exactly one well-formed finding each; configured FAIL retained, coverage independent, no vacuous PASS.",
+      "admission_note": "Admission status separate from rule findings. Unresolved applicability yields UNKNOWN, never PASS. See controlling semantics proposal."
     }
   },
   "compatibility": [
@@ -131,5 +138,7 @@
     "worker_timeout_seconds_candidate": 30,
     "rule": "Reject/abstain deterministically before unsafe expansion/allocation when feasible; cap violations => UNSUPPORTED/incomplete, do not silently truncate or emit PASS. Timeout/kill => incomplete batch, no partial success claim. OS-enforced worker budget and exact cap enforcement design need review; no measured limits or memory guarantee. Candidate 57-digit bound analytically derived, not formally machine-proved; reviewers decide proof vs reviewed exact-integer bound argument."
   },
-  "acceptance": "Independent reviewer to accept exact proposal and bounds; test boundary ±1, malicious XML, cross-scope, missing data, malformed and duplicate findings after authorized build; freeze plan first."
+  "acceptance": "Independent reviewer to accept exact proposal and bounds; test boundary ±1, malicious XML, cross-scope, missing data, malformed and duplicate findings after authorized build; freeze plan first.",
+  "revision": 1,
+  "semantics_ref": "design/PRE-D-SEMANTICS-V1.json"
 }

@@ -1,0 +1,54 @@
+{
+  "id": "MK2-PRE-D-003",
+  "date": "2026-12-15",
+  "baseline_commit": "1e233fa90a90d8aab9be1821eaa8def652ad6ae6",
+  "supersedes": "MK2-PRE-D-002",
+  "authority": "MK2-PRE-D-SCOPE-002",
+  "decision": "SOURCE_MAPPING_PASS_TECHNICAL_ACCEPTANCE_AND_GOLD_HOLD",
+  "work_items": [
+    {
+      "id": "PRE-D-01",
+      "status": "HOLD_NO_ACCEPTED_RETURN",
+      "remaining": "Exact-package attempt failed; review revised draft, independent technical label evaluator unavailable."
+    },
+    {
+      "id": "PRE-D-02",
+      "status": "PARTIAL_RESTRICTED_USE_PROPOSAL",
+      "remaining": "Owner decision on restricted source use/project license and notice obligations; no bundled original schemas."
+    },
+    {
+      "id": "PRE-D-03",
+      "status": "PARTIAL_45_COVERAGE_INTENTS",
+      "remaining": "No independent fixture artifacts or labels created; no Gold freeze. Proposed semantics must be accepted first."
+    },
+    {
+      "id": "PRE-D-04",
+      "status": "PARTIAL_SEMANTICS_REFINED",
+      "remaining": "Revision 1 adapter/semantics and resource policy unaccepted; runtime enforcement later."
+    },
+    {
+      "id": "PRE-D-05",
+      "status": "HOLD",
+      "remaining": "Explicit GO only after accepted readiness scope."
+    }
+  ],
+  "closed_count": 0,
+  "accepted_source_declarations": 4,
+  "proposed_checks": 5,
+  "admitted_checks": 0,
+  "gold": {
+    "planned_slots": 45,
+    "coverage_intents": 45,
+    "assigned": 0,
+    "accepted_labels": 0,
+    "frozen": false
+  },
+  "permissions": {
+    "implementation": false,
+    "production_integration": false,
+    "normative_extraction": false,
+    "normative_certification": false,
+    "commercial": false
+  },
+  "recommended_resolution": "Avoid further paid retries and serial review phases. User may explicitly amend preregistered technical reviewer requirement to permit an isolated technical prototype with a separately implemented deterministic oracle and fresh sealed evaluation cases, without pretending independence, accounting validation or certification. Alternatively retain current independent review gate and obtain actual reviewer. No gate waiver or implementation GO is enacted here."
+}

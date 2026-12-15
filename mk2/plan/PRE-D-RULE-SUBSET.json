@@ -36,11 +36,12 @@
         "min": 1,
         "max": 1
       },
-      "revision": 0,
+      "revision": 1,
       "status": "PROPOSED_NOT_ADMITTED",
       "certification": "NOT_CERTIFIED",
       "applicability": "Trusted parsed Invoice root and established selected parent type. Count direct children by expanded QName. Missing parent => NOT_APPLICABLE only when absence established; ambiguous/invalid/unresolved parent => UNKNOWN or REQUIRES_REVIEW. Root outside scope => UNSUPPORTED. Parent cardinality separately evaluated. No schema-wide validity inference.",
-      "verdict": "PASS iff count equals 1 for an applicable parent; FAIL otherwise. No lexical or content validation implied."
+      "verdict": "PASS iff count equals 1 for an applicable parent; FAIL otherwise. No lexical or content validation implied.",
+      "semantics_ref": "design/PRE-D-SEMANTICS-V1.json"
     },
     {
       "id": "PD-STRUCT-002",
@@ -65,11 +66,12 @@
         "min": 1,
         "max": 1
       },
-      "revision": 0,
+      "revision": 1,
       "status": "PROPOSED_NOT_ADMITTED",
       "certification": "NOT_CERTIFIED",
       "applicability": "Trusted parsed Invoice root and established selected parent type. Count direct children by expanded QName. Missing parent => NOT_APPLICABLE only when absence established; ambiguous/invalid/unresolved parent => UNKNOWN or REQUIRES_REVIEW. Root outside scope => UNSUPPORTED. Parent cardinality separately evaluated. No schema-wide validity inference.",
-      "verdict": "PASS iff count equals 1 for an applicable parent; FAIL otherwise. No lexical or content validation implied."
+      "verdict": "PASS iff count equals 1 for an applicable parent; FAIL otherwise. No lexical or content validation implied.",
+      "semantics_ref": "design/PRE-D-SEMANTICS-V1.json"
     },
     {
       "id": "PD-STRUCT-003",
@@ -94,11 +96,12 @@
         "min": 1,
         "max": 1
       },
-      "revision": 0,
+      "revision": 1,
       "status": "PROPOSED_NOT_ADMITTED",
       "certification": "NOT_CERTIFIED",
       "applicability": "Trusted parsed Invoice root and established selected parent type. Count direct children by expanded QName. Missing parent => NOT_APPLICABLE only when absence established; ambiguous/invalid/unresolved parent => UNKNOWN or REQUIRES_REVIEW. Root outside scope => UNSUPPORTED. Parent cardinality separately evaluated. No schema-wide validity inference.",
-      "verdict": "PASS iff count equals 1 for an applicable parent; FAIL otherwise. No lexical or content validation implied."
+      "verdict": "PASS iff count equals 1 for an applicable parent; FAIL otherwise. No lexical or content validation implied.",
+      "semantics_ref": "design/PRE-D-SEMANTICS-V1.json"
     },
     {
       "id": "PD-STRUCT-004",
@@ -123,11 +126,12 @@
         "min": 1,
         "max": 1
       },
-      "revision": 0,
+      "revision": 1,
       "status": "PROPOSED_NOT_ADMITTED",
       "certification": "NOT_CERTIFIED",
       "applicability": "Trusted parsed Invoice root and established selected parent type. Count direct children by expanded QName. Missing parent => NOT_APPLICABLE only when absence established; ambiguous/invalid/unresolved parent => UNKNOWN or REQUIRES_REVIEW. Root outside scope => UNSUPPORTED. Parent cardinality separately evaluated. No schema-wide validity inference.",
-      "verdict": "PASS iff count equals 1 for an applicable parent; FAIL otherwise. No lexical or content validation implied."
+      "verdict": "PASS iff count equals 1 for an applicable parent; FAIL otherwise. No lexical or content validation implied.",
+      "semantics_ref": "design/PRE-D-SEMANTICS-V1.json"
     },
     {
       "id": "PD-MONEY-001",
@@ -190,15 +194,18 @@
         "Consolidated.diff_next",
         "localPass_guard"
       ],
-      "scope": "synthetic PAYABLE observations only; both sides explicitly aligned; independent technical and accounting review required",
-      "revision": 0,
+      "scope": "Explicit synthetic PAYABLE observations only; both sides explicitly aligned; independent technical review, no accounting or fiscal validation.",
+      "revision": 1,
       "status": "PROPOSED_NOT_ADMITTED",
       "certification": "NOT_CERTIFIED",
       "applicability": "Applicable only to declared synthetic same-tenant/context comparison pair with known subject and amount meaning; use V1/V1.1/V1.2 guard precedence, abstain on missing/ambiguous/incompatible data; eligible is not PASS.",
-      "verdict": "If eligible: exact difference = 0 PASS, otherwise FAIL. Return signed coefficient and common scale; no rounding. Otherwise report guard outcome; no amount comparison."
+      "verdict": "If eligible: exact difference = 0 PASS, otherwise FAIL. Return signed coefficient and common scale; no rounding. Otherwise report guard outcome; no amount comparison.",
+      "semantics_ref": "design/PRE-D-SEMANTICS-V1.json"
     }
   ],
   "prerequisites": "Key/occurrence identity, secure parsing, source hash/locator, applicability, coverage and tenant authorization are contract requirements, not extra certified rules. No standalone PASS for eligible match. TYPE-001 used for source projection review, not a separate type-conformance rule.",
   "excluded": "All unselected candidates remain in catalog. No full UBL validation, IGV/SIRE/RCE, statutory rates, actual taxpayer records, signatures, external transmission or accounting posting.",
-  "freeze": "Only after independent technical/source and accountant acceptance, rights decision and exact gold labels freeze; current zero admitted rules."
+  "freeze": "After independent technical source/contract acceptance, restricted rights decision and independently evaluated held-out label freeze. No accountant participation. No admission yet.",
+  "revision": 1,
+  "semantics": "MK2-PRE-D-SEMANTICS-V1"
 }

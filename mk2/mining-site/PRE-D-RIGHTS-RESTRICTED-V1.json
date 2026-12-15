@@ -1,0 +1,36 @@
+{
+  "id": "MK2-PRE-D-RIGHTS-RESTRICTED-V1",
+  "status": "RESTRICTED_USE_PROPOSAL_OWNER_ACCEPTANCE_OPEN",
+  "baseline_commit": "1e233fa90a90d8aab9be1821eaa8def652ad6ae6",
+  "archive": "DOC-038",
+  "source_notices": [
+    {
+      "group": "OASIS",
+      "members": 10,
+      "source": "https://docs.oasis-open.org/ubl/os-UBL-2.1/UBL-2.1.html#_Toc",
+      "observed": "Pinned generated XSDs contain OASIS notice; official standard Notices allow conditional copies and explanatory/implementation-assisting derivatives with notices preserved; no general rights warranty."
+    },
+    {
+      "group": "W3C",
+      "member": "xsd/common/UBL-xmldsig-core-schema-2.1.xsd",
+      "source": "https://www.w3.org/Consortium/Legal/copyright-software-19980720",
+      "observed": "Original member points to W3C software notice; permissions subject to full notice and other terms/changes retained."
+    },
+    {
+      "group": "UN/CEFACT",
+      "member": "xsd/common/CCTS_CCT_SchemaModule-2.1.xsd",
+      "observed": "Original member contains separate 2006 copyright and conditional copying/derivative notice; preserve original."
+    },
+    {
+      "group": "ETSI",
+      "members": [
+        "xsd/common/UBL-XAdESv141-2.1.xsd",
+        "xsd/common/UBL-XAdESv132-2.1.xsd"
+      ],
+      "observed": "Namespace/agency references seen; separate applicable terms not established. Exclude signature validation and these files from proposed product bundle."
+    }
+  ],
+  "policy": "Restrict prospective D to independently authored checks referencing selected declarations and privately retained unmodified source evidence. Do not bundle/distribute archive or schemas, signatures or third-party software. No network acquisition at runtime. Publish source pointers and original implementation only subject to applicable notice/IPR conditions; resolve notices before any derived distribution. No implied project license or legal clearance.",
+  "license": "Public repository observed; project license selection remains owner decision; no new LICENSE or distribution rights asserted.",
+  "gate": "Rights proposal is narrower and per-group grounded; owner acceptance and intended-use/notice review still required; ETSI and any redistribution unresolved."
+}

@@ -1,6 +1,6 @@
 {
   "phase": "MK2-PRE-D",
-  "status": "READINESS_PACKAGE_PREPARED_EXTERNAL_ACCEPTANCE_HOLD",
+  "status": "SOURCE_MAPPING_PASS_TECHNICAL_ACCEPTANCE_GOLD_HOLD",
   "baseline": "1a3f05f0535920bff3ce2e28f2bac887d21586d7",
   "as_of": "2026-12-15",
   "source_candidates": 13,
@@ -18,13 +18,12 @@
   "tests_executed": 0,
   "implementation_allowed": false,
   "commercial_allowed": false,
-  "next": "PRE-D_TECHNICAL_ACCEPTANCE_AND_GOLD_FREEZE",
+  "next": "EXPLICIT_TECHNICAL_GATE_DECISION",
   "blockers": [
-    "Independent exact-package technical review missing; second model family unavailable",
-    "Source-specific rights and project license not cleared",
-    "Five proposed technical rules not admitted; independent synthetic gold not frozen",
-    "Adapter and resource bounds candidate only; independent approval missing",
-    "Explicit D authorization after prerequisites; normative and commercial gates retained"
+    "Exact-package Claude review failed with budget exhaustion; independent acceptance unavailable",
+    "Restricted rights/owner license decision not accepted",
+    "Proposed semantics and adapter revision 1 not accepted; independent Gold not frozen",
+    "Explicit D scope authorization absent; normative and commercial held"
   ],
   "acquisition_counts": {
     "verified": 29,
@@ -92,23 +91,23 @@
   "pre_d_work_items": [
     {
       "id": "PRE-D-01",
-      "status": "HOLD_INDEPENDENT_TECHNICAL_REVIEW"
+      "status": "HOLD_NO_ACCEPTED_RETURN"
     },
     {
       "id": "PRE-D-02",
-      "status": "PARTIAL_NOTICE_INVENTORY"
+      "status": "PARTIAL_RESTRICTED_USE_PROPOSAL"
     },
     {
       "id": "PRE-D-03",
-      "status": "PARTIAL_DRAFT_SUBSET_PROTOCOL"
+      "status": "PARTIAL_45_COVERAGE_INTENTS"
     },
     {
       "id": "PRE-D-04",
-      "status": "PARTIAL_ARCHITECTURE_PROPOSED"
+      "status": "PARTIAL_SEMANTICS_REFINED"
     },
     {
       "id": "PRE-D-05",
-      "status": "HOLD_DEPENDENCIES"
+      "status": "HOLD"
     }
   ],
   "certification_gate_status": {
@@ -122,7 +121,7 @@
     "G7": "HOLD"
   },
   "research_exit_assessed_commit": "b410b3118aa46e839f0d4c0aeb2aa90c02c4445b",
-  "pre_d_decision": "MK2-PRE-D-002",
+  "pre_d_decision": "MK2-PRE-D-003",
   "pre_d_closed": 0,
   "proposed_pilot_rules": 5,
   "admitted_pilot_rules": 0,
@@ -133,5 +132,8 @@
   "rights_inventory_members_rechecked": 14,
   "scope_decision": "MK2-PRE-D-SCOPE-002",
   "external_accountant_review": "NOT_PLANNED_BY_USER_DECISION",
-  "professional_accounting_validation": false
+  "professional_accounting_validation": false,
+  "pre_d_source_declarations_matched": 4,
+  "pre_d_review_attempts_failed": 1,
+  "gold_coverage_intents": 45
 }
