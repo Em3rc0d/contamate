@@ -1,6 +1,6 @@
 {
-  "phase": "MK2-B-TECH-R1",
-  "status": "EXPERIMENTAL_PASS_REVISED_ONTOLOGY_ACCEPTANCE_HOLD",
+  "phase": "MK2-B-TECH-R1-ACCEPTANCE",
+  "status": "REFERENCE_MODEL_PASS_INDEPENDENT_ACCEPTANCE_HOLD",
   "baseline": "1a3f05f0535920bff3ce2e28f2bac887d21586d7",
   "as_of": "2026-12-15",
   "source_candidates": 13,
@@ -20,11 +20,11 @@
   "commercial_allowed": false,
   "next": "MK2-B-TECH-R1-ACCEPTANCE",
   "blockers": [
-    "second independent model family unavailable; two Claude returns PARTIAL",
-    "re-review of ontology revision 1; 8 regression families specified not executed",
-    "source review incomplete (29/31 cardinalities corroborated), source-specific rights",
-    "freeze gold corpus and architecture approval",
-    "SUNAT-specific XSD/XSL unavailable; normative temporal closure open",
+    "independent design re-review dispatched; return not yet verified",
+    "second independent model family unavailable",
+    "source review incomplete and source-specific rights",
+    "formal bounds and gold corpus not frozen; runtime security untested",
+    "normative track open and SUNAT schemas unavailable",
     "existing MK0/MK1 acceptance"
   ],
   "acquisition_counts": {
@@ -37,7 +37,7 @@
   "normative_extraction_allowed": false,
   "technical_extraction_observations": 31,
   "technical_candidate_assertions": 40,
-  "technical_ontology": "REVISION_1_DRAFT",
+  "technical_ontology": "REVISION_2_DRAFT",
   "independent_reviews_accepted": 0,
   "independent_review_families_completed": 1,
   "technical_review_comparison": {
@@ -49,6 +49,9 @@
   "exploratory_xsd_unique_instances": 15,
   "exploratory_xsd_expected_matches": 16,
   "schema_compiled": true,
-  "documented_design_corrections": 8,
-  "design_regressions_executed": 0
+  "documented_design_corrections": 11,
+  "design_regressions_executed": 8,
+  "semantic_contract": "LOCAL-CONTRACT-V1.1",
+  "reference_model_cases": 105,
+  "reference_model_matches": 105
 }

@@ -1,0 +1,782 @@
+{
+  "status": "REFERENCE_MODEL_PASS",
+  "total": 105,
+  "matched": 105,
+  "families": {
+    "REG-PRESENCE-001": {
+      "executed": 25,
+      "matched": 25
+    },
+    "REG-TENANT-001": {
+      "executed": 7,
+      "matched": 7
+    },
+    "REG-IDENTITY-001": {
+      "executed": 11,
+      "matched": 11
+    },
+    "REG-KEY-001": {
+      "executed": 14,
+      "matched": 14
+    },
+    "REG-MONEY-001": {
+      "executed": 15,
+      "matched": 15
+    },
+    "REG-DECIMAL-001": {
+      "executed": 14,
+      "matched": 14
+    },
+    "REG-APPLICABILITY-001": {
+      "executed": 7,
+      "matched": 7
+    },
+    "REG-GRAPH-001": {
+      "executed": 12,
+      "matched": 12
+    }
+  },
+  "cases": [
+    {
+      "family": "REG-PRESENCE-001",
+      "id": "PRESENT/PRESENT",
+      "expected": "ELIGIBLE_NOT_PASS",
+      "actual": "ELIGIBLE_NOT_PASS",
+      "match": true
+    },
+    {
+      "family": "REG-PRESENCE-001",
+      "id": "PRESENT/ABSENT",
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN",
+      "match": true
+    },
+    {
+      "family": "REG-PRESENCE-001",
+      "id": "PRESENT/AMBIGUOUS",
+      "expected": "REQUIRES_REVIEW",
+      "actual": "REQUIRES_REVIEW",
+      "match": true
+    },
+    {
+      "family": "REG-PRESENCE-001",
+      "id": "PRESENT/INVALID",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "match": true
+    },
+    {
+      "family": "REG-PRESENCE-001",
+      "id": "PRESENT/UNSUPPORTED",
+      "expected": "UNSUPPORTED",
+      "actual": "UNSUPPORTED",
+      "match": true
+    },
+    {
+      "family": "REG-PRESENCE-001",
+      "id": "ABSENT/PRESENT",
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN",
+      "match": true
+    },
+    {
+      "family": "REG-PRESENCE-001",
+      "id": "ABSENT/ABSENT",
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN",
+      "match": true
+    },
+    {
+      "family": "REG-PRESENCE-001",
+      "id": "ABSENT/AMBIGUOUS",
+      "expected": "REQUIRES_REVIEW",
+      "actual": "REQUIRES_REVIEW",
+      "match": true
+    },
+    {
+      "family": "REG-PRESENCE-001",
+      "id": "ABSENT/INVALID",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "match": true
+    },
+    {
+      "family": "REG-PRESENCE-001",
+      "id": "ABSENT/UNSUPPORTED",
+      "expected": "UNSUPPORTED",
+      "actual": "UNSUPPORTED",
+      "match": true
+    },
+    {
+      "family": "REG-PRESENCE-001",
+      "id": "AMBIGUOUS/PRESENT",
+      "expected": "REQUIRES_REVIEW",
+      "actual": "REQUIRES_REVIEW",
+      "match": true
+    },
+    {
+      "family": "REG-PRESENCE-001",
+      "id": "AMBIGUOUS/ABSENT",
+      "expected": "REQUIRES_REVIEW",
+      "actual": "REQUIRES_REVIEW",
+      "match": true
+    },
+    {
+      "family": "REG-PRESENCE-001",
+      "id": "AMBIGUOUS/AMBIGUOUS",
+      "expected": "REQUIRES_REVIEW",
+      "actual": "REQUIRES_REVIEW",
+      "match": true
+    },
+    {
+      "family": "REG-PRESENCE-001",
+      "id": "AMBIGUOUS/INVALID",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "match": true
+    },
+    {
+      "family": "REG-PRESENCE-001",
+      "id": "AMBIGUOUS/UNSUPPORTED",
+      "expected": "REQUIRES_REVIEW",
+      "actual": "REQUIRES_REVIEW",
+      "match": true
+    },
+    {
+      "family": "REG-PRESENCE-001",
+      "id": "INVALID/PRESENT",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "match": true
+    },
+    {
+      "family": "REG-PRESENCE-001",
+      "id": "INVALID/ABSENT",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "match": true
+    },
+    {
+      "family": "REG-PRESENCE-001",
+      "id": "INVALID/AMBIGUOUS",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "match": true
+    },
+    {
+      "family": "REG-PRESENCE-001",
+      "id": "INVALID/INVALID",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "match": true
+    },
+    {
+      "family": "REG-PRESENCE-001",
+      "id": "INVALID/UNSUPPORTED",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "match": true
+    },
+    {
+      "family": "REG-PRESENCE-001",
+      "id": "UNSUPPORTED/PRESENT",
+      "expected": "UNSUPPORTED",
+      "actual": "UNSUPPORTED",
+      "match": true
+    },
+    {
+      "family": "REG-PRESENCE-001",
+      "id": "UNSUPPORTED/ABSENT",
+      "expected": "UNSUPPORTED",
+      "actual": "UNSUPPORTED",
+      "match": true
+    },
+    {
+      "family": "REG-PRESENCE-001",
+      "id": "UNSUPPORTED/AMBIGUOUS",
+      "expected": "REQUIRES_REVIEW",
+      "actual": "REQUIRES_REVIEW",
+      "match": true
+    },
+    {
+      "family": "REG-PRESENCE-001",
+      "id": "UNSUPPORTED/INVALID",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "match": true
+    },
+    {
+      "family": "REG-PRESENCE-001",
+      "id": "UNSUPPORTED/UNSUPPORTED",
+      "expected": "UNSUPPORTED",
+      "actual": "UNSUPPORTED",
+      "match": true
+    },
+    {
+      "family": "REG-TENANT-001",
+      "id": "same-tenant observation",
+      "expected": true,
+      "actual": true,
+      "match": true
+    },
+    {
+      "family": "REG-TENANT-001",
+      "id": "cross-tenant same bytes",
+      "expected": false,
+      "actual": false,
+      "match": true
+    },
+    {
+      "family": "REG-TENANT-001",
+      "id": "private finding to public definition",
+      "expected": true,
+      "actual": true,
+      "match": true
+    },
+    {
+      "family": "REG-TENANT-001",
+      "id": "public reverse reference denied",
+      "expected": false,
+      "actual": false,
+      "match": true
+    },
+    {
+      "family": "REG-TENANT-001",
+      "id": "public metadata carrying tenant refused",
+      "expected": false,
+      "actual": false,
+      "match": true
+    },
+    {
+      "family": "REG-TENANT-001",
+      "id": "missing trusted tenant refused",
+      "expected": false,
+      "actual": false,
+      "match": true
+    },
+    {
+      "family": "REG-TENANT-001",
+      "id": "public provenance",
+      "expected": true,
+      "actual": true,
+      "match": true
+    },
+    {
+      "family": "REG-IDENTITY-001",
+      "id": "same hash different tenant",
+      "expected": false,
+      "actual": false,
+      "match": true
+    },
+    {
+      "family": "REG-IDENTITY-001",
+      "id": "same key different bytes",
+      "expected": false,
+      "actual": false,
+      "match": true
+    },
+    {
+      "family": "REG-IDENTITY-001",
+      "id": "same bytes same context duplicate grouping",
+      "expected": 1,
+      "actual": 1,
+      "match": true
+    },
+    {
+      "family": "REG-IDENTITY-001",
+      "id": "ingestion event preservation",
+      "expected": 2,
+      "actual": 2,
+      "match": true
+    },
+    {
+      "family": "REG-IDENTITY-001",
+      "id": "side-scoped groups",
+      "expected": 2,
+      "actual": 2,
+      "match": true
+    },
+    {
+      "family": "REG-IDENTITY-001",
+      "id": "context-scoped groups",
+      "expected": 2,
+      "actual": 2,
+      "match": true
+    },
+    {
+      "family": "REG-IDENTITY-001",
+      "id": "unique pair eligible",
+      "expected": "ELIGIBLE_NOT_PASS",
+      "actual": "ELIGIBLE_NOT_PASS",
+      "match": true
+    },
+    {
+      "family": "REG-IDENTITY-001",
+      "id": "conflicting left candidate",
+      "expected": "REQUIRES_REVIEW",
+      "actual": "REQUIRES_REVIEW",
+      "match": true
+    },
+    {
+      "family": "REG-IDENTITY-001",
+      "id": "cross tenant is not counterpart",
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN",
+      "match": true
+    },
+    {
+      "family": "REG-IDENTITY-001",
+      "id": "cross context is not counterpart",
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN",
+      "match": true
+    },
+    {
+      "family": "REG-IDENTITY-001",
+      "id": "no counterpart",
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN",
+      "match": true
+    },
+    {
+      "family": "REG-KEY-001",
+      "id": "valid key",
+      "expected": true,
+      "actual": true,
+      "match": true
+    },
+    {
+      "family": "REG-KEY-001",
+      "id": "empty",
+      "expected": false,
+      "actual": false,
+      "match": true
+    },
+    {
+      "family": "REG-KEY-001",
+      "id": "leading whitespace",
+      "expected": false,
+      "actual": false,
+      "match": true
+    },
+    {
+      "family": "REG-KEY-001",
+      "id": "trailing whitespace",
+      "expected": false,
+      "actual": false,
+      "match": true
+    },
+    {
+      "family": "REG-KEY-001",
+      "id": "control",
+      "expected": false,
+      "actual": false,
+      "match": true
+    },
+    {
+      "family": "REG-KEY-001",
+      "id": "format",
+      "expected": false,
+      "actual": false,
+      "match": true
+    },
+    {
+      "family": "REG-KEY-001",
+      "id": "numeric",
+      "expected": false,
+      "actual": false,
+      "match": true
+    },
+    {
+      "family": "REG-KEY-001",
+      "id": "missing",
+      "expected": false,
+      "actual": false,
+      "match": true
+    },
+    {
+      "family": "REG-KEY-001",
+      "id": "leading zero not normalized",
+      "expected": false,
+      "actual": false,
+      "match": true
+    },
+    {
+      "family": "REG-KEY-001",
+      "id": "scheme authority distinct",
+      "expected": false,
+      "actual": false,
+      "match": true
+    },
+    {
+      "family": "REG-KEY-001",
+      "id": "case distinct",
+      "expected": false,
+      "actual": false,
+      "match": true
+    },
+    {
+      "family": "REG-KEY-001",
+      "id": "unicode normalization not applied",
+      "expected": false,
+      "actual": false,
+      "match": true
+    },
+    {
+      "family": "REG-KEY-001",
+      "id": "invalid month",
+      "expected": null,
+      "actual": null,
+      "match": true
+    },
+    {
+      "family": "REG-KEY-001",
+      "id": "year zero",
+      "expected": null,
+      "actual": null,
+      "match": true
+    },
+    {
+      "family": "REG-MONEY-001",
+      "id": "same exact value",
+      "expected": "PASS",
+      "actual": "PASS",
+      "match": true
+    },
+    {
+      "family": "REG-MONEY-001",
+      "id": "amount mismatch",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "match": true
+    },
+    {
+      "family": "REG-MONEY-001",
+      "id": "missing currency despite header",
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN",
+      "match": true
+    },
+    {
+      "family": "REG-MONEY-001",
+      "id": "different currency",
+      "expected": "UNSUPPORTED",
+      "actual": "UNSUPPORTED",
+      "match": true
+    },
+    {
+      "family": "REG-MONEY-001",
+      "id": "currency not in vocabulary",
+      "expected": "UNSUPPORTED",
+      "actual": "UNSUPPORTED",
+      "match": true
+    },
+    {
+      "family": "REG-MONEY-001",
+      "id": "same QName different meaning",
+      "expected": "UNSUPPORTED",
+      "actual": "UNSUPPORTED",
+      "match": true
+    },
+    {
+      "family": "REG-MONEY-001",
+      "id": "missing subject mapping",
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN",
+      "match": true
+    },
+    {
+      "family": "REG-MONEY-001",
+      "id": "conflicting subject mapping",
+      "expected": "REQUIRES_REVIEW",
+      "actual": "REQUIRES_REVIEW",
+      "match": true
+    },
+    {
+      "family": "REG-MONEY-001",
+      "id": "different context",
+      "expected": "UNSUPPORTED",
+      "actual": "UNSUPPORTED",
+      "match": true
+    },
+    {
+      "family": "REG-MONEY-001",
+      "id": "conflicting currency metadata",
+      "expected": "REQUIRES_REVIEW",
+      "actual": "REQUIRES_REVIEW",
+      "match": true
+    },
+    {
+      "family": "REG-MONEY-001",
+      "id": "absent not zero",
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN",
+      "match": true
+    },
+    {
+      "family": "REG-MONEY-001",
+      "id": "present with null",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "match": true
+    },
+    {
+      "family": "REG-MONEY-001",
+      "id": "ambiguous value",
+      "expected": "REQUIRES_REVIEW",
+      "actual": "REQUIRES_REVIEW",
+      "match": true
+    },
+    {
+      "family": "REG-MONEY-001",
+      "id": "both absent",
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN",
+      "match": true
+    },
+    {
+      "family": "REG-MONEY-001",
+      "id": "same unknown currency",
+      "expected": "UNSUPPORTED",
+      "actual": "UNSUPPORTED",
+      "match": true
+    },
+    {
+      "family": "REG-DECIMAL-001",
+      "id": "scale",
+      "expected": "PASS",
+      "actual": "PASS",
+      "match": true
+    },
+    {
+      "family": "REG-DECIMAL-001",
+      "id": "signed zero",
+      "expected": "PASS",
+      "actual": "PASS",
+      "match": true
+    },
+    {
+      "family": "REG-DECIMAL-001",
+      "id": "leading point",
+      "expected": "PASS",
+      "actual": "PASS",
+      "match": true
+    },
+    {
+      "family": "REG-DECIMAL-001",
+      "id": "trailing point",
+      "expected": "PASS",
+      "actual": "PASS",
+      "match": true
+    },
+    {
+      "family": "REG-DECIMAL-001",
+      "id": "exact 0.001 difference",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "match": true
+    },
+    {
+      "family": "REG-DECIMAL-001",
+      "id": "large integer",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "match": true
+    },
+    {
+      "family": "REG-DECIMAL-001",
+      "id": "exponent",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "match": true
+    },
+    {
+      "family": "REG-DECIMAL-001",
+      "id": "NaN",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "match": true
+    },
+    {
+      "family": "REG-DECIMAL-001",
+      "id": "unhandled whitespace",
+      "expected": "UNSUPPORTED",
+      "actual": "UNSUPPORTED",
+      "match": true
+    },
+    {
+      "family": "REG-DECIMAL-001",
+      "id": "unicode digits",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "match": true
+    },
+    {
+      "family": "REG-DECIMAL-001",
+      "id": "decimal scale preserved",
+      "expected": 3,
+      "actual": 3,
+      "match": true
+    },
+    {
+      "family": "REG-DECIMAL-001",
+      "id": "leap date",
+      "expected": "VALID",
+      "actual": "VALID",
+      "match": true
+    },
+    {
+      "family": "REG-DECIMAL-001",
+      "id": "bad date",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "match": true
+    },
+    {
+      "family": "REG-DECIMAL-001",
+      "id": "timezone local subset",
+      "expected": "UNSUPPORTED",
+      "actual": "UNSUPPORTED",
+      "match": true
+    },
+    {
+      "family": "REG-APPLICABILITY-001",
+      "id": "empty set",
+      "expected": "NO_APPLICABLE_CHECKS",
+      "actual": "NO_APPLICABLE_CHECKS",
+      "match": true
+    },
+    {
+      "family": "REG-APPLICABILITY-001",
+      "id": "all not applicable",
+      "expected": "NO_APPLICABLE_CHECKS",
+      "actual": "NO_APPLICABLE_CHECKS",
+      "match": true
+    },
+    {
+      "family": "REG-APPLICABILITY-001",
+      "id": "undetermined",
+      "expected": "INCOMPLETE",
+      "actual": "INCOMPLETE",
+      "match": true
+    },
+    {
+      "family": "REG-APPLICABILITY-001",
+      "id": "missing required result",
+      "expected": "INCOMPLETE",
+      "actual": "INCOMPLETE",
+      "match": true
+    },
+    {
+      "family": "REG-APPLICABILITY-001",
+      "id": "applies cannot return NA",
+      "expected": "INCOMPLETE",
+      "actual": "INCOMPLETE",
+      "match": true
+    },
+    {
+      "family": "REG-APPLICABILITY-001",
+      "id": "does-not-apply cannot PASS",
+      "expected": "INCOMPLETE",
+      "actual": "INCOMPLETE",
+      "match": true
+    },
+    {
+      "family": "REG-APPLICABILITY-001",
+      "id": "nonempty applicable all pass",
+      "expected": "PASS",
+      "actual": "PASS",
+      "match": true
+    },
+    {
+      "family": "REG-GRAPH-001",
+      "id": "duplicate cannot fill missing coverage",
+      "expected": "INCOMPLETE",
+      "actual": "INCOMPLETE",
+      "match": true
+    },
+    {
+      "family": "REG-GRAPH-001",
+      "id": "duplicate expected IDs",
+      "expected": "INCOMPLETE",
+      "actual": "INCOMPLETE",
+      "match": true
+    },
+    {
+      "family": "REG-GRAPH-001",
+      "id": "unexpected result",
+      "expected": "INCOMPLETE",
+      "actual": "INCOMPLETE",
+      "match": true
+    },
+    {
+      "family": "REG-GRAPH-001",
+      "id": "FAIL retained with UNKNOWN",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "match": true
+    },
+    {
+      "family": "REG-GRAPH-001",
+      "id": "FAIL retained with missing result",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "match": true
+    },
+    {
+      "family": "REG-GRAPH-001",
+      "id": "unsupported blocks PASS",
+      "expected": "INCOMPLETE",
+      "actual": "INCOMPLETE",
+      "match": true
+    },
+    {
+      "family": "REG-GRAPH-001",
+      "id": "all edge endpoints declared",
+      "expected": true,
+      "actual": true,
+      "match": true
+    },
+    {
+      "family": "REG-GRAPH-001",
+      "id": "no public to private typed edge",
+      "expected": true,
+      "actual": true,
+      "match": true
+    },
+    {
+      "family": "REG-GRAPH-001",
+      "id": "unique entity names",
+      "expected": 22,
+      "actual": 22,
+      "match": true
+    },
+    {
+      "family": "REG-GRAPH-001",
+      "id": "unique assertion IDs",
+      "expected": 40,
+      "actual": 40,
+      "match": true
+    },
+    {
+      "family": "REG-GRAPH-001",
+      "id": "finding provenance path permitted",
+      "expected": true,
+      "actual": true,
+      "match": true
+    },
+    {
+      "family": "REG-GRAPH-001",
+      "id": "cross tenant fact blocked",
+      "expected": false,
+      "actual": false,
+      "match": true
+    }
+  ],
+  "limitations": [
+    "Research-only JS reference model, not product code or gold corpus.",
+    "Synthetic probes selected by coordinator; not independent certification.",
+    "Graph checks are policy-model tests, not runtime access control or DB security.",
+    "No production numeric bounds, full lexical coverage, schema compliance or legal assertions tested."
+  ]
+}

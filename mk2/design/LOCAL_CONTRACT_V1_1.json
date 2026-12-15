@@ -1,0 +1,15 @@
+{
+  "id": "LOCAL-CONTRACT-V1.1",
+  "extends": "LOCAL-CONTRACT-V1",
+  "status": "REVISED_RESEARCH_DRAFT",
+  "scope": "MK2-PILOT-TECH-001",
+  "clarifications": {
+    "public_graph": "Private objects have explicit tenant scope; public standards, source observations and assertion definitions form a separate metadata-only graph. Private Finding may reference public CandidateAssertion; public nodes never link to or expose reverse edges to private objects. No global private dedup. Authorization of tenant context is a runtime obligation, not proven by this model.",
+    "coverage": "Aggregate over an explicit versioned expected rule/subject ID set, with exactly one well-formed result per ID. Duplicate, missing, unexpected or malformed result means INCOMPLETE unless an expected applicable FAIL is present; preserve all findings. Empty expected set or complete all NOT_APPLICABLE => NO_APPLICABLE_CHECKS. PASS requires nonempty applicable set, all expected findings accounted for, all applicable PASS, no unresolved applicability.",
+    "presence": "PRESENT requires valid parse and explicit value; a purported PRESENT without value or valid parse is invalid input. ABSENT never equals zero or another absent value. Matrix is eligibility only.",
+    "subject": "Align repeat subjects by explicit mapping, not index equality alone. Missing mapping => UNKNOWN; conflicting mapping => REQUIRES_REVIEW; different kind, currency or comparison context => UNSUPPORTED. No header-currency fallback. Conflicting currency metadata => REQUIRES_REVIEW.",
+    "key": "Key tokens use exact nonempty Unicode scalar strings, reject Cc/Cf/Cs and leading/trailing Unicode White_Space; no case/Unicode normalization or numeric coercion. Tenant is trusted context, not invoice claim. Synthetic period uses YYYY-MM with year 0001–9999 and month 01–12; no issue-date inference.",
+    "numeric": "Research probes exercise finite exact ASCII decimal values. Unhandled whitespace => UNSUPPORTED, exponent => INVALID. No production digit/scale bounds selected; design gate C must specify them before implementation. Date probe supports valid YYYY-MM-DD calendar dates only; other lexical forms not compared locally."
+  },
+  "unchanged": "All V1 normative/implementation limitations and gates remain; no new accounting or tax rules."
+}

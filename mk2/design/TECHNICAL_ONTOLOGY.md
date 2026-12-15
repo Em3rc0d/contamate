@@ -10,3 +10,6 @@ Value is exact coefficient × 10^-scale; raw lexical retained. Compare only elig
 
 ## Applicability and findings
 Presence and applicability are separate. A comparison with two PRESENT observations is eligible, not automatically PASS. No applicable findings cannot imply PASS. Keep all failures and abstentions visible. Each Finding references the versioned assertion and observations/facts back to hash and indexed locator. Schema validity, full UBL conformance, synthetic reconciliation and SUNAT compliance remain distinct. No normative claims.
+
+## Revision 2 — acceptance draft
+LOCAL_CONTRACT_V1_1.json clarifies scope, coverage and alignment. PublicSourceArtifact/PublicSourceObservation separate from private tenant evidence. Typed directed edges are authoritative for the research model; no reverse public-to-private traversal. All findings remain draft; no runtime or formal certification.

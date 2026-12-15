@@ -1,7 +1,7 @@
 {
   "id": "CONTAMATE-TECH-ONTOLOGY",
-  "revision": 1,
-  "status": "REVISED_DRAFT_INDEPENDENT_ACCEPTANCE_OPEN",
+  "revision": 2,
+  "status": "REVISED_DRAFT_RESEARCH_PROBES_ONLY",
   "scope": "MK2-PILOT-TECH-001",
   "namespaces": {
     "inv": "urn:oasis:names:specification:ubl:schema:xsd:Invoice-2",
@@ -13,7 +13,7 @@
       "name": "EvidenceArtifact",
       "kind": "provenance",
       "fields": [
-        "tenant_or_public_scope",
+        "tenant",
         "sha256",
         "byte_length",
         "source_id",
@@ -22,7 +22,8 @@
       ],
       "relations": [
         "supports Observation"
-      ]
+      ],
+      "scope": "PRIVATE_TENANT"
     },
     {
       "name": "Observation",
@@ -38,9 +39,9 @@
         "normalized_projection?"
       ],
       "relations": [
-        "supports Fact",
-        "supports CandidateAssertion"
-      ]
+        "supports Fact"
+      ],
+      "scope": "PRIVATE_TENANT"
     },
     {
       "name": "Invoice",
@@ -60,7 +61,8 @@
         "1 MonetaryTotal",
         "1..n InvoiceLine",
         "0..n TaxTotal"
-      ]
+      ],
+      "scope": "PRIVATE_TENANT"
     },
     {
       "name": "PartyRole",
@@ -72,7 +74,8 @@
       ],
       "relations": [
         "0..1 Party"
-      ]
+      ],
+      "scope": "PRIVATE_TENANT"
     },
     {
       "name": "Party",
@@ -85,7 +88,8 @@
       "relations": [
         "0..n PartyIdentifier",
         "0..n PartyTaxScheme"
-      ]
+      ],
+      "scope": "PRIVATE_TENANT"
     },
     {
       "name": "PartyIdentifier",
@@ -96,7 +100,8 @@
         "scheme_id?",
         "scheme_agency?"
       ],
-      "relations": []
+      "relations": [],
+      "scope": "PRIVATE_TENANT"
     },
     {
       "name": "InvoiceLine",
@@ -115,7 +120,8 @@
         "1 Item",
         "0..1 Price",
         "0..n TaxTotal"
-      ]
+      ],
+      "scope": "PRIVATE_TENANT"
     },
     {
       "name": "MonetaryTotal",
@@ -127,7 +133,8 @@
       ],
       "relations": [
         "1 Money (payable)"
-      ]
+      ],
+      "scope": "PRIVATE_TENANT"
     },
     {
       "name": "TaxTotal",
@@ -140,7 +147,8 @@
       "relations": [
         "1 Money",
         "0..n TaxSubtotal"
-      ]
+      ],
+      "scope": "PRIVATE_TENANT"
     },
     {
       "name": "Money",
@@ -155,7 +163,8 @@
         "amount_kind",
         "indexed_locator"
       ],
-      "relations": []
+      "relations": [],
+      "scope": "PRIVATE_TENANT"
     },
     {
       "name": "SyntheticRecord",
@@ -180,7 +189,8 @@
       "relations": [
         "references Observation",
         "participates in MatchDecision"
-      ]
+      ],
+      "scope": "PRIVATE_TENANT"
     },
     {
       "name": "MatchDecision",
@@ -197,7 +207,8 @@
         "references SyntheticRecord",
         "references Observation",
         "produces Finding"
-      ]
+      ],
+      "scope": "PRIVATE_TENANT"
     },
     {
       "name": "CandidateAssertion",
@@ -212,11 +223,14 @@
         "revision",
         "applicability_predicate",
         "cardinality_if_applicable",
-        "required_evidence"
+        "required_evidence",
+        "source_refs",
+        "definition_kind"
       ],
       "relations": [
-        "supported by Observation"
-      ]
+        "references PublicSourceObservation (optional for local definition)"
+      ],
+      "scope": "PUBLIC_METADATA"
     },
     {
       "name": "Finding",
@@ -237,7 +251,8 @@
         "references CandidateAssertion",
         "references Observation",
         "references Fact"
-      ]
+      ],
+      "scope": "PRIVATE_TENANT"
     },
     {
       "name": "Fact",
@@ -250,7 +265,8 @@
       ],
       "relations": [
         "derived from Observation"
-      ]
+      ],
+      "scope": "PRIVATE_TENANT"
     },
     {
       "name": "PartyTaxScheme",
@@ -259,7 +275,8 @@
         "tenant",
         "observation_refs"
       ],
-      "relations": []
+      "relations": [],
+      "scope": "PRIVATE_TENANT"
     },
     {
       "name": "TaxSubtotal",
@@ -268,7 +285,8 @@
         "tenant",
         "observation_refs"
       ],
-      "relations": []
+      "relations": [],
+      "scope": "PRIVATE_TENANT"
     },
     {
       "name": "Item",
@@ -277,7 +295,8 @@
         "tenant",
         "observation_refs"
       ],
-      "relations": []
+      "relations": [],
+      "scope": "PRIVATE_TENANT"
     },
     {
       "name": "Price",
@@ -286,7 +305,8 @@
         "tenant",
         "observation_refs"
       ],
-      "relations": []
+      "relations": [],
+      "scope": "PRIVATE_TENANT"
     },
     {
       "name": "IngestionEvent",
@@ -300,6 +320,32 @@
       ],
       "relations": [
         "references EvidenceArtifact"
+      ],
+      "scope": "PRIVATE_TENANT"
+    },
+    {
+      "name": "PublicSourceArtifact",
+      "kind": "provenance",
+      "scope": "PUBLIC_METADATA",
+      "fields": [
+        "source_id",
+        "sha256",
+        "member_path",
+        "locator"
+      ],
+      "relations": []
+    },
+    {
+      "name": "PublicSourceObservation",
+      "kind": "provenance",
+      "scope": "PUBLIC_METADATA",
+      "fields": [
+        "source_artifact_ref",
+        "locator",
+        "derived_metadata"
+      ],
+      "relations": [
+        "references PublicSourceArtifact"
       ]
     }
   ],
@@ -323,13 +369,156 @@
     "No actual RUC inference or tax rate.",
     "Schema cardinality only within parent; absence of parent is not a pass of whole invoice.",
     "No default amount, currency or identification.",
-    "Document graph is an observed projection, not a constructor that fills missing required fields. Public knowledge definitions have no tenant data; private findings scoped to tenant. Placeholder nested concepts are opaque observed nodes, not new certified schema claims."
+    "Document graph is an observed projection, not a constructor that fills missing required fields. Public knowledge definitions have no tenant data; private findings scoped to tenant. Placeholder nested concepts are opaque observed nodes, not new certified schema claims.",
+    "Typed edges govern scope; inverse traversal from public metadata to private nodes forbidden. Occurrence locators are evidence, not automatic subject alignment. This is not an authorization implementation."
   ],
-  "contract": "LOCAL-CONTRACT-V1",
+  "contract": "LOCAL-CONTRACT-V1.1",
   "applicability_states": [
     "APPLIES",
     "DOES_NOT_APPLY",
     "UNDETERMINED"
   ],
-  "scope_policy": "Every private node/edge tenant-bound. No cross-tenant traversal or match; global public source metadata separate and read-only."
+  "scope_policy": "Every private node/edge tenant-bound. No cross-tenant traversal or match; global public source metadata separate and read-only.",
+  "typed_edges": [
+    {
+      "from": "EvidenceArtifact",
+      "to": "Observation",
+      "policy": "SAME_TENANT_ONLY"
+    },
+    {
+      "from": "Observation",
+      "to": "Fact",
+      "policy": "SAME_TENANT_ONLY"
+    },
+    {
+      "from": "Invoice",
+      "to": "PartyRole",
+      "policy": "SAME_TENANT_ONLY"
+    },
+    {
+      "from": "Invoice",
+      "to": "MonetaryTotal",
+      "policy": "SAME_TENANT_ONLY"
+    },
+    {
+      "from": "Invoice",
+      "to": "InvoiceLine",
+      "policy": "SAME_TENANT_ONLY"
+    },
+    {
+      "from": "Invoice",
+      "to": "TaxTotal",
+      "policy": "SAME_TENANT_ONLY"
+    },
+    {
+      "from": "PartyRole",
+      "to": "Party",
+      "policy": "SAME_TENANT_ONLY"
+    },
+    {
+      "from": "Party",
+      "to": "PartyIdentifier",
+      "policy": "SAME_TENANT_ONLY"
+    },
+    {
+      "from": "Party",
+      "to": "PartyTaxScheme",
+      "policy": "SAME_TENANT_ONLY"
+    },
+    {
+      "from": "InvoiceLine",
+      "to": "Money",
+      "policy": "SAME_TENANT_ONLY"
+    },
+    {
+      "from": "InvoiceLine",
+      "to": "Item",
+      "policy": "SAME_TENANT_ONLY"
+    },
+    {
+      "from": "InvoiceLine",
+      "to": "Price",
+      "policy": "SAME_TENANT_ONLY"
+    },
+    {
+      "from": "InvoiceLine",
+      "to": "TaxTotal",
+      "policy": "SAME_TENANT_ONLY"
+    },
+    {
+      "from": "MonetaryTotal",
+      "to": "Money",
+      "policy": "SAME_TENANT_ONLY"
+    },
+    {
+      "from": "TaxTotal",
+      "to": "Money",
+      "policy": "SAME_TENANT_ONLY"
+    },
+    {
+      "from": "TaxTotal",
+      "to": "TaxSubtotal",
+      "policy": "SAME_TENANT_ONLY"
+    },
+    {
+      "from": "SyntheticRecord",
+      "to": "Observation",
+      "policy": "SAME_TENANT_ONLY"
+    },
+    {
+      "from": "SyntheticRecord",
+      "to": "MatchDecision",
+      "policy": "SAME_TENANT_ONLY"
+    },
+    {
+      "from": "MatchDecision",
+      "to": "SyntheticRecord",
+      "policy": "SAME_TENANT_ONLY"
+    },
+    {
+      "from": "MatchDecision",
+      "to": "Observation",
+      "policy": "SAME_TENANT_ONLY"
+    },
+    {
+      "from": "MatchDecision",
+      "to": "Finding",
+      "policy": "SAME_TENANT_ONLY"
+    },
+    {
+      "from": "Finding",
+      "to": "CandidateAssertion",
+      "policy": "ONE_WAY_PUBLIC_REFERENCE"
+    },
+    {
+      "from": "Finding",
+      "to": "Observation",
+      "policy": "SAME_TENANT_ONLY"
+    },
+    {
+      "from": "Finding",
+      "to": "Fact",
+      "policy": "SAME_TENANT_ONLY"
+    },
+    {
+      "from": "Fact",
+      "to": "Observation",
+      "policy": "SAME_TENANT_ONLY"
+    },
+    {
+      "from": "IngestionEvent",
+      "to": "EvidenceArtifact",
+      "policy": "SAME_TENANT_ONLY"
+    },
+    {
+      "from": "CandidateAssertion",
+      "to": "PublicSourceObservation",
+      "policy": "PUBLIC_METADATA_ONLY"
+    },
+    {
+      "from": "PublicSourceObservation",
+      "to": "PublicSourceArtifact",
+      "policy": "PUBLIC_METADATA_ONLY"
+    }
+  ]
 }
