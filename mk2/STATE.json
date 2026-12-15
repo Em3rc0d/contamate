@@ -1,36 +1,37 @@
 {
-  "phase": "MK2-A-R1",
-  "status": "PARTIAL_PROVENANCE_CERTIFICATION_HOLD",
+  "phase": "MK2-A-R2",
+  "status": "PARTIAL_TEMPORAL_AUTHORITY_HOLD",
   "baseline": "1a3f05f0535920bff3ce2e28f2bac887d21586d7",
   "as_of": "2026-12-15",
   "source_candidates": 13,
-  "document_references": 23,
+  "document_references": 37,
   "document_access_counts": {
     "VIEWED_PDF": 4,
     "LINK_ONLY": 5,
     "INDEX_OR_EXCERPT": 7,
     "VIEWED_HTML": 7
   },
-  "pinned_sources": 15,
+  "pinned_sources": 28,
   "extracted_rules": 0,
   "certified_rules": 0,
   "independent_reviews": 0,
   "tests_executed": 0,
   "implementation_allowed": false,
   "commercial_allowed": false,
-  "next": "MK2-A-R1-CONTINUE",
+  "next": "MK2-A-R2-CONTINUE",
   "blockers": [
-    "XSD/XSL and portal HTTP 403; El Peruano timeout",
-    "PVSIRE binary intentionally deferred",
-    "document identity/content review; source-specific rights and amendment closure",
-    "applicable pilot period not frozen",
-    "independent reviews and professional validation",
+    "official invoice XSD/XSL HTTP 403",
+    "remaining portal snapshots unavailable; El Peruano HTML timeout; alternate guidance 403",
+    "PVSIRE binary deferred; no differential validation",
+    "full document identity, amendment/technical version compatibility and rights closure",
+    "pilot period not frozen",
+    "independent reviews/professional validation",
     "tool selection and gold corpus",
     "existing MK0/MK1 acceptance"
   ],
   "acquisition_counts": {
-    "verified": 15,
-    "failed": 7,
+    "verified": 28,
+    "failed": 8,
     "not_attempted": 1
   }
 }

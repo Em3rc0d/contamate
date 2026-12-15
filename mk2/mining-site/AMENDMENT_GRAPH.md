@@ -12,3 +12,8 @@
 | Invoice UBL | depends on | SEE-specific resolution, annexes, catalogues, XSD, XSL, rules workbook | DOC-006–009/023; CPE scope and precedence open |
 
 No inference of current or historical applicability based solely on publication or portal update dates. Separate schema, obligation timing, and sanction discretion. Do not derive one from another. No historical pilot period selected until closure.
+
+## R2 evidence update (not closure)
+
+- DOC-024–032 pinned: RS 138-2023 annexes I–IX. VI → CAR table 7; VII → Anexo 8; VIII → Anexo 12; IX → Anexo 13. I–V need detailed applicability mapping.
+- DOC-035 RS 392-2025 → June 2026 PRICO cohort (prior schedule); DOC-034 RS 125-2026 → October 2026 for specific cohort, modifies RS 112-2021/040-2022. DOC-033 RS 075-2026 → RS 155-2017, 279-2019 and 112-2021, SEE/SIRE designation and obligation. See TEMPORAL_AUTHORITY.json. No exhaustive closure.

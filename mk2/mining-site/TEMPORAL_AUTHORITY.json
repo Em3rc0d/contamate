@@ -1,0 +1,47 @@
+{
+  "as_of": "2026-12-15",
+  "status": "NOT_CLOSED",
+  "pilot_period": null,
+  "observations": [
+    {
+      "source": "DOC-033",
+      "observed_entry_into_force": "2026-06-01",
+      "locator": "final provision; art.5; transitional provisions",
+      "scope": "SEE/SIRE incorporation of specified subjects",
+      "status": "PRIMARY_TEXT_OBSERVED_NOT_CERTIFIED",
+      "url": "https://www.sunat.gob.pe/legislacion/superin/2026/000075-2026.pdf"
+    },
+    {
+      "source": "DOC-034",
+      "observed_entry_into_force": "2026-07-01",
+      "observed_target_period": "2026-10",
+      "locator": "arts.1.1, 3 (g.2), final and transitional provisions",
+      "scope": "PRICOS designated at 2024-12-31, 2024 net income >2300 UIT and recordkeeping obligation; transition exceptions apply",
+      "status": "PRIMARY_TEXT_OBSERVED_NOT_CERTIFIED",
+      "url": "https://www.sunat.gob.pe/legislacion/superin/2026/000125-2026.pdf"
+    },
+    {
+      "source": "DOC-035",
+      "observed_target_period": "2026-06",
+      "locator": "official SUNAT SIRE legal index summary",
+      "scope": "prior postponement of same PRICO cohort; compare original text",
+      "status": "INDEX_OBSERVED_NOT_CERTIFIED",
+      "url": "https://www.sunat.gob.pe/legislacion/superin/2025/000392-2025.pdf"
+    },
+    {
+      "source": "DOC-010/DOC-011",
+      "observed_entry_into_force": "2026-01-01",
+      "locator": "Ley 32387 art.2 and modifying/final provisions; progressive tax components only",
+      "scope": "general IGV/IPM composition; exceptions and full applicability open",
+      "status": "PRIMARY_WEB_OBSERVED_CONGRESS_COPY_PINNED_NOT_CERTIFIED",
+      "url": "https://busquedas.elperuano.pe/dispositivo/EX/2410141-1"
+    },
+    {
+      "source": "DOC-007/DOC-008/DOC-009",
+      "locator": "CPE guide index, XSD 2022-02-28; XSL 2026-11-17; CPE workbook 2026-11-25",
+      "scope": "technical publication/update dates, not established effective intervals",
+      "status": "VERSION_COMPATIBILITY_OPEN",
+      "url": "https://cpe.sunat.gob.pe/guias-y-manuales"
+    }
+  ]
+}
