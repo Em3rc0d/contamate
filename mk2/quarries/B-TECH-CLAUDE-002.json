@@ -1,0 +1,103 @@
+{
+  "review_id": "B-TECH-CLAUDE-002",
+  "status": "PARTIAL_DESIGN_ONLY",
+  "raw_transcript": {
+    "sha256": "cd67e6890bd138a0a03885f6f9b0933831efcd04d449a4fad176f7cd7125cf85",
+    "byte_length": 15546,
+    "storage": "private local research workspace"
+  },
+  "source_verification": false,
+  "independent_family": "Anthropic Claude",
+  "findings": [
+    {
+      "id": "CORR-MK2-001",
+      "date": "2026-12-15",
+      "severity": "BLOCKER",
+      "original": "Absent or invalid observations can compare equal",
+      "correction": "Explicit eligibility and presence matrix; only valid PRESENT/PRESENT eligible, not necessarily PASS",
+      "regression_id": "REG-PRESENCE-001",
+      "reviewer": "Claude design review + Jett reconciliation",
+      "status": "DOCUMENTED_NOT_REGRESSION_TESTED",
+      "certification_impact": "NONE_CERTIFIED; independent re-review open"
+    },
+    {
+      "id": "CORR-MK2-002",
+      "date": "2026-12-15",
+      "severity": "BLOCKER",
+      "original": "Hash-based shared tenant graph can expose private records",
+      "correction": "Tenant-scoped private nodes/edges and composite artifact identity; shared public standards only as read-only references",
+      "regression_id": "REG-TENANT-001",
+      "reviewer": "Claude design review + Jett reconciliation",
+      "status": "DOCUMENTED_NOT_REGRESSION_TESTED",
+      "certification_impact": "NONE_CERTIFIED; independent re-review open"
+    },
+    {
+      "id": "CORR-MK2-003",
+      "date": "2026-12-15",
+      "severity": "BLOCKER",
+      "original": "Matching key treated as unique document identity",
+      "correction": "Separate artifact occurrence identity, nonunique key and side-specific duplicate grouping; retain all ingestion events",
+      "regression_id": "REG-IDENTITY-001",
+      "reviewer": "Claude design review + Jett reconciliation",
+      "status": "DOCUMENTED_NOT_REGRESSION_TESTED",
+      "certification_impact": "NONE_CERTIFIED; independent re-review open"
+    },
+    {
+      "id": "CORR-MK2-004",
+      "date": "2026-12-15",
+      "severity": "BLOCKER",
+      "original": "Undefined key canonicalization and agency collision",
+      "correction": "Exact declared nonempty lexical tokens, explicit scheme authority, no guessing or padding; mismatch not proof of different event",
+      "regression_id": "REG-KEY-001",
+      "reviewer": "Claude design review + Jett reconciliation",
+      "status": "DOCUMENTED_NOT_REGRESSION_TESTED",
+      "certification_impact": "NONE_CERTIFIED; independent re-review open"
+    },
+    {
+      "id": "CORR-MK2-005",
+      "date": "2026-12-15",
+      "severity": "BLOCKER",
+      "original": "Same QName can denote different amount semantics",
+      "correction": "Path-qualified amount kind, exact element currency, no implicit currency or cross-kind comparisons",
+      "regression_id": "REG-MONEY-001",
+      "reviewer": "Claude design review + Jett reconciliation",
+      "status": "DOCUMENTED_NOT_REGRESSION_TESTED",
+      "certification_impact": "NONE_CERTIFIED; independent re-review open"
+    },
+    {
+      "id": "CORR-MK2-006",
+      "date": "2026-12-15",
+      "severity": "IMPROVEMENT",
+      "original": "Scale and lexical rules underspecified",
+      "correction": "Exact coefficient times 10^-scale; preserve lexical scale; bounded subset, no exponent; no floating point",
+      "regression_id": "REG-DECIMAL-001",
+      "reviewer": "Claude design review + Jett reconciliation",
+      "status": "DOCUMENTED_NOT_REGRESSION_TESTED",
+      "certification_impact": "NONE_CERTIFIED; independent re-review open"
+    },
+    {
+      "id": "CORR-MK2-007",
+      "date": "2026-12-15",
+      "severity": "IMPROVEMENT",
+      "original": "Optional parent/empty test suite can produce vacuous PASS",
+      "correction": "Separate applicability from verdict; indexed locators; no applicable checks yields NO_APPLICABLE_CHECKS, not PASS",
+      "regression_id": "REG-APPLICABILITY-001",
+      "reviewer": "Claude design review + Jett reconciliation",
+      "status": "DOCUMENTED_NOT_REGRESSION_TESTED",
+      "certification_impact": "NONE_CERTIFIED; independent re-review open"
+    },
+    {
+      "id": "CORR-MK2-008",
+      "date": "2026-12-15",
+      "severity": "IMPROVEMENT",
+      "original": "Dangling entities and loss of failed findings in aggregation",
+      "correction": "Typed graph, fact/assertion separation and full outcome vector; FAIL retained even with other abstentions",
+      "regression_id": "REG-GRAPH-001",
+      "reviewer": "Claude design review + Jett reconciliation",
+      "status": "DOCUMENTED_NOT_REGRESSION_TESTED",
+      "certification_impact": "NONE_CERTIFIED; independent re-review open"
+    }
+  ],
+  "reviewer_limits": "No source verification; draft provided for adversarial design audit; not a second model family. Prior source review remains partial.",
+  "decision": "All eight findings addressed in draft revision 1; closure evidence pending."
+}

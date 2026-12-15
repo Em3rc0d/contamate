@@ -1,6 +1,6 @@
 {
-  "phase": "MK2-B-TECH",
-  "status": "COORDINATOR_EXTRACTION_COMPLETE_PARTIAL_INDEPENDENT_RETURN",
+  "phase": "MK2-B-TECH-R1",
+  "status": "EXPERIMENTAL_PASS_REVISED_ONTOLOGY_ACCEPTANCE_HOLD",
   "baseline": "1a3f05f0535920bff3ce2e28f2bac887d21586d7",
   "as_of": "2026-12-15",
   "source_candidates": 13,
@@ -14,17 +14,16 @@
   "pinned_sources": 29,
   "extracted_rules": 0,
   "certified_rules": 0,
-  "independent_reviews": 1,
+  "independent_reviews": 2,
   "tests_executed": 0,
   "implementation_allowed": false,
   "commercial_allowed": false,
-  "next": "MK2-B-TECH-R1",
+  "next": "MK2-B-TECH-R1-ACCEPTANCE",
   "blockers": [
-    "Claude partial return, no accepted review; Gemini or second independent model family unavailable",
-    "two cardinality declarations and type chain/standard constraints not fully independently reviewed",
-    "candidate ontology and local contract need adversarial review",
-    "source-specific redistribution rights",
-    "schema compilation and frozen gold corpus",
+    "second independent model family unavailable; two Claude returns PARTIAL",
+    "re-review of ontology revision 1; 8 regression families specified not executed",
+    "source review incomplete (29/31 cardinalities corroborated), source-specific rights",
+    "freeze gold corpus and architecture approval",
     "SUNAT-specific XSD/XSL unavailable; normative temporal closure open",
     "existing MK0/MK1 acceptance"
   ],
@@ -38,12 +37,18 @@
   "normative_extraction_allowed": false,
   "technical_extraction_observations": 31,
   "technical_candidate_assertions": 40,
-  "technical_ontology": "DRAFT",
+  "technical_ontology": "REVISION_1_DRAFT",
   "independent_reviews_accepted": 0,
   "independent_review_families_completed": 1,
   "technical_review_comparison": {
     "MATCH": 29,
     "DISAGREE": 0,
     "NOT_REVIEWED": 2
-  }
+  },
+  "exploratory_xsd_executions": 16,
+  "exploratory_xsd_unique_instances": 15,
+  "exploratory_xsd_expected_matches": 16,
+  "schema_compiled": true,
+  "documented_design_corrections": 8,
+  "design_regressions_executed": 0
 }

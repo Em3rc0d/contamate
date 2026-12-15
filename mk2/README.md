@@ -1,5 +1,5 @@
 # MK2 — Peruvian Accounting Knowledge & Formal Verification
 
-Status: MK2-B-TECH coordinator extraction complete / independent PARTIAL / normative HOLD / implementation HOLD / commercial HOLD.
+Status: MK2-B-TECH-R1 experimental PASS / ontology revision 1 draft / independent acceptance HOLD / normative HOLD / implementation HOLD / commercial HOLD.
 
-29/38 references acquired; 31 selected cardinality observations, 40 candidate assertions, 14 ontology entities; 29/31 cardinalities corroborated in partial Claude review. Zero certified rules, one partial independent return, zero accepted reviews. See [coordinator report](quarries/B-TECH-COORDINATOR.md), [reconciliation](quarries/B-TECH-RECONCILIATION.md), [ontology](design/TECHNICAL_ONTOLOGY.md), [pilot scope](PILOT_SCOPE.json), [state](STATE.json). Next MK2-B-TECH-R1. Original bytes and raw reviewer transcript private; no runtime changes.
+29/38 sources acquired; 40 candidate assertions, zero certified rules. 16 exploratory XSD executions (15 unique XML instances), 16 expected outcomes; two partial Claude returns, zero accepted reviews. See [R1 report](quarries/B-TECH-R1-REPORT.md), [ontology](design/TECHNICAL_ONTOLOGY.md), [local contract](design/LOCAL_CONTRACT_V1.json), [corrections](CORRECTIONS.md), [state](STATE.json). Original bytes private; no runtime changes.

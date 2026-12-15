@@ -1,0 +1,216 @@
+{
+  "id": "LOCAL-CONTRACT-V1",
+  "status": "DRAFT_REVISED_NOT_ACCEPTED",
+  "tenant_scope": "Every private node/edge tenant-bound. No cross-tenant traversal or match; global public source metadata separate and read-only.",
+  "identity": {
+    "artifact": [
+      "tenant",
+      "sha256"
+    ],
+    "occurrence": [
+      "tenant",
+      "artifact_sha256",
+      "indexed_locator"
+    ],
+    "ingestion": "Distinct event IDs retained even for identical bytes.",
+    "comparison_key": [
+      "tenant",
+      "declared_period",
+      "document_kind",
+      "issuer_scheme_authority",
+      "issuer_scheme",
+      "issuer_value",
+      "recipient_scheme_authority",
+      "recipient_scheme",
+      "recipient_value",
+      "document_id"
+    ],
+    "comparison_key_unique": false,
+    "canonicalization": "For synthetic key tokens, accept explicit nonempty exact Unicode strings with no leading/trailing whitespace or control characters; no trimming, case folding, numeric casting, padding or inferred scheme authority. Preserve original lexical observation and projected key. Invalid token => FAIL for local key rule; missing => UNKNOWN; ambiguity => REQUIRES_REVIEW. Distinct tokens do not prove different business event.",
+    "period": "Explicit synthetic comparison context (YYYY-MM); not derived from issue date. Compare dates only when same semantic role and declared context; valid ISO calendar date without timezone is local subset; valid XSD timezone forms unsupported locally. Cross-period matching not attempted; no tax inference.",
+    "dedup": "Group identical occurrence only within tenant + dataset side + context; preserve ingestion provenance. Different bytes with same key on a side => REQUIRES_REVIEW, do not overwrite. Both sides must provide unique eligible candidate; absent counterpart UNKNOWN, never evidence of missing fiscal entry."
+  },
+  "presence_matrix": [
+    {
+      "left": "PRESENT",
+      "right": "PRESENT",
+      "eligibility": "ELIGIBLE_NOT_PASS"
+    },
+    {
+      "left": "PRESENT",
+      "right": "ABSENT",
+      "eligibility": "UNKNOWN"
+    },
+    {
+      "left": "PRESENT",
+      "right": "AMBIGUOUS",
+      "eligibility": "REQUIRES_REVIEW"
+    },
+    {
+      "left": "PRESENT",
+      "right": "INVALID",
+      "eligibility": "FAIL"
+    },
+    {
+      "left": "PRESENT",
+      "right": "UNSUPPORTED",
+      "eligibility": "UNSUPPORTED"
+    },
+    {
+      "left": "ABSENT",
+      "right": "PRESENT",
+      "eligibility": "UNKNOWN"
+    },
+    {
+      "left": "ABSENT",
+      "right": "ABSENT",
+      "eligibility": "UNKNOWN"
+    },
+    {
+      "left": "ABSENT",
+      "right": "AMBIGUOUS",
+      "eligibility": "REQUIRES_REVIEW"
+    },
+    {
+      "left": "ABSENT",
+      "right": "INVALID",
+      "eligibility": "FAIL"
+    },
+    {
+      "left": "ABSENT",
+      "right": "UNSUPPORTED",
+      "eligibility": "UNSUPPORTED"
+    },
+    {
+      "left": "AMBIGUOUS",
+      "right": "PRESENT",
+      "eligibility": "REQUIRES_REVIEW"
+    },
+    {
+      "left": "AMBIGUOUS",
+      "right": "ABSENT",
+      "eligibility": "REQUIRES_REVIEW"
+    },
+    {
+      "left": "AMBIGUOUS",
+      "right": "AMBIGUOUS",
+      "eligibility": "REQUIRES_REVIEW"
+    },
+    {
+      "left": "AMBIGUOUS",
+      "right": "INVALID",
+      "eligibility": "FAIL"
+    },
+    {
+      "left": "AMBIGUOUS",
+      "right": "UNSUPPORTED",
+      "eligibility": "REQUIRES_REVIEW"
+    },
+    {
+      "left": "INVALID",
+      "right": "PRESENT",
+      "eligibility": "FAIL"
+    },
+    {
+      "left": "INVALID",
+      "right": "ABSENT",
+      "eligibility": "FAIL"
+    },
+    {
+      "left": "INVALID",
+      "right": "AMBIGUOUS",
+      "eligibility": "FAIL"
+    },
+    {
+      "left": "INVALID",
+      "right": "INVALID",
+      "eligibility": "FAIL"
+    },
+    {
+      "left": "INVALID",
+      "right": "UNSUPPORTED",
+      "eligibility": "FAIL"
+    },
+    {
+      "left": "UNSUPPORTED",
+      "right": "PRESENT",
+      "eligibility": "UNSUPPORTED"
+    },
+    {
+      "left": "UNSUPPORTED",
+      "right": "ABSENT",
+      "eligibility": "UNSUPPORTED"
+    },
+    {
+      "left": "UNSUPPORTED",
+      "right": "AMBIGUOUS",
+      "eligibility": "REQUIRES_REVIEW"
+    },
+    {
+      "left": "UNSUPPORTED",
+      "right": "INVALID",
+      "eligibility": "FAIL"
+    },
+    {
+      "left": "UNSUPPORTED",
+      "right": "UNSUPPORTED",
+      "eligibility": "UNSUPPORTED"
+    }
+  ],
+  "amount_kinds": [
+    {
+      "kind": "PAYABLE",
+      "locator": "/inv:Invoice/cac:LegalMonetaryTotal/cbc:PayableAmount",
+      "currency": "element/@currencyID",
+      "note": "Indexed paths, no tax inference; n,m are one-based occurrences"
+    },
+    {
+      "kind": "HEADER_LINE_EXTENSION",
+      "locator": "/inv:Invoice/cac:LegalMonetaryTotal/cbc:LineExtensionAmount",
+      "currency": "element/@currencyID",
+      "note": "Indexed paths, no tax inference; n,m are one-based occurrences"
+    },
+    {
+      "kind": "LINE_EXTENSION",
+      "locator": "/inv:Invoice/cac:InvoiceLine[n]/cbc:LineExtensionAmount",
+      "currency": "element/@currencyID",
+      "note": "Indexed paths, no tax inference; n,m are one-based occurrences"
+    },
+    {
+      "kind": "HEADER_TAX_TOTAL",
+      "locator": "/inv:Invoice/cac:TaxTotal[n]/cbc:TaxAmount",
+      "currency": "element/@currencyID",
+      "note": "Indexed paths, no tax inference; n,m are one-based occurrences"
+    },
+    {
+      "kind": "LINE_TAX_TOTAL",
+      "locator": "/inv:Invoice/cac:InvoiceLine[n]/cac:TaxTotal[m]/cbc:TaxAmount",
+      "currency": "element/@currencyID",
+      "note": "Indexed paths, no tax inference; n,m are one-based occurrences"
+    }
+  ],
+  "money": {
+    "representation": "Signed arbitrary precision integer coefficient and nonnegative integer scale; value coefficient*10^-scale; retain raw lexical/scale. No binary float, rounding or exchange.",
+    "lexical_subset": "ASCII decimal with optional + or -, digits and optional decimal point; leading/trailing decimal point accepted if at least one digit. Valid XML whitespace handling remains separately verified; local projection refuses unhandled lexical forms. Exponent invalid; -0 equals 0. Explicit bounds to freeze at MK2-C before gold labels; beyond bounds UNSUPPORTED.",
+    "comparison": "Both observations PRESENT and valid, exact same amount kind and currency token in declared synthetic vocabulary, and same comparison context; different currency/kind => UNSUPPORTED, missing => UNKNOWN, conflicting currency metadata => REQUIRES_REVIEW. Header currency does not replace element currency. For repeating amounts require exact subject alignment; no arbitrary summing."
+  },
+  "applicability": {
+    "states": [
+      "APPLIES",
+      "DOES_NOT_APPLY",
+      "UNDETERMINED"
+    ],
+    "mapping": "DOES_NOT_APPLY => NOT_APPLICABLE; UNDETERMINED => UNKNOWN; no parent is not automatically a PASS; parent missing required occurrence checked separately."
+  },
+  "aggregation": {
+    "status": "FAIL if any applicable check fails; otherwise INCOMPLETE if unknown/unsupported/review or incomplete required coverage; otherwise NO_APPLICABLE_CHECKS if none applies; PASS only for nonempty complete applicable set all PASS. Retain all findings and individual verdicts, no masking failure. No full conformance claim.",
+    "verdicts": [
+      "PASS",
+      "FAIL",
+      "UNKNOWN",
+      "UNSUPPORTED",
+      "REQUIRES_REVIEW",
+      "NOT_APPLICABLE"
+    ]
+  }
+}

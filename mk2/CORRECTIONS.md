@@ -1,3 +1,14 @@
 # Correction ledger
 
 No MK2 defects or corrections recorded yet. Do not interpret as absence of defects. Append-only entries: correction ID, detected date, affected source/rule/version, original claim, counterexample, root cause, corrected claim, regression ID, reviewer, certification impact. Withdraw affected outputs until recertified. PREREG amendments identify affected experiments and timing.
+
+## 2026-12-15 — B-TECH-R1
+
+- **CORR-MK2-001 (BLOCKER)** — Absent or invalid observations can compare equal. Correction: Explicit eligibility and presence matrix; only valid PRESENT/PRESENT eligible, not necessarily PASS. Regression: REG-PRESENCE-001. Status: DOCUMENTED_NOT_REGRESSION_TESTED; no certified outputs affected.
+- **CORR-MK2-002 (BLOCKER)** — Hash-based shared tenant graph can expose private records. Correction: Tenant-scoped private nodes/edges and composite artifact identity; shared public standards only as read-only references. Regression: REG-TENANT-001. Status: DOCUMENTED_NOT_REGRESSION_TESTED; no certified outputs affected.
+- **CORR-MK2-003 (BLOCKER)** — Matching key treated as unique document identity. Correction: Separate artifact occurrence identity, nonunique key and side-specific duplicate grouping; retain all ingestion events. Regression: REG-IDENTITY-001. Status: DOCUMENTED_NOT_REGRESSION_TESTED; no certified outputs affected.
+- **CORR-MK2-004 (BLOCKER)** — Undefined key canonicalization and agency collision. Correction: Exact declared nonempty lexical tokens, explicit scheme authority, no guessing or padding; mismatch not proof of different event. Regression: REG-KEY-001. Status: DOCUMENTED_NOT_REGRESSION_TESTED; no certified outputs affected.
+- **CORR-MK2-005 (BLOCKER)** — Same QName can denote different amount semantics. Correction: Path-qualified amount kind, exact element currency, no implicit currency or cross-kind comparisons. Regression: REG-MONEY-001. Status: DOCUMENTED_NOT_REGRESSION_TESTED; no certified outputs affected.
+- **CORR-MK2-006 (IMPROVEMENT)** — Scale and lexical rules underspecified. Correction: Exact coefficient times 10^-scale; preserve lexical scale; bounded subset, no exponent; no floating point. Regression: REG-DECIMAL-001. Status: DOCUMENTED_NOT_REGRESSION_TESTED; no certified outputs affected.
+- **CORR-MK2-007 (IMPROVEMENT)** — Optional parent/empty test suite can produce vacuous PASS. Correction: Separate applicability from verdict; indexed locators; no applicable checks yields NO_APPLICABLE_CHECKS, not PASS. Regression: REG-APPLICABILITY-001. Status: DOCUMENTED_NOT_REGRESSION_TESTED; no certified outputs affected.
+- **CORR-MK2-008 (IMPROVEMENT)** — Dangling entities and loss of failed findings in aggregation. Correction: Typed graph, fact/assertion separation and full outcome vector; FAIL retained even with other abstentions. Regression: REG-GRAPH-001. Status: DOCUMENTED_NOT_REGRESSION_TESTED; no certified outputs affected.

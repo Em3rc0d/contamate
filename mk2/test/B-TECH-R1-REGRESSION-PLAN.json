@@ -1,0 +1,194 @@
+{
+  "status": "PROPOSED_REGRESSIONS_NOT_EXECUTED_NOT_GOLD",
+  "cases": [
+    {
+      "id": "REG-PRESENCE-001",
+      "correction": "CORR-MK2-001",
+      "required": "Explicit eligibility and presence matrix; only valid PRESENT/PRESENT eligible, not necessarily PASS",
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "id": "REG-TENANT-001",
+      "correction": "CORR-MK2-002",
+      "required": "Tenant-scoped private nodes/edges and composite artifact identity; shared public standards only as read-only references",
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "id": "REG-IDENTITY-001",
+      "correction": "CORR-MK2-003",
+      "required": "Separate artifact occurrence identity, nonunique key and side-specific duplicate grouping; retain all ingestion events",
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "id": "REG-KEY-001",
+      "correction": "CORR-MK2-004",
+      "required": "Exact declared nonempty lexical tokens, explicit scheme authority, no guessing or padding; mismatch not proof of different event",
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "id": "REG-MONEY-001",
+      "correction": "CORR-MK2-005",
+      "required": "Path-qualified amount kind, exact element currency, no implicit currency or cross-kind comparisons",
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "id": "REG-DECIMAL-001",
+      "correction": "CORR-MK2-006",
+      "required": "Exact coefficient times 10^-scale; preserve lexical scale; bounded subset, no exponent; no floating point",
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "id": "REG-APPLICABILITY-001",
+      "correction": "CORR-MK2-007",
+      "required": "Separate applicability from verdict; indexed locators; no applicable checks yields NO_APPLICABLE_CHECKS, not PASS",
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "id": "REG-GRAPH-001",
+      "correction": "CORR-MK2-008",
+      "required": "Typed graph, fact/assertion separation and full outcome vector; FAIL retained even with other abstentions",
+      "status": "NOT_EXECUTED"
+    }
+  ],
+  "presence_matrix": [
+    {
+      "left": "PRESENT",
+      "right": "PRESENT",
+      "eligibility": "ELIGIBLE_NOT_PASS"
+    },
+    {
+      "left": "PRESENT",
+      "right": "ABSENT",
+      "eligibility": "UNKNOWN"
+    },
+    {
+      "left": "PRESENT",
+      "right": "AMBIGUOUS",
+      "eligibility": "REQUIRES_REVIEW"
+    },
+    {
+      "left": "PRESENT",
+      "right": "INVALID",
+      "eligibility": "FAIL"
+    },
+    {
+      "left": "PRESENT",
+      "right": "UNSUPPORTED",
+      "eligibility": "UNSUPPORTED"
+    },
+    {
+      "left": "ABSENT",
+      "right": "PRESENT",
+      "eligibility": "UNKNOWN"
+    },
+    {
+      "left": "ABSENT",
+      "right": "ABSENT",
+      "eligibility": "UNKNOWN"
+    },
+    {
+      "left": "ABSENT",
+      "right": "AMBIGUOUS",
+      "eligibility": "REQUIRES_REVIEW"
+    },
+    {
+      "left": "ABSENT",
+      "right": "INVALID",
+      "eligibility": "FAIL"
+    },
+    {
+      "left": "ABSENT",
+      "right": "UNSUPPORTED",
+      "eligibility": "UNSUPPORTED"
+    },
+    {
+      "left": "AMBIGUOUS",
+      "right": "PRESENT",
+      "eligibility": "REQUIRES_REVIEW"
+    },
+    {
+      "left": "AMBIGUOUS",
+      "right": "ABSENT",
+      "eligibility": "REQUIRES_REVIEW"
+    },
+    {
+      "left": "AMBIGUOUS",
+      "right": "AMBIGUOUS",
+      "eligibility": "REQUIRES_REVIEW"
+    },
+    {
+      "left": "AMBIGUOUS",
+      "right": "INVALID",
+      "eligibility": "FAIL"
+    },
+    {
+      "left": "AMBIGUOUS",
+      "right": "UNSUPPORTED",
+      "eligibility": "REQUIRES_REVIEW"
+    },
+    {
+      "left": "INVALID",
+      "right": "PRESENT",
+      "eligibility": "FAIL"
+    },
+    {
+      "left": "INVALID",
+      "right": "ABSENT",
+      "eligibility": "FAIL"
+    },
+    {
+      "left": "INVALID",
+      "right": "AMBIGUOUS",
+      "eligibility": "FAIL"
+    },
+    {
+      "left": "INVALID",
+      "right": "INVALID",
+      "eligibility": "FAIL"
+    },
+    {
+      "left": "INVALID",
+      "right": "UNSUPPORTED",
+      "eligibility": "FAIL"
+    },
+    {
+      "left": "UNSUPPORTED",
+      "right": "PRESENT",
+      "eligibility": "UNSUPPORTED"
+    },
+    {
+      "left": "UNSUPPORTED",
+      "right": "ABSENT",
+      "eligibility": "UNSUPPORTED"
+    },
+    {
+      "left": "UNSUPPORTED",
+      "right": "AMBIGUOUS",
+      "eligibility": "REQUIRES_REVIEW"
+    },
+    {
+      "left": "UNSUPPORTED",
+      "right": "INVALID",
+      "eligibility": "FAIL"
+    },
+    {
+      "left": "UNSUPPORTED",
+      "right": "UNSUPPORTED",
+      "eligibility": "UNSUPPORTED"
+    }
+  ],
+  "examples": [
+    "identical bytes across tenants",
+    "same key different bytes same side",
+    "same bytes separate ingestion events",
+    "leading zeros and scheme authority collisions",
+    "same QName different path",
+    "different currency",
+    "100.0 versus 100.00",
+    "-0 versus 0",
+    "exponent and timezone",
+    "zero applicable rules",
+    "FAIL plus UNKNOWN remains FAIL"
+  ],
+  "note": "No gold labels frozen. Presence matrix is specified expectations, not execution of evaluator."
+}

@@ -1,0 +1,160 @@
+{
+  "archive_sha256": "60b80d76394a8a2add90723ecb8e0e2e9d826775de9749df37a72d60703f86ed",
+  "verified_schema_members": 14,
+  "schema_compiled": true,
+  "parser_no_network": true,
+  "resolver": "allowlist pinned archive members only",
+  "lxml_version": "6.0.2.0",
+  "libxml_version": "2.11.9",
+  "purpose": "exploratory XSD probes; not frozen gold or product tests",
+  "cases": [
+    {
+      "id": "X01",
+      "description": "minimal selected schema structure; empty aggregates are not full UBL conformance",
+      "expected_xsd": true,
+      "observed_xsd": true,
+      "match": true,
+      "error": null,
+      "xml_sha256": "4c5b71d207e803bde88bc5d9009742bab0c9d43de2e9a26d19fdc2d6e2eed654"
+    },
+    {
+      "id": "X02",
+      "description": "missing document ID",
+      "expected_xsd": false,
+      "observed_xsd": false,
+      "match": true,
+      "error": "<string>:0:0:ERROR:SCHEMASV:SCHEMAV_ELEMENT_CONTENT: Element '{urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}IssueDate': This element is not expected. Expected is one of ( {urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2}UBLExtensions, {urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}UBLVersionID, {urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}CustomizationID, {urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}ProfileID, {urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}ProfileExecutionID, {urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}ID ).",
+      "xml_sha256": "a53d1a7db09235d025e5c963822299329e894c55afa50464faf1e07fa87f6643"
+    },
+    {
+      "id": "X03",
+      "description": "duplicate IssueDate",
+      "expected_xsd": false,
+      "observed_xsd": false,
+      "match": true,
+      "error": "<string>:0:0:ERROR:SCHEMASV:SCHEMAV_ELEMENT_CONTENT: Element '{urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}IssueDate': This element is not expected. Expected is one of ( {urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}IssueTime, {urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}DueDate, {urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}InvoiceTypeCode, {urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}Note, {urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}TaxPointDate, {urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}DocumentCurrencyCode, {urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}TaxCurrencyCode, {urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}PricingCurrencyCode, {urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}PaymentCurrencyCode, {urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}PaymentAlternativeCurrencyCode ).",
+      "xml_sha256": "0adde93cc78116266f824da0cbc8af75304f141d63f990ef3ac837dc70b7b166"
+    },
+    {
+      "id": "X04",
+      "description": "missing amount currencyID",
+      "expected_xsd": false,
+      "observed_xsd": false,
+      "match": true,
+      "error": "<string>:0:0:ERROR:SCHEMASV:SCHEMAV_CVC_COMPLEX_TYPE_4: Element '{urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}PayableAmount': The attribute 'currencyID' is required but missing.",
+      "xml_sha256": "9ce9f66c203c09ff1ee989bf61ecded682745eb1e65d4457b5bd045323751ddf"
+    },
+    {
+      "id": "X05",
+      "description": "decimal exponent notation",
+      "expected_xsd": false,
+      "observed_xsd": false,
+      "match": true,
+      "error": "<string>:0:0:ERROR:SCHEMASV:SCHEMAV_CVC_DATATYPE_VALID_1_2_1: Element '{urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}PayableAmount': '1e2' is not a valid value of the local atomic type.",
+      "xml_sha256": "a876bca89598f466681153f693aaa7618949d3d2d4b35ec08e8fee7a906c483c"
+    },
+    {
+      "id": "X06",
+      "description": "non-two-decimal exact amount",
+      "expected_xsd": true,
+      "observed_xsd": true,
+      "match": true,
+      "error": null,
+      "xml_sha256": "46981b5b16abf2e849b56642fb06ef6573432dfff6ca109c5b23f810ed07e65d"
+    },
+    {
+      "id": "X07",
+      "description": "different totals still schema-valid",
+      "expected_xsd": true,
+      "observed_xsd": true,
+      "match": true,
+      "error": null,
+      "xml_sha256": "4f4982efbc1b8f1500569223ca31ec9eeeb3eff3b30a63296ad94220aed613e8"
+    },
+    {
+      "id": "X08",
+      "description": "non-code currency string",
+      "expected_xsd": true,
+      "observed_xsd": true,
+      "match": true,
+      "error": null,
+      "xml_sha256": "ff781a746dcc9c5a32ad81cb094ebc2e649aa7e040155f54d2d5c93ffa65cbf7"
+    },
+    {
+      "id": "X09",
+      "description": "remove supplier role",
+      "expected_xsd": false,
+      "observed_xsd": false,
+      "match": true,
+      "error": "<string>:0:0:ERROR:SCHEMASV:SCHEMAV_ELEMENT_CONTENT: Element '{urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2}AccountingCustomerParty': This element is not expected. Expected is one of ( {urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}IssueTime, {urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}DueDate, {urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}InvoiceTypeCode, {urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}Note, {urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}TaxPointDate, {urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}DocumentCurrencyCode, {urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}TaxCurrencyCode, {urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}PricingCurrencyCode, {urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}PaymentCurrencyCode, {urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}PaymentAlternativeCurrencyCode ).",
+      "xml_sha256": "3091f435957e081bcd6995f432634efe25d7d7a374e669ac2d7e55eac04c6ba0"
+    },
+    {
+      "id": "X10",
+      "description": "wrong QName ID",
+      "expected_xsd": false,
+      "observed_xsd": false,
+      "match": true,
+      "error": "<string>:0:0:ERROR:SCHEMASV:SCHEMAV_ELEMENT_CONTENT: Element '{urn:example:wrong}ID': This element is not expected. Expected is one of ( {urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2}UBLExtensions, {urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}UBLVersionID, {urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}CustomizationID, {urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}ProfileID, {urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}ProfileExecutionID, {urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}ID ).",
+      "xml_sha256": "2b6cfac2cae3955d292d4e4a1e9f208a16efe4f5e40c5595ca767769fb3d8b4c"
+    },
+    {
+      "id": "X11",
+      "description": "missing invoice line",
+      "expected_xsd": false,
+      "observed_xsd": false,
+      "match": true,
+      "error": "<string>:0:0:ERROR:SCHEMASV:SCHEMAV_ELEMENT_CONTENT: Element '{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice': Missing child element(s). Expected is ( {urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2}InvoiceLine ).",
+      "xml_sha256": "8e8bf4a522cf02a680450c398bc33ce7565f59e3202b89f97ecf3da046f70514"
+    },
+    {
+      "id": "X12",
+      "description": "bad calendar date",
+      "expected_xsd": false,
+      "observed_xsd": false,
+      "match": true,
+      "error": "<string>:0:0:ERROR:SCHEMASV:SCHEMAV_CVC_DATATYPE_VALID_1_2_1: Element '{urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}IssueDate': '2026-02-30' is not a valid value of the atomic type 'xs:date'.",
+      "xml_sha256": "6d835947490e120685861a862c362575b2cdf661a4bccf93cbec499662159037"
+    },
+    {
+      "id": "X13",
+      "description": "timezone-bearing xsd date",
+      "expected_xsd": true,
+      "observed_xsd": true,
+      "match": true,
+      "error": null,
+      "xml_sha256": "d77fbb05ea00125e09917805ba549d028f128b84a21a49c7389925689456afd6"
+    },
+    {
+      "id": "X14",
+      "description": "empty document ID",
+      "expected_xsd": true,
+      "observed_xsd": true,
+      "match": true,
+      "error": null,
+      "xml_sha256": "a235e841e631e7b7cec28f9e8101a382878a3fcd6951f20b61e504a593e476b9"
+    },
+    {
+      "id": "X15",
+      "description": "missing payable amount",
+      "expected_xsd": false,
+      "observed_xsd": false,
+      "match": true,
+      "error": "<string>:0:0:ERROR:SCHEMASV:SCHEMAV_ELEMENT_CONTENT: Element '{urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2}LegalMonetaryTotal': Missing child element(s). Expected is one of ( {urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}LineExtensionAmount, {urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}TaxExclusiveAmount, {urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}TaxInclusiveAmount, {urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}AllowanceTotalAmount, {urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}ChargeTotalAmount, {urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}PrepaidAmount, {urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}PayableRoundingAmount, {urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}PayableAmount ).",
+      "xml_sha256": "7bd014a8cf083ad2950edb339acb44a812f887b102d0aea5d50a167023846d3e"
+    },
+    {
+      "id": "X16",
+      "description": "document currency omitted; amount currency present",
+      "expected_xsd": true,
+      "observed_xsd": true,
+      "match": true,
+      "error": null,
+      "xml_sha256": "4c5b71d207e803bde88bc5d9009742bab0c9d43de2e9a26d19fdc2d6e2eed654"
+    }
+  ],
+  "matched": 16,
+  "total": 16,
+  "unique_xml_hashes": 15,
+  "source_receipt_sha256": "49c64a88f28424b09d8f47234d9700ba68c23fbbc123a325abdeb8f53341c06c"
+}

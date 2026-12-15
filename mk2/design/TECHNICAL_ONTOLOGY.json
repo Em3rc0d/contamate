@@ -1,7 +1,7 @@
 {
   "id": "CONTAMATE-TECH-ONTOLOGY",
-  "revision": 0,
-  "status": "DRAFT_COORDINATOR_ONLY",
+  "revision": 1,
+  "status": "REVISED_DRAFT_INDEPENDENT_ACCEPTANCE_OPEN",
   "scope": "MK2-PILOT-TECH-001",
   "namespaces": {
     "inv": "urn:oasis:names:specification:ubl:schema:xsd:Invoice-2",
@@ -13,6 +13,7 @@
       "name": "EvidenceArtifact",
       "kind": "provenance",
       "fields": [
+        "tenant_or_public_scope",
         "sha256",
         "byte_length",
         "source_id",
@@ -27,38 +28,45 @@
       "name": "Observation",
       "kind": "provenance",
       "fields": [
+        "tenant",
         "artifact_id",
         "locator",
         "raw_lexical_value",
         "expanded_qname",
-        "presence_status"
+        "presence_status",
+        "indexed_locator",
+        "normalized_projection?"
       ],
       "relations": [
-        "supports CandidateAssertion or Fact"
+        "supports Fact",
+        "supports CandidateAssertion"
       ]
     },
     {
       "name": "Invoice",
       "kind": "document",
       "fields": [
+        "tenant",
         "document_id",
         "issue_date",
         "document_currency?",
         "invoice_type_code?",
-        "ubl_version_id?"
+        "ubl_version_id?",
+        "occurrence_id"
       ],
       "relations": [
-        "1 supplier_role",
-        "1 customer_role",
-        "1 monetary_total",
-        "1..n invoice_line",
-        "0..n tax_total"
+        "1 supplier_role: PartyRole",
+        "1 customer_role: PartyRole",
+        "1 MonetaryTotal",
+        "1..n InvoiceLine",
+        "0..n TaxTotal"
       ]
     },
     {
       "name": "PartyRole",
       "kind": "document",
       "fields": [
+        "tenant",
         "role",
         "party?"
       ],
@@ -70,17 +78,20 @@
       "name": "Party",
       "kind": "document",
       "fields": [
+        "tenant",
         "identifiers[]",
         "tax_schemes[]"
       ],
       "relations": [
-        "0..n PartyIdentifier"
+        "0..n PartyIdentifier",
+        "0..n PartyTaxScheme"
       ]
     },
     {
       "name": "PartyIdentifier",
       "kind": "document",
       "fields": [
+        "tenant",
         "value",
         "scheme_id?",
         "scheme_agency?"
@@ -91,6 +102,7 @@
       "name": "InvoiceLine",
       "kind": "document",
       "fields": [
+        "tenant",
         "id",
         "quantity?",
         "line_extension_amount",
@@ -100,13 +112,16 @@
       ],
       "relations": [
         "1 Money (line extension)",
-        "1 item"
+        "1 Item",
+        "0..1 Price",
+        "0..n TaxTotal"
       ]
     },
     {
       "name": "MonetaryTotal",
       "kind": "document",
       "fields": [
+        "tenant",
         "payable_amount",
         "other_selected_amounts?"
       ],
@@ -118,6 +133,7 @@
       "name": "TaxTotal",
       "kind": "document",
       "fields": [
+        "tenant",
         "tax_amount",
         "subtotals[]"
       ],
@@ -130,11 +146,14 @@
       "name": "Money",
       "kind": "value",
       "fields": [
+        "tenant",
         "lexical_decimal",
         "exact_coefficient",
         "scale",
         "currency_id",
-        "presence_status"
+        "presence_status",
+        "amount_kind",
+        "indexed_locator"
       ],
       "relations": []
     },
@@ -151,14 +170,23 @@
         "recipient_value",
         "document_id",
         "comparable_amount",
-        "evidence_ref"
+        "evidence_ref",
+        "issuer_scheme_authority",
+        "recipient_scheme_authority",
+        "dataset_side",
+        "comparison_context",
+        "occurrence_id"
       ],
-      "relations": []
+      "relations": [
+        "references Observation",
+        "participates in MatchDecision"
+      ]
     },
     {
       "name": "MatchDecision",
       "kind": "local",
       "fields": [
+        "tenant",
         "key",
         "left_evidence",
         "right_evidence",
@@ -166,7 +194,9 @@
         "reason"
       ],
       "relations": [
-        "0..n Observation"
+        "references SyntheticRecord",
+        "references Observation",
+        "produces Finding"
       ]
     },
     {
@@ -178,25 +208,98 @@
         "source_locator",
         "conditions",
         "counterexample",
-        "review_status"
+        "review_status",
+        "revision",
+        "applicability_predicate",
+        "cardinality_if_applicable",
+        "required_evidence"
       ],
       "relations": [
-        "1..n Observation"
+        "supported by Observation"
       ]
     },
     {
       "name": "Finding",
       "kind": "research",
       "fields": [
+        "tenant",
         "candidate_id",
         "facts",
         "verdict",
         "reason",
         "limitations",
-        "certification_status"
+        "certification_status",
+        "assertion_revision",
+        "applicability",
+        "evidence_refs"
       ],
       "relations": [
-        "1 CandidateAssertion"
+        "references CandidateAssertion",
+        "references Observation",
+        "references Fact"
+      ]
+    },
+    {
+      "name": "Fact",
+      "kind": "provenance",
+      "fields": [
+        "tenant",
+        "typed_value",
+        "observation_refs",
+        "derivation_id"
+      ],
+      "relations": [
+        "derived from Observation"
+      ]
+    },
+    {
+      "name": "PartyTaxScheme",
+      "kind": "document",
+      "fields": [
+        "tenant",
+        "observation_refs"
+      ],
+      "relations": []
+    },
+    {
+      "name": "TaxSubtotal",
+      "kind": "document",
+      "fields": [
+        "tenant",
+        "observation_refs"
+      ],
+      "relations": []
+    },
+    {
+      "name": "Item",
+      "kind": "document",
+      "fields": [
+        "tenant",
+        "observation_refs"
+      ],
+      "relations": []
+    },
+    {
+      "name": "Price",
+      "kind": "document",
+      "fields": [
+        "tenant",
+        "observation_refs"
+      ],
+      "relations": []
+    },
+    {
+      "name": "IngestionEvent",
+      "kind": "provenance",
+      "fields": [
+        "tenant",
+        "event_id",
+        "artifact_id",
+        "dataset_side",
+        "comparison_context"
+      ],
+      "relations": [
+        "references EvidenceArtifact"
       ]
     }
   ],
@@ -212,12 +315,21 @@
     "FAIL",
     "UNKNOWN",
     "UNSUPPORTED",
-    "REQUIRES_REVIEW"
+    "REQUIRES_REVIEW",
+    "NOT_APPLICABLE"
   ],
   "notes": [
     "Selected partial view, not full schema.",
     "No actual RUC inference or tax rate.",
     "Schema cardinality only within parent; absence of parent is not a pass of whole invoice.",
-    "No default amount, currency or identification."
-  ]
+    "No default amount, currency or identification.",
+    "Document graph is an observed projection, not a constructor that fills missing required fields. Public knowledge definitions have no tenant data; private findings scoped to tenant. Placeholder nested concepts are opaque observed nodes, not new certified schema claims."
+  ],
+  "contract": "LOCAL-CONTRACT-V1",
+  "applicability_states": [
+    "APPLIES",
+    "DOES_NOT_APPLY",
+    "UNDETERMINED"
+  ],
+  "scope_policy": "Every private node/edge tenant-bound. No cross-tenant traversal or match; global public source metadata separate and read-only."
 }

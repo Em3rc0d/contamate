@@ -7,3 +7,6 @@ Claude Code fresh restricted session invoked using public official URLs and WebF
 
 ## Return
 Claude returned PARTIAL. See B-TECH-CLAUDE-001.json and B-TECH-RECONCILIATION.md. Second model family and full acceptance open.
+
+## R1 return
+Claude design-only PARTIAL; eight corrections documented in revision 1. Independent re-review and second model family remain open. See B-TECH-R1-REPORT.md.

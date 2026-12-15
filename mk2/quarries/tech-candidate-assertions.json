@@ -1,6 +1,6 @@
 {
   "scope": "MK2-PILOT-TECH-001",
-  "status": "NOT_CERTIFIED",
+  "status": "REVISED_DRAFT_NOT_CERTIFIED",
   "count": 40,
   "assertions": [
     {
@@ -25,7 +25,9 @@
         "count direct children by expanded QName, not local-name alone"
       ],
       "counterexample": "Duplicate optional occurrence; selected declaration violated",
-      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+      "status": "CANDIDATE_NOT_CERTIFIED",
+      "revision": 1,
+      "applicability": "Parent instance and declared type established; direct QName child counts only; otherwise NOT_APPLICABLE or UNKNOWN as appropriate."
     },
     {
       "id": "TECH-XSD-002",
@@ -49,7 +51,9 @@
         "count direct children by expanded QName, not local-name alone"
       ],
       "counterexample": "Remove required occurrence; selected declaration violated",
-      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+      "status": "CANDIDATE_NOT_CERTIFIED",
+      "revision": 1,
+      "applicability": "Parent instance and declared type established; direct QName child counts only; otherwise NOT_APPLICABLE or UNKNOWN as appropriate."
     },
     {
       "id": "TECH-XSD-003",
@@ -73,7 +77,9 @@
         "count direct children by expanded QName, not local-name alone"
       ],
       "counterexample": "Remove required occurrence; selected declaration violated",
-      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+      "status": "CANDIDATE_NOT_CERTIFIED",
+      "revision": 1,
+      "applicability": "Parent instance and declared type established; direct QName child counts only; otherwise NOT_APPLICABLE or UNKNOWN as appropriate."
     },
     {
       "id": "TECH-XSD-004",
@@ -97,7 +103,9 @@
         "count direct children by expanded QName, not local-name alone"
       ],
       "counterexample": "Duplicate optional occurrence; selected declaration violated",
-      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+      "status": "CANDIDATE_NOT_CERTIFIED",
+      "revision": 1,
+      "applicability": "Parent instance and declared type established; direct QName child counts only; otherwise NOT_APPLICABLE or UNKNOWN as appropriate."
     },
     {
       "id": "TECH-XSD-005",
@@ -121,7 +129,9 @@
         "count direct children by expanded QName, not local-name alone"
       ],
       "counterexample": "Duplicate optional occurrence; selected declaration violated",
-      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+      "status": "CANDIDATE_NOT_CERTIFIED",
+      "revision": 1,
+      "applicability": "Parent instance and declared type established; direct QName child counts only; otherwise NOT_APPLICABLE or UNKNOWN as appropriate."
     },
     {
       "id": "TECH-XSD-006",
@@ -145,7 +155,9 @@
         "count direct children by expanded QName, not local-name alone"
       ],
       "counterexample": "Remove required occurrence; selected declaration violated",
-      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+      "status": "CANDIDATE_NOT_CERTIFIED",
+      "revision": 1,
+      "applicability": "Parent instance and declared type established; direct QName child counts only; otherwise NOT_APPLICABLE or UNKNOWN as appropriate."
     },
     {
       "id": "TECH-XSD-007",
@@ -169,7 +181,9 @@
         "count direct children by expanded QName, not local-name alone"
       ],
       "counterexample": "Remove required occurrence; selected declaration violated",
-      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+      "status": "CANDIDATE_NOT_CERTIFIED",
+      "revision": 1,
+      "applicability": "Parent instance and declared type established; direct QName child counts only; otherwise NOT_APPLICABLE or UNKNOWN as appropriate."
     },
     {
       "id": "TECH-XSD-008",
@@ -193,7 +207,9 @@
         "count direct children by expanded QName, not local-name alone"
       ],
       "counterexample": "Absence is allowed by this selected declaration; must not infer zero or validity of whole instance",
-      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+      "status": "CANDIDATE_NOT_CERTIFIED",
+      "revision": 1,
+      "applicability": "Parent instance and declared type established; direct QName child counts only; otherwise NOT_APPLICABLE or UNKNOWN as appropriate."
     },
     {
       "id": "TECH-XSD-009",
@@ -217,7 +233,9 @@
         "count direct children by expanded QName, not local-name alone"
       ],
       "counterexample": "Remove required occurrence; selected declaration violated",
-      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+      "status": "CANDIDATE_NOT_CERTIFIED",
+      "revision": 1,
+      "applicability": "Parent instance and declared type established; direct QName child counts only; otherwise NOT_APPLICABLE or UNKNOWN as appropriate."
     },
     {
       "id": "TECH-XSD-010",
@@ -241,7 +259,9 @@
         "count direct children by expanded QName, not local-name alone"
       ],
       "counterexample": "Remove required occurrence; selected declaration violated",
-      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+      "status": "CANDIDATE_NOT_CERTIFIED",
+      "revision": 1,
+      "applicability": "Parent instance and declared type established; direct QName child counts only; otherwise NOT_APPLICABLE or UNKNOWN as appropriate."
     },
     {
       "id": "TECH-XSD-011",
@@ -265,7 +285,9 @@
         "count direct children by expanded QName, not local-name alone"
       ],
       "counterexample": "Duplicate optional occurrence; selected declaration violated",
-      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+      "status": "CANDIDATE_NOT_CERTIFIED",
+      "revision": 1,
+      "applicability": "Parent instance and declared type established; direct QName child counts only; otherwise NOT_APPLICABLE or UNKNOWN as appropriate."
     },
     {
       "id": "TECH-XSD-012",
@@ -289,7 +311,9 @@
         "count direct children by expanded QName, not local-name alone"
       ],
       "counterexample": "Remove required occurrence; selected declaration violated",
-      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+      "status": "CANDIDATE_NOT_CERTIFIED",
+      "revision": 1,
+      "applicability": "Parent instance and declared type established; direct QName child counts only; otherwise NOT_APPLICABLE or UNKNOWN as appropriate."
     },
     {
       "id": "TECH-XSD-013",
@@ -313,7 +337,9 @@
         "count direct children by expanded QName, not local-name alone"
       ],
       "counterexample": "Duplicate optional occurrence; selected declaration violated",
-      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+      "status": "CANDIDATE_NOT_CERTIFIED",
+      "revision": 1,
+      "applicability": "Parent instance and declared type established; direct QName child counts only; otherwise NOT_APPLICABLE or UNKNOWN as appropriate."
     },
     {
       "id": "TECH-XSD-014",
@@ -337,7 +363,9 @@
         "count direct children by expanded QName, not local-name alone"
       ],
       "counterexample": "Remove required occurrence; selected declaration violated",
-      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+      "status": "CANDIDATE_NOT_CERTIFIED",
+      "revision": 1,
+      "applicability": "Parent instance and declared type established; direct QName child counts only; otherwise NOT_APPLICABLE or UNKNOWN as appropriate."
     },
     {
       "id": "TECH-XSD-015",
@@ -361,7 +389,9 @@
         "count direct children by expanded QName, not local-name alone"
       ],
       "counterexample": "Absence is allowed by this selected declaration; must not infer zero or validity of whole instance",
-      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+      "status": "CANDIDATE_NOT_CERTIFIED",
+      "revision": 1,
+      "applicability": "Parent instance and declared type established; direct QName child counts only; otherwise NOT_APPLICABLE or UNKNOWN as appropriate."
     },
     {
       "id": "TECH-XSD-016",
@@ -385,7 +415,9 @@
         "count direct children by expanded QName, not local-name alone"
       ],
       "counterexample": "Remove required occurrence; selected declaration violated",
-      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+      "status": "CANDIDATE_NOT_CERTIFIED",
+      "revision": 1,
+      "applicability": "Parent instance and declared type established; direct QName child counts only; otherwise NOT_APPLICABLE or UNKNOWN as appropriate."
     },
     {
       "id": "TECH-XSD-017",
@@ -409,7 +441,9 @@
         "count direct children by expanded QName, not local-name alone"
       ],
       "counterexample": "Duplicate optional occurrence; selected declaration violated",
-      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+      "status": "CANDIDATE_NOT_CERTIFIED",
+      "revision": 1,
+      "applicability": "Parent instance and declared type established; direct QName child counts only; otherwise NOT_APPLICABLE or UNKNOWN as appropriate."
     },
     {
       "id": "TECH-XSD-018",
@@ -433,7 +467,9 @@
         "count direct children by expanded QName, not local-name alone"
       ],
       "counterexample": "Duplicate optional occurrence; selected declaration violated",
-      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+      "status": "CANDIDATE_NOT_CERTIFIED",
+      "revision": 1,
+      "applicability": "Parent instance and declared type established; direct QName child counts only; otherwise NOT_APPLICABLE or UNKNOWN as appropriate."
     },
     {
       "id": "TECH-XSD-019",
@@ -457,7 +493,9 @@
         "count direct children by expanded QName, not local-name alone"
       ],
       "counterexample": "Duplicate optional occurrence; selected declaration violated",
-      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+      "status": "CANDIDATE_NOT_CERTIFIED",
+      "revision": 1,
+      "applicability": "Parent instance and declared type established; direct QName child counts only; otherwise NOT_APPLICABLE or UNKNOWN as appropriate."
     },
     {
       "id": "TECH-XSD-020",
@@ -481,7 +519,9 @@
         "count direct children by expanded QName, not local-name alone"
       ],
       "counterexample": "Duplicate optional occurrence; selected declaration violated",
-      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+      "status": "CANDIDATE_NOT_CERTIFIED",
+      "revision": 1,
+      "applicability": "Parent instance and declared type established; direct QName child counts only; otherwise NOT_APPLICABLE or UNKNOWN as appropriate."
     },
     {
       "id": "TECH-XSD-021",
@@ -505,7 +545,9 @@
         "count direct children by expanded QName, not local-name alone"
       ],
       "counterexample": "Duplicate optional occurrence; selected declaration violated",
-      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+      "status": "CANDIDATE_NOT_CERTIFIED",
+      "revision": 1,
+      "applicability": "Parent instance and declared type established; direct QName child counts only; otherwise NOT_APPLICABLE or UNKNOWN as appropriate."
     },
     {
       "id": "TECH-XSD-022",
@@ -529,7 +571,9 @@
         "count direct children by expanded QName, not local-name alone"
       ],
       "counterexample": "Duplicate optional occurrence; selected declaration violated",
-      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+      "status": "CANDIDATE_NOT_CERTIFIED",
+      "revision": 1,
+      "applicability": "Parent instance and declared type established; direct QName child counts only; otherwise NOT_APPLICABLE or UNKNOWN as appropriate."
     },
     {
       "id": "TECH-XSD-023",
@@ -553,7 +597,9 @@
         "count direct children by expanded QName, not local-name alone"
       ],
       "counterexample": "Duplicate optional occurrence; selected declaration violated",
-      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+      "status": "CANDIDATE_NOT_CERTIFIED",
+      "revision": 1,
+      "applicability": "Parent instance and declared type established; direct QName child counts only; otherwise NOT_APPLICABLE or UNKNOWN as appropriate."
     },
     {
       "id": "TECH-XSD-024",
@@ -577,7 +623,9 @@
         "count direct children by expanded QName, not local-name alone"
       ],
       "counterexample": "Duplicate optional occurrence; selected declaration violated",
-      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+      "status": "CANDIDATE_NOT_CERTIFIED",
+      "revision": 1,
+      "applicability": "Parent instance and declared type established; direct QName child counts only; otherwise NOT_APPLICABLE or UNKNOWN as appropriate."
     },
     {
       "id": "TECH-XSD-025",
@@ -601,7 +649,9 @@
         "count direct children by expanded QName, not local-name alone"
       ],
       "counterexample": "Remove required occurrence; selected declaration violated",
-      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+      "status": "CANDIDATE_NOT_CERTIFIED",
+      "revision": 1,
+      "applicability": "Parent instance and declared type established; direct QName child counts only; otherwise NOT_APPLICABLE or UNKNOWN as appropriate."
     },
     {
       "id": "TECH-XSD-026",
@@ -625,7 +675,9 @@
         "count direct children by expanded QName, not local-name alone"
       ],
       "counterexample": "Absence is allowed by this selected declaration; must not infer zero or validity of whole instance",
-      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+      "status": "CANDIDATE_NOT_CERTIFIED",
+      "revision": 1,
+      "applicability": "Parent instance and declared type established; direct QName child counts only; otherwise NOT_APPLICABLE or UNKNOWN as appropriate."
     },
     {
       "id": "TECH-XSD-027",
@@ -649,7 +701,9 @@
         "count direct children by expanded QName, not local-name alone"
       ],
       "counterexample": "Absence is allowed by this selected declaration; must not infer zero or validity of whole instance",
-      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+      "status": "CANDIDATE_NOT_CERTIFIED",
+      "revision": 1,
+      "applicability": "Parent instance and declared type established; direct QName child counts only; otherwise NOT_APPLICABLE or UNKNOWN as appropriate."
     },
     {
       "id": "TECH-XSD-028",
@@ -673,7 +727,9 @@
         "count direct children by expanded QName, not local-name alone"
       ],
       "counterexample": "Remove required occurrence; selected declaration violated",
-      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+      "status": "CANDIDATE_NOT_CERTIFIED",
+      "revision": 1,
+      "applicability": "Parent instance and declared type established; direct QName child counts only; otherwise NOT_APPLICABLE or UNKNOWN as appropriate."
     },
     {
       "id": "TECH-XSD-029",
@@ -697,7 +753,9 @@
         "count direct children by expanded QName, not local-name alone"
       ],
       "counterexample": "Duplicate optional occurrence; selected declaration violated",
-      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+      "status": "CANDIDATE_NOT_CERTIFIED",
+      "revision": 1,
+      "applicability": "Parent instance and declared type established; direct QName child counts only; otherwise NOT_APPLICABLE or UNKNOWN as appropriate."
     },
     {
       "id": "TECH-XSD-030",
@@ -721,7 +779,9 @@
         "count direct children by expanded QName, not local-name alone"
       ],
       "counterexample": "Remove required occurrence; selected declaration violated",
-      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+      "status": "CANDIDATE_NOT_CERTIFIED",
+      "revision": 1,
+      "applicability": "Parent instance and declared type established; direct QName child counts only; otherwise NOT_APPLICABLE or UNKNOWN as appropriate."
     },
     {
       "id": "TECH-XSD-031",
@@ -745,7 +805,9 @@
         "count direct children by expanded QName, not local-name alone"
       ],
       "counterexample": "Absence is allowed by this selected declaration; must not infer zero or validity of whole instance",
-      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+      "status": "CANDIDATE_NOT_CERTIFIED",
+      "revision": 1,
+      "applicability": "Parent instance and declared type established; direct QName child counts only; otherwise NOT_APPLICABLE or UNKNOWN as appropriate."
     },
     {
       "id": "TECH-TYPE-001",
@@ -762,7 +824,8 @@
         "locator": "PayableAmountType, LineExtensionAmountType, TaxAmountType → udt:AmountType restriction → ccts-cct:AmountType"
       },
       "counterexample": "Missing currencyID or decimal value in exponent notation; do not treat decimal as binary float.",
-      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+      "status": "CANDIDATE_NOT_CERTIFIED",
+      "revision": 1
     },
     {
       "id": "TECH-TYPE-002",
@@ -778,7 +841,8 @@
         "locator": "IssueDateType → udt:DateType → xsd:date"
       },
       "counterexample": "Invalid date; timezone-bearing date must not be silently truncated by local comparator.",
-      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+      "status": "CANDIDATE_NOT_CERTIFIED",
+      "revision": 1
     },
     {
       "id": "TECH-TYPE-003",
@@ -795,7 +859,8 @@
         "locator": "IDType → udt:IdentifierType → ccts-cct:IdentifierType"
       },
       "counterexample": "Two identifiers with same lexical value but different schemes cannot be assumed equivalent.",
-      "status": "CANDIDATE_OBSERVED_NOT_CERTIFIED"
+      "status": "CANDIDATE_NOT_CERTIFIED",
+      "revision": 1
     },
     {
       "id": "TECH-STD-001",
@@ -808,10 +873,11 @@
         "sha256": "d9905e7a48148e5b5ee9fedf73d9a7e920df56566d5b178d48a91f1a9a798ae8",
         "locator": "sections 4.1–4.3, IND1/IND2/IND5",
         "public_url": "https://docs.oasis-open.org/ubl/os-UBL-2.1/UBL-2.1.html",
-        "verification": "public standard text inspected; archived member hash recorded, text parity not tested"
+        "verification": "IND1/2/5/6 paragraphs inspected directly in archived HTML after SHA-256 verification; not all standard rules tested"
       },
       "counterexample": "A container with no children may satisfy a selected cardinality but fail additional empty-element restriction. ExtensionContent exception must be handled.",
-      "status": "CANDIDATE_WEB_OBSERVED_NOT_CERTIFIED"
+      "status": "CANDIDATE_ARCHIVE_TEXT_VERIFIED_NOT_CERTIFIED",
+      "revision": 1
     },
     {
       "id": "TECH-STD-002",
@@ -824,58 +890,63 @@
         "sha256": "d9905e7a48148e5b5ee9fedf73d9a7e920df56566d5b178d48a91f1a9a798ae8",
         "locator": "section 4.3 IND6",
         "public_url": "https://docs.oasis-open.org/ubl/os-UBL-2.1/UBL-2.1.html",
-        "verification": "public standard text inspected; archived member hash recorded, text parity not tested"
+        "verification": "IND1/2/5/6 paragraphs inspected directly in archived HTML after SHA-256 verification; not all standard rules tested"
       },
       "counterexample": "Missing TaxTotal does not establish zero tax or exemption.",
-      "status": "CANDIDATE_WEB_OBSERVED_NOT_CERTIFIED"
+      "status": "CANDIDATE_ARCHIVE_TEXT_VERIFIED_NOT_CERTIFIED",
+      "revision": 1
     },
     {
       "id": "TECH-LOCAL-001",
       "kind": "LOCAL_DEFINITION",
       "level": "L1",
-      "statement": "Synthetic matching key includes tenant, declared period, kind, issuer scheme/value, document ID and recipient scheme/value. All values required for this local contract, not a UBL rule.",
+      "statement": "Synthetic comparison key is nonunique, separate from occurrence identity; explicit tenant, period, kind, issuer and recipient scheme authority/scheme/value, and document ID.",
       "source": {
-        "id": "LOCAL-CONTRACT-V0",
-        "locator": "design/TECHNICAL_ONTOLOGY.md § Matching"
+        "id": "LOCAL-CONTRACT-V1",
+        "locator": "design/LOCAL_CONTRACT_V1.json § identity"
       },
       "counterexample": "Same document ID from different issuer, scheme or tenant must not merge.",
-      "status": "PROPOSED_NOT_CERTIFIED"
+      "status": "CANDIDATE_NOT_CERTIFIED",
+      "revision": 1
     },
     {
       "id": "TECH-LOCAL-002",
       "kind": "LOCAL_DEFINITION",
       "level": "L1",
-      "statement": "Missing/ambiguous key prevents matching; multiple nonidentical candidates per side produce conflict/review; duplicate identical bytes are evidence duplicates, not proof of same accounting event.",
+      "statement": "Only unique eligible candidates per side/context may compare. Missing => UNKNOWN; ambiguity => REQUIRES_REVIEW; identical occurrence grouped within side/context only, retain ingestion events.",
       "source": {
-        "id": "LOCAL-CONTRACT-V0",
-        "locator": "design/TECHNICAL_ONTOLOGY.md § Matching"
+        "id": "LOCAL-CONTRACT-V1",
+        "locator": "design/LOCAL_CONTRACT_V1.json § identity"
       },
       "counterexample": "Two invoices with same key but different values must not silently choose first.",
-      "status": "PROPOSED_NOT_CERTIFIED"
+      "status": "CANDIDATE_NOT_CERTIFIED",
+      "revision": 1
     },
     {
       "id": "TECH-LOCAL-003",
       "kind": "LOCAL_DEFINITION",
       "level": "L2",
-      "statement": "Exact decimal equality/difference only for declared same currency and comparable amounts; no rounding, conversions or statutory rates.",
+      "statement": "Exact decimal comparison only for valid present values with aligned amount kind, currency, subject and context; no rounding or statutory inference.",
       "source": {
-        "id": "LOCAL-CONTRACT-V0",
-        "locator": "design/TECHNICAL_ONTOLOGY.md § Money"
+        "id": "LOCAL-CONTRACT-V1",
+        "locator": "design/LOCAL_CONTRACT_V1.json § money"
       },
       "counterexample": "1.000 versus 1.00 equal in value; 1.001 versus 1.00 not equal; 1 PEN and 1 USD not comparable.",
-      "status": "PROPOSED_NOT_CERTIFIED"
+      "status": "CANDIDATE_NOT_CERTIFIED",
+      "revision": 1
     },
     {
       "id": "TECH-LOCAL-004",
       "kind": "MATHEMATICAL_DEFINITION",
       "level": "L2",
-      "statement": "For exact rational amounts a,b of same currency, delta=a-b; equality iff delta=0. This is a candidate invariant, not a Lean proof or tax calculation.",
+      "statement": "For eligible exact rational amounts a,b, delta=a-b; equality iff delta=0. Candidate invariant; no Lean proof.",
       "source": {
-        "id": "LOCAL-CONTRACT-V0",
-        "locator": "design/TECHNICAL_ONTOLOGY.md § Money"
+        "id": "LOCAL-CONTRACT-V1",
+        "locator": "design/LOCAL_CONTRACT_V1.json § money"
       },
       "counterexample": "Rounded difference can be zero for distinct amounts; binary float can yield nonzero for exact equality.",
-      "status": "PROPOSED_NOT_CERTIFIED"
+      "status": "CANDIDATE_NOT_CERTIFIED",
+      "revision": 1
     }
   ]
 }
