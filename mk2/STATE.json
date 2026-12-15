@@ -1,6 +1,6 @@
 {
   "phase": "MK2-C",
-  "status": "LEAN_TOOLCHAIN_PASS_FORMAL_SUBCLAIMS_PASS_FULL_MODEL_HOLD",
+  "status": "FORMAL_CONSOLIDATION_PASS_RESEARCH_PARITY_PASS_FULL_CONTRACT_HOLD",
   "baseline": "1a3f05f0535920bff3ce2e28f2bac887d21586d7",
   "as_of": "2026-12-15",
   "source_candidates": 13,
@@ -18,7 +18,7 @@
   "tests_executed": 0,
   "implementation_allowed": false,
   "commercial_allowed": false,
-  "next": "MK2-C_FORMAL_CONSOLIDATION_AND_RESEARCH_PARITY",
+  "next": "MK2-C_RESEARCH_EXIT_ASSESSMENT",
   "blockers": [
     "Claude review of design summary PARTIAL; actual V1.2 not independently reaccepted",
     "second independent model family unavailable",
@@ -27,7 +27,7 @@
     "normative track open; SUNAT schemas unavailable",
     "existing MK0/MK1 acceptance",
     "candidate numeric/date bounds not independently accepted; broader resource limits open",
-    "full decimal-scale bridge, concrete contract semantics and proof/reference parity open; no independent kernel replay"
+    "full lexical projection, monetary metadata guards, formal resource bound, independent kernel replay and runtime parity open; typed research parity only"
   ],
   "acquisition_counts": {
     "verified": 29,
@@ -66,7 +66,7 @@
   "mathematical_research_allowed": true,
   "research_gate": "MK2-C-RESEARCH-GATE-001",
   "mathematical_propositions": 8,
-  "machine_checked_theorems": 16,
+  "machine_checked_theorems": 27,
   "mathematical_finite_checks": 22362,
   "mathematical_finite_matches": 22362,
   "lean_available_observed": true,
@@ -84,5 +84,9 @@
   "lean_positive_controls": 6,
   "lean_negative_semantic_rejections": 6,
   "lean_unapproved_axioms_reported": 0,
-  "full_formal_contract_proven": false
+  "full_formal_contract_proven": false,
+  "consolidated_declarations": 11,
+  "formal_research_parity_rows": 13684,
+  "formal_research_parity_matches": 13684,
+  "formal_research_parity_coverage_exact": true
 }

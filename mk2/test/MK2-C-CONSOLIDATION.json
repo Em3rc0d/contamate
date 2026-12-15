@@ -1,0 +1,81 @@
+{
+  "status": "PASS_RESEARCH_ONLY",
+  "compiler": "Lean 4.24.0",
+  "compile_exit": 0,
+  "canonical_previous": 16,
+  "new_declarations": 11,
+  "canonical_total": 27,
+  "new_axiom_audit": {
+    "align_denominator": [
+      "propext",
+      "Quot.sound"
+    ],
+    "scale_bridge": [
+      "propext",
+      "Quot.sound"
+    ],
+    "decimal_equality": [
+      "propext",
+      "Quot.sound"
+    ],
+    "decimal_positive": [
+      "propext",
+      "Quot.sound"
+    ],
+    "decimal_negative": [
+      "propext",
+      "Quot.sound"
+    ],
+    "align_next": [
+      "propext",
+      "Quot.sound"
+    ],
+    "diff_next": [
+      "propext",
+      "Quot.sound"
+    ],
+    "evaluation_pass_guards": [
+      "propext"
+    ],
+    "evaluation_preserves_failure": [],
+    "empty_config_incomplete": [
+      "propext"
+    ],
+    "coverage_each_once": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "unexpected_axioms": [],
+  "parity": {
+    "status": "PASS",
+    "counts": {
+      "arithmetic": 7120,
+      "aggregation": 6564
+    },
+    "expected": {
+      "arithmetic": 7120,
+      "aggregation": 6564
+    },
+    "total": 13684,
+    "matched": 13684,
+    "distinct_arithmetic_inputs": 7116,
+    "aggregation_statuses": {
+      "INCOMPLETE": 6316,
+      "PASS": 7,
+      "FAIL": 238,
+      "NO_APPLICABLE_CHECKS": 3
+    },
+    "coverage_exact": true,
+    "lean_stdout_sha256": "0ada463f0a6b8dec0af4710d2454be4afcfdb656efc54f08b016da85308438b0",
+    "errors": [],
+    "limitations": [
+      "Typed numeric IDs and outcome tags; no lexical decoder or runtime proof.",
+      "Finite coordinator parity, no independent gold.",
+      "Lean --run evaluates code; universal proof compilation separate."
+    ]
+  },
+  "independent_kernel_replay": false,
+  "full_contract_proven": false,
+  "implementation_allowed": false
+}

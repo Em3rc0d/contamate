@@ -18,3 +18,6 @@ Seven uncompiled draft sublemmas; zero machine-checked proofs/axiom reports. Fin
 
 ## Compiled research model
 16 canonical named Lean declarations verified with ordinary compiler checking, standard axiom reports only. Six positive controls and six semantically false negative claims. Exact proposition-to-subclaim mapping in MATHEMATICAL_MODEL.json. Full model, parser and fiscal premises remain unproved.
+
+## Consolidated research model
+27 canonical declarations, including seven integer cross-product/scale theorems and four typed list aggregation theorems added in Consolidated.lean. 13,684 finite Lean/Python parity rows matched; no full contract, parser or normative proof.

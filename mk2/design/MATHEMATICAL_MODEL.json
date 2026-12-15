@@ -22,10 +22,13 @@
       "probe": "MATH-001_scaled_equality",
       "formal_research": {
         "declarations": [
-          "aligned_zero_iff"
+          "aligned_zero_iff",
+          "Consolidated.align_denominator",
+          "Consolidated.scale_bridge",
+          "Consolidated.decimal_equality"
         ],
-        "status": "SUBCLAIMS_MACHINE_CHECKED_NOT_FULL_PROPOSITION",
-        "limits": "Aligned integer difference only; decimal scale-to-value bridge open."
+        "status": "CROSS_PRODUCT_INTEGER_BRIDGE_MACHINE_CHECKED",
+        "limits": "Universal integer cross-product and scale properties under stated premises; no direct Rat theorem, lexical parser, production bounds proof or runtime linkage."
       }
     },
     {
@@ -42,10 +45,12 @@
       "formal_research": {
         "declarations": [
           "aligned_positive_iff",
-          "aligned_negative_iff"
+          "aligned_negative_iff",
+          "Consolidated.decimal_positive",
+          "Consolidated.decimal_negative"
         ],
-        "status": "SUBCLAIMS_MACHINE_CHECKED_NOT_FULL_PROPOSITION",
-        "limits": "Sign of integer difference only; rational scale bridge open."
+        "status": "CROSS_PRODUCT_INTEGER_BRIDGE_MACHINE_CHECKED",
+        "limits": "Universal integer cross-product and scale properties under stated premises; no direct Rat theorem, lexical parser, production bounds proof or runtime linkage."
       }
     },
     {
@@ -61,10 +66,12 @@
       "probe": "MATH-003_scale_invariance",
       "formal_research": {
         "declarations": [
-          "aligned_scale_step"
+          "aligned_scale_step",
+          "Consolidated.align_next",
+          "Consolidated.diff_next"
         ],
-        "status": "SUBCLAIMS_MACHINE_CHECKED_NOT_FULL_PROPOSITION",
-        "limits": "Multiplication by ten for aligned coefficients; actual exponent/scale bridge open."
+        "status": "CROSS_PRODUCT_INTEGER_BRIDGE_MACHINE_CHECKED",
+        "limits": "Universal integer cross-product and scale properties under stated premises; no direct Rat theorem, lexical parser, production bounds proof or runtime linkage."
       }
     },
     {
@@ -100,10 +107,13 @@
       "formal_research": {
         "declarations": [
           "aggregate_pass_guard",
-          "invalid_config_not_pass"
+          "invalid_config_not_pass",
+          "Consolidated.evaluation_pass_guards",
+          "Consolidated.empty_config_incomplete",
+          "Consolidated.coverage_each_once"
         ],
-        "status": "SUBCLAIMS_MACHINE_CHECKED_NOT_FULL_PROPOSITION",
-        "limits": "Abstract configuration/coverage/applicability flags; versioned ID semantics not proved."
+        "status": "TYPED_LIST_MODEL_MACHINE_CHECKED",
+        "limits": "Computed typed synthetic key/list flags; no lexical decoding or runtime integration, independent acceptance open."
       }
     },
     {
@@ -119,10 +129,11 @@
       "probe": "MATH-006_failure_preservation",
       "formal_research": {
         "declarations": [
-          "aggregate_preserves_fail"
+          "aggregate_preserves_fail",
+          "Consolidated.evaluation_preserves_failure"
         ],
-        "status": "SUBCLAIMS_MACHINE_CHECKED_NOT_FULL_PROPOSITION",
-        "limits": "Failure flag preserves verdict, actual membership/well-formedness not proved."
+        "status": "TYPED_LIST_MODEL_MACHINE_CHECKED",
+        "limits": "Computed typed synthetic key/list flags; no lexical decoding or runtime integration, independent acceptance open."
       }
     },
     {
@@ -180,9 +191,12 @@
   "research_evidence": {
     "bounded_probe": "test/MK2-C-BOUNDED-RESULTS.json",
     "proof_draft": "mk2/test/research/ProofSketch.lean",
-    "machine_checked_theorems": 16,
+    "machine_checked_theorems": 27,
     "formal_model": "test/research/FormalModel.lean",
     "toolchain_receipt": "test/MK2-C-FORMAL-VALIDATION.json",
-    "full_contract_proven": false
+    "full_contract_proven": false,
+    "consolidated_model": "test/research/Consolidated.lean",
+    "consolidation_receipt": "test/MK2-C-CONSOLIDATION.json",
+    "research_parity_rows": 13684
   }
 }
