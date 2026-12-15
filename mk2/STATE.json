@@ -1,9 +1,16 @@
 {
-  "phase": "MK2-A0",
-  "status": "INITIAL_PROTOCOL_RECORDED",
+  "phase": "MK2-A-R1",
+  "status": "PARTIAL_PROVENANCE_CERTIFICATION_HOLD",
   "baseline": "1a3f05f0535920bff3ce2e28f2bac887d21586d7",
   "as_of": "2026-12-15",
   "source_candidates": 13,
+  "document_references": 23,
+  "document_access_counts": {
+    "VIEWED_PDF": 4,
+    "LINK_ONLY": 5,
+    "INDEX_OR_EXCERPT": 7,
+    "VIEWED_HTML": 7
+  },
   "pinned_sources": 0,
   "extracted_rules": 0,
   "certified_rules": 0,
@@ -11,12 +18,12 @@
   "tests_executed": 0,
   "implementation_allowed": false,
   "commercial_allowed": false,
-  "next": "MK2-A-R1",
+  "next": "MK2-A-R1-CONTINUE",
   "blockers": [
-    "source snapshots and rights",
-    "temporal and amendment closure",
-    "independent reviews",
-    "professional validation",
+    "raw bytes unavailable: local DNS/download failure and remote device offline",
+    "source-specific rights and amendment closure",
+    "applicable pilot period not frozen",
+    "independent reviews and professional validation",
     "tool selection and gold corpus",
     "existing MK0/MK1 acceptance"
   ]
