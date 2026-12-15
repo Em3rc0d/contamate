@@ -1,0 +1,204 @@
+{
+  "id": "MK2-PRE-D-SUBSET-V0",
+  "status": "PROPOSED_NOT_ADMITTED",
+  "baseline_commit": "230104e28ad8298c3c18fb470c38205d63d39ab8",
+  "scope": "MK2-PILOT-TECH-001",
+  "rule_count": 5,
+  "selected_candidate_ids": [
+    "TECH-XSD-002",
+    "TECH-XSD-003",
+    "TECH-XSD-009",
+    "TECH-XSD-025",
+    "TECH-LOCAL-003",
+    "TECH-LOCAL-004"
+  ],
+  "rules": [
+    {
+      "id": "PD-STRUCT-001",
+      "title": "Invoice ID occurrence",
+      "kind": "CARDINALITY",
+      "level": "L1",
+      "sources": [
+        {
+          "candidate_id": "TECH-XSD-002",
+          "revision": 1,
+          "source": {
+            "id": "DOC-038",
+            "member": "xsd/maindoc/UBL-Invoice-2.1.xsd",
+            "sha256": "40fae8cb436f3a9506d7acce65ba162caef3b0bed4d5cbc0992b2153ded4edf4",
+            "locator": "xs:schema/xs:complexType[@name='InvoiceType']/xs:sequence/xs:element[@ref='cbc:ID']"
+          }
+        }
+      ],
+      "parent": "/inv:Invoice",
+      "child": "cbc:ID",
+      "count": {
+        "min": 1,
+        "max": 1
+      },
+      "revision": 0,
+      "status": "PROPOSED_NOT_ADMITTED",
+      "certification": "NOT_CERTIFIED",
+      "applicability": "Trusted parsed Invoice root and established selected parent type. Count direct children by expanded QName. Missing parent => NOT_APPLICABLE only when absence established; ambiguous/invalid/unresolved parent => UNKNOWN or REQUIRES_REVIEW. Root outside scope => UNSUPPORTED. Parent cardinality separately evaluated. No schema-wide validity inference.",
+      "verdict": "PASS iff count equals 1 for an applicable parent; FAIL otherwise. No lexical or content validation implied."
+    },
+    {
+      "id": "PD-STRUCT-002",
+      "title": "Invoice IssueDate occurrence",
+      "kind": "CARDINALITY",
+      "level": "L1",
+      "sources": [
+        {
+          "candidate_id": "TECH-XSD-003",
+          "revision": 1,
+          "source": {
+            "id": "DOC-038",
+            "member": "xsd/maindoc/UBL-Invoice-2.1.xsd",
+            "sha256": "40fae8cb436f3a9506d7acce65ba162caef3b0bed4d5cbc0992b2153ded4edf4",
+            "locator": "xs:schema/xs:complexType[@name='InvoiceType']/xs:sequence/xs:element[@ref='cbc:IssueDate']"
+          }
+        }
+      ],
+      "parent": "/inv:Invoice",
+      "child": "cbc:IssueDate",
+      "count": {
+        "min": 1,
+        "max": 1
+      },
+      "revision": 0,
+      "status": "PROPOSED_NOT_ADMITTED",
+      "certification": "NOT_CERTIFIED",
+      "applicability": "Trusted parsed Invoice root and established selected parent type. Count direct children by expanded QName. Missing parent => NOT_APPLICABLE only when absence established; ambiguous/invalid/unresolved parent => UNKNOWN or REQUIRES_REVIEW. Root outside scope => UNSUPPORTED. Parent cardinality separately evaluated. No schema-wide validity inference.",
+      "verdict": "PASS iff count equals 1 for an applicable parent; FAIL otherwise. No lexical or content validation implied."
+    },
+    {
+      "id": "PD-STRUCT-003",
+      "title": "LegalMonetaryTotal occurrence",
+      "kind": "CARDINALITY",
+      "level": "L1",
+      "sources": [
+        {
+          "candidate_id": "TECH-XSD-009",
+          "revision": 1,
+          "source": {
+            "id": "DOC-038",
+            "member": "xsd/maindoc/UBL-Invoice-2.1.xsd",
+            "sha256": "40fae8cb436f3a9506d7acce65ba162caef3b0bed4d5cbc0992b2153ded4edf4",
+            "locator": "xs:schema/xs:complexType[@name='InvoiceType']/xs:sequence/xs:element[@ref='cac:LegalMonetaryTotal']"
+          }
+        }
+      ],
+      "parent": "/inv:Invoice",
+      "child": "cac:LegalMonetaryTotal",
+      "count": {
+        "min": 1,
+        "max": 1
+      },
+      "revision": 0,
+      "status": "PROPOSED_NOT_ADMITTED",
+      "certification": "NOT_CERTIFIED",
+      "applicability": "Trusted parsed Invoice root and established selected parent type. Count direct children by expanded QName. Missing parent => NOT_APPLICABLE only when absence established; ambiguous/invalid/unresolved parent => UNKNOWN or REQUIRES_REVIEW. Root outside scope => UNSUPPORTED. Parent cardinality separately evaluated. No schema-wide validity inference.",
+      "verdict": "PASS iff count equals 1 for an applicable parent; FAIL otherwise. No lexical or content validation implied."
+    },
+    {
+      "id": "PD-STRUCT-004",
+      "title": "PayableAmount occurrence in MonetaryTotal",
+      "kind": "CARDINALITY",
+      "level": "L1",
+      "sources": [
+        {
+          "candidate_id": "TECH-XSD-025",
+          "revision": 1,
+          "source": {
+            "id": "DOC-038",
+            "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+            "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+            "locator": "xs:schema/xs:complexType[@name='MonetaryTotalType']/xs:sequence/xs:element[@ref='cbc:PayableAmount']"
+          }
+        }
+      ],
+      "parent": "/inv:Invoice/cac:LegalMonetaryTotal",
+      "child": "cbc:PayableAmount",
+      "count": {
+        "min": 1,
+        "max": 1
+      },
+      "revision": 0,
+      "status": "PROPOSED_NOT_ADMITTED",
+      "certification": "NOT_CERTIFIED",
+      "applicability": "Trusted parsed Invoice root and established selected parent type. Count direct children by expanded QName. Missing parent => NOT_APPLICABLE only when absence established; ambiguous/invalid/unresolved parent => UNKNOWN or REQUIRES_REVIEW. Root outside scope => UNSUPPORTED. Parent cardinality separately evaluated. No schema-wide validity inference.",
+      "verdict": "PASS iff count equals 1 for an applicable parent; FAIL otherwise. No lexical or content validation implied."
+    },
+    {
+      "id": "PD-MONEY-001",
+      "title": "Exact equality of explicitly comparable payable amounts",
+      "kind": "EXACT_EQUALITY",
+      "level": "L2",
+      "sources": [
+        {
+          "candidate_id": "TECH-LOCAL-003",
+          "revision": 3,
+          "source": {
+            "id": "LOCAL-CONTRACT-V1.2",
+            "locator": "design/LOCAL_CONTRACT_V1_2.json; inherits V1.1 and V1"
+          }
+        },
+        {
+          "candidate_id": "TECH-LOCAL-004",
+          "revision": 3,
+          "source": {
+            "id": "LOCAL-CONTRACT-V1.2",
+            "locator": "design/LOCAL_CONTRACT_V1_2.json; inherits V1.1 and V1"
+          }
+        }
+      ],
+      "prerequisite_sources": [
+        {
+          "candidate_id": "TECH-LOCAL-001",
+          "revision": 3,
+          "source": {
+            "id": "LOCAL-CONTRACT-V1.2",
+            "locator": "design/LOCAL_CONTRACT_V1_2.json; inherits V1.1 and V1"
+          }
+        },
+        {
+          "candidate_id": "TECH-LOCAL-002",
+          "revision": 3,
+          "source": {
+            "id": "LOCAL-CONTRACT-V1.2",
+            "locator": "design/LOCAL_CONTRACT_V1_2.json; inherits V1.1 and V1"
+          }
+        },
+        {
+          "candidate_id": "TECH-TYPE-001",
+          "revision": 1,
+          "source": {
+            "id": "DOC-038",
+            "members": [
+              "xsd/common/UBL-CommonBasicComponents-2.1.xsd",
+              "xsd/common/UBL-UnqualifiedDataTypes-2.1.xsd",
+              "xsd/common/CCTS_CCT_SchemaModule-2.1.xsd"
+            ],
+            "locator": "PayableAmountType, LineExtensionAmountType, TaxAmountType → udt:AmountType restriction → ccts-cct:AmountType"
+          }
+        }
+      ],
+      "proof_refs": [
+        "Consolidated.decimal_equality",
+        "Consolidated.decimal_positive",
+        "Consolidated.decimal_negative",
+        "Consolidated.diff_next",
+        "localPass_guard"
+      ],
+      "scope": "synthetic PAYABLE observations only; both sides explicitly aligned; independent technical and accounting review required",
+      "revision": 0,
+      "status": "PROPOSED_NOT_ADMITTED",
+      "certification": "NOT_CERTIFIED",
+      "applicability": "Applicable only to declared synthetic same-tenant/context comparison pair with known subject and amount meaning; use V1/V1.1/V1.2 guard precedence, abstain on missing/ambiguous/incompatible data; eligible is not PASS.",
+      "verdict": "If eligible: exact difference = 0 PASS, otherwise FAIL. Return signed coefficient and common scale; no rounding. Otherwise report guard outcome; no amount comparison."
+    }
+  ],
+  "prerequisites": "Key/occurrence identity, secure parsing, source hash/locator, applicability, coverage and tenant authorization are contract requirements, not extra certified rules. No standalone PASS for eligible match. TYPE-001 used for source projection review, not a separate type-conformance rule.",
+  "excluded": "All unselected candidates remain in catalog. No full UBL validation, IGV/SIRE/RCE, statutory rates, actual taxpayer records, signatures, external transmission or accounting posting.",
+  "freeze": "Only after independent technical/source and accountant acceptance, rights decision and exact gold labels freeze; current zero admitted rules."
+}

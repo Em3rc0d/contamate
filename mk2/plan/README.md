@@ -21,3 +21,6 @@ See decisions/MK2-C-RESEARCH-GATE-001.json. Formal design investigation may proc
 
 ## Research exit decision
 MK2-C-EXIT-001 closes current bounded research objectives only. Formal design acceptance and D remain held. Consolidate prerequisites into one [PRE-D readiness package](PRE-D-READINESS.md); no repetitive internal proof sprints. Runtime certification remains later, not preclaimed.
+
+## PRE-D package prepared
+See decisions/MK2-PRE-D-001.json. Five proposed checks, 45 reserved independent gold slots, adapter and rights assessment. Zero admitted rules or frozen labels. External acceptance HOLD, implementation HOLD.

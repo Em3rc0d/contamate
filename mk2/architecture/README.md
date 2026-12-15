@@ -7,3 +7,6 @@ See ADR-C-001.md for provisional exact arithmetic and Lean evaluation. No produc
 
 ## Pre-D compatibility observations
 MK2-C-EXIT-001 records legacy amount quantization, document currency projection and key semantics as explicit adapter design gaps. No code changed or adapter approved. Preserve exact original values separately from legacy normalized records.
+
+## PRE-D candidate architecture
+See PRE-D-ADAPTER.json. Proposed isolated adapter and resource caps, not approved or implemented.

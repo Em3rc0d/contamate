@@ -1,0 +1,460 @@
+{
+  "id": "MK2-PRE-D-GOLD-PROTOCOL-V0",
+  "status": "PROTOCOL_PREPARED_NO_FIXTURES_NO_LABELS",
+  "scope": "MK2-PRE-D-SUBSET-V0",
+  "slots": [
+    {
+      "slot_id": "G-PD-STRUCT-001-POSITIVE-1",
+      "rule_id": "PD-STRUCT-001",
+      "category": "positive",
+      "fixture_ref": null,
+      "expected_result": null,
+      "reviewer": null,
+      "status": "UNASSIGNED"
+    },
+    {
+      "slot_id": "G-PD-STRUCT-001-POSITIVE-2",
+      "rule_id": "PD-STRUCT-001",
+      "category": "positive",
+      "fixture_ref": null,
+      "expected_result": null,
+      "reviewer": null,
+      "status": "UNASSIGNED"
+    },
+    {
+      "slot_id": "G-PD-STRUCT-001-POSITIVE-3",
+      "rule_id": "PD-STRUCT-001",
+      "category": "positive",
+      "fixture_ref": null,
+      "expected_result": null,
+      "reviewer": null,
+      "status": "UNASSIGNED"
+    },
+    {
+      "slot_id": "G-PD-STRUCT-001-NEGATIVE-1",
+      "rule_id": "PD-STRUCT-001",
+      "category": "negative",
+      "fixture_ref": null,
+      "expected_result": null,
+      "reviewer": null,
+      "status": "UNASSIGNED"
+    },
+    {
+      "slot_id": "G-PD-STRUCT-001-NEGATIVE-2",
+      "rule_id": "PD-STRUCT-001",
+      "category": "negative",
+      "fixture_ref": null,
+      "expected_result": null,
+      "reviewer": null,
+      "status": "UNASSIGNED"
+    },
+    {
+      "slot_id": "G-PD-STRUCT-001-NEGATIVE-3",
+      "rule_id": "PD-STRUCT-001",
+      "category": "negative",
+      "fixture_ref": null,
+      "expected_result": null,
+      "reviewer": null,
+      "status": "UNASSIGNED"
+    },
+    {
+      "slot_id": "G-PD-STRUCT-001-BOUNDARY_OR_ABSTENTION-1",
+      "rule_id": "PD-STRUCT-001",
+      "category": "boundary_or_abstention",
+      "fixture_ref": null,
+      "expected_result": null,
+      "reviewer": null,
+      "status": "UNASSIGNED"
+    },
+    {
+      "slot_id": "G-PD-STRUCT-001-BOUNDARY_OR_ABSTENTION-2",
+      "rule_id": "PD-STRUCT-001",
+      "category": "boundary_or_abstention",
+      "fixture_ref": null,
+      "expected_result": null,
+      "reviewer": null,
+      "status": "UNASSIGNED"
+    },
+    {
+      "slot_id": "G-PD-STRUCT-001-BOUNDARY_OR_ABSTENTION-3",
+      "rule_id": "PD-STRUCT-001",
+      "category": "boundary_or_abstention",
+      "fixture_ref": null,
+      "expected_result": null,
+      "reviewer": null,
+      "status": "UNASSIGNED"
+    },
+    {
+      "slot_id": "G-PD-STRUCT-002-POSITIVE-1",
+      "rule_id": "PD-STRUCT-002",
+      "category": "positive",
+      "fixture_ref": null,
+      "expected_result": null,
+      "reviewer": null,
+      "status": "UNASSIGNED"
+    },
+    {
+      "slot_id": "G-PD-STRUCT-002-POSITIVE-2",
+      "rule_id": "PD-STRUCT-002",
+      "category": "positive",
+      "fixture_ref": null,
+      "expected_result": null,
+      "reviewer": null,
+      "status": "UNASSIGNED"
+    },
+    {
+      "slot_id": "G-PD-STRUCT-002-POSITIVE-3",
+      "rule_id": "PD-STRUCT-002",
+      "category": "positive",
+      "fixture_ref": null,
+      "expected_result": null,
+      "reviewer": null,
+      "status": "UNASSIGNED"
+    },
+    {
+      "slot_id": "G-PD-STRUCT-002-NEGATIVE-1",
+      "rule_id": "PD-STRUCT-002",
+      "category": "negative",
+      "fixture_ref": null,
+      "expected_result": null,
+      "reviewer": null,
+      "status": "UNASSIGNED"
+    },
+    {
+      "slot_id": "G-PD-STRUCT-002-NEGATIVE-2",
+      "rule_id": "PD-STRUCT-002",
+      "category": "negative",
+      "fixture_ref": null,
+      "expected_result": null,
+      "reviewer": null,
+      "status": "UNASSIGNED"
+    },
+    {
+      "slot_id": "G-PD-STRUCT-002-NEGATIVE-3",
+      "rule_id": "PD-STRUCT-002",
+      "category": "negative",
+      "fixture_ref": null,
+      "expected_result": null,
+      "reviewer": null,
+      "status": "UNASSIGNED"
+    },
+    {
+      "slot_id": "G-PD-STRUCT-002-BOUNDARY_OR_ABSTENTION-1",
+      "rule_id": "PD-STRUCT-002",
+      "category": "boundary_or_abstention",
+      "fixture_ref": null,
+      "expected_result": null,
+      "reviewer": null,
+      "status": "UNASSIGNED"
+    },
+    {
+      "slot_id": "G-PD-STRUCT-002-BOUNDARY_OR_ABSTENTION-2",
+      "rule_id": "PD-STRUCT-002",
+      "category": "boundary_or_abstention",
+      "fixture_ref": null,
+      "expected_result": null,
+      "reviewer": null,
+      "status": "UNASSIGNED"
+    },
+    {
+      "slot_id": "G-PD-STRUCT-002-BOUNDARY_OR_ABSTENTION-3",
+      "rule_id": "PD-STRUCT-002",
+      "category": "boundary_or_abstention",
+      "fixture_ref": null,
+      "expected_result": null,
+      "reviewer": null,
+      "status": "UNASSIGNED"
+    },
+    {
+      "slot_id": "G-PD-STRUCT-003-POSITIVE-1",
+      "rule_id": "PD-STRUCT-003",
+      "category": "positive",
+      "fixture_ref": null,
+      "expected_result": null,
+      "reviewer": null,
+      "status": "UNASSIGNED"
+    },
+    {
+      "slot_id": "G-PD-STRUCT-003-POSITIVE-2",
+      "rule_id": "PD-STRUCT-003",
+      "category": "positive",
+      "fixture_ref": null,
+      "expected_result": null,
+      "reviewer": null,
+      "status": "UNASSIGNED"
+    },
+    {
+      "slot_id": "G-PD-STRUCT-003-POSITIVE-3",
+      "rule_id": "PD-STRUCT-003",
+      "category": "positive",
+      "fixture_ref": null,
+      "expected_result": null,
+      "reviewer": null,
+      "status": "UNASSIGNED"
+    },
+    {
+      "slot_id": "G-PD-STRUCT-003-NEGATIVE-1",
+      "rule_id": "PD-STRUCT-003",
+      "category": "negative",
+      "fixture_ref": null,
+      "expected_result": null,
+      "reviewer": null,
+      "status": "UNASSIGNED"
+    },
+    {
+      "slot_id": "G-PD-STRUCT-003-NEGATIVE-2",
+      "rule_id": "PD-STRUCT-003",
+      "category": "negative",
+      "fixture_ref": null,
+      "expected_result": null,
+      "reviewer": null,
+      "status": "UNASSIGNED"
+    },
+    {
+      "slot_id": "G-PD-STRUCT-003-NEGATIVE-3",
+      "rule_id": "PD-STRUCT-003",
+      "category": "negative",
+      "fixture_ref": null,
+      "expected_result": null,
+      "reviewer": null,
+      "status": "UNASSIGNED"
+    },
+    {
+      "slot_id": "G-PD-STRUCT-003-BOUNDARY_OR_ABSTENTION-1",
+      "rule_id": "PD-STRUCT-003",
+      "category": "boundary_or_abstention",
+      "fixture_ref": null,
+      "expected_result": null,
+      "reviewer": null,
+      "status": "UNASSIGNED"
+    },
+    {
+      "slot_id": "G-PD-STRUCT-003-BOUNDARY_OR_ABSTENTION-2",
+      "rule_id": "PD-STRUCT-003",
+      "category": "boundary_or_abstention",
+      "fixture_ref": null,
+      "expected_result": null,
+      "reviewer": null,
+      "status": "UNASSIGNED"
+    },
+    {
+      "slot_id": "G-PD-STRUCT-003-BOUNDARY_OR_ABSTENTION-3",
+      "rule_id": "PD-STRUCT-003",
+      "category": "boundary_or_abstention",
+      "fixture_ref": null,
+      "expected_result": null,
+      "reviewer": null,
+      "status": "UNASSIGNED"
+    },
+    {
+      "slot_id": "G-PD-STRUCT-004-POSITIVE-1",
+      "rule_id": "PD-STRUCT-004",
+      "category": "positive",
+      "fixture_ref": null,
+      "expected_result": null,
+      "reviewer": null,
+      "status": "UNASSIGNED"
+    },
+    {
+      "slot_id": "G-PD-STRUCT-004-POSITIVE-2",
+      "rule_id": "PD-STRUCT-004",
+      "category": "positive",
+      "fixture_ref": null,
+      "expected_result": null,
+      "reviewer": null,
+      "status": "UNASSIGNED"
+    },
+    {
+      "slot_id": "G-PD-STRUCT-004-POSITIVE-3",
+      "rule_id": "PD-STRUCT-004",
+      "category": "positive",
+      "fixture_ref": null,
+      "expected_result": null,
+      "reviewer": null,
+      "status": "UNASSIGNED"
+    },
+    {
+      "slot_id": "G-PD-STRUCT-004-NEGATIVE-1",
+      "rule_id": "PD-STRUCT-004",
+      "category": "negative",
+      "fixture_ref": null,
+      "expected_result": null,
+      "reviewer": null,
+      "status": "UNASSIGNED"
+    },
+    {
+      "slot_id": "G-PD-STRUCT-004-NEGATIVE-2",
+      "rule_id": "PD-STRUCT-004",
+      "category": "negative",
+      "fixture_ref": null,
+      "expected_result": null,
+      "reviewer": null,
+      "status": "UNASSIGNED"
+    },
+    {
+      "slot_id": "G-PD-STRUCT-004-NEGATIVE-3",
+      "rule_id": "PD-STRUCT-004",
+      "category": "negative",
+      "fixture_ref": null,
+      "expected_result": null,
+      "reviewer": null,
+      "status": "UNASSIGNED"
+    },
+    {
+      "slot_id": "G-PD-STRUCT-004-BOUNDARY_OR_ABSTENTION-1",
+      "rule_id": "PD-STRUCT-004",
+      "category": "boundary_or_abstention",
+      "fixture_ref": null,
+      "expected_result": null,
+      "reviewer": null,
+      "status": "UNASSIGNED"
+    },
+    {
+      "slot_id": "G-PD-STRUCT-004-BOUNDARY_OR_ABSTENTION-2",
+      "rule_id": "PD-STRUCT-004",
+      "category": "boundary_or_abstention",
+      "fixture_ref": null,
+      "expected_result": null,
+      "reviewer": null,
+      "status": "UNASSIGNED"
+    },
+    {
+      "slot_id": "G-PD-STRUCT-004-BOUNDARY_OR_ABSTENTION-3",
+      "rule_id": "PD-STRUCT-004",
+      "category": "boundary_or_abstention",
+      "fixture_ref": null,
+      "expected_result": null,
+      "reviewer": null,
+      "status": "UNASSIGNED"
+    },
+    {
+      "slot_id": "G-PD-MONEY-001-POSITIVE-1",
+      "rule_id": "PD-MONEY-001",
+      "category": "positive",
+      "fixture_ref": null,
+      "expected_result": null,
+      "reviewer": null,
+      "status": "UNASSIGNED"
+    },
+    {
+      "slot_id": "G-PD-MONEY-001-POSITIVE-2",
+      "rule_id": "PD-MONEY-001",
+      "category": "positive",
+      "fixture_ref": null,
+      "expected_result": null,
+      "reviewer": null,
+      "status": "UNASSIGNED"
+    },
+    {
+      "slot_id": "G-PD-MONEY-001-POSITIVE-3",
+      "rule_id": "PD-MONEY-001",
+      "category": "positive",
+      "fixture_ref": null,
+      "expected_result": null,
+      "reviewer": null,
+      "status": "UNASSIGNED"
+    },
+    {
+      "slot_id": "G-PD-MONEY-001-NEGATIVE-1",
+      "rule_id": "PD-MONEY-001",
+      "category": "negative",
+      "fixture_ref": null,
+      "expected_result": null,
+      "reviewer": null,
+      "status": "UNASSIGNED"
+    },
+    {
+      "slot_id": "G-PD-MONEY-001-NEGATIVE-2",
+      "rule_id": "PD-MONEY-001",
+      "category": "negative",
+      "fixture_ref": null,
+      "expected_result": null,
+      "reviewer": null,
+      "status": "UNASSIGNED"
+    },
+    {
+      "slot_id": "G-PD-MONEY-001-NEGATIVE-3",
+      "rule_id": "PD-MONEY-001",
+      "category": "negative",
+      "fixture_ref": null,
+      "expected_result": null,
+      "reviewer": null,
+      "status": "UNASSIGNED"
+    },
+    {
+      "slot_id": "G-PD-MONEY-001-BOUNDARY_OR_ABSTENTION-1",
+      "rule_id": "PD-MONEY-001",
+      "category": "boundary_or_abstention",
+      "fixture_ref": null,
+      "expected_result": null,
+      "reviewer": null,
+      "status": "UNASSIGNED"
+    },
+    {
+      "slot_id": "G-PD-MONEY-001-BOUNDARY_OR_ABSTENTION-2",
+      "rule_id": "PD-MONEY-001",
+      "category": "boundary_or_abstention",
+      "fixture_ref": null,
+      "expected_result": null,
+      "reviewer": null,
+      "status": "UNASSIGNED"
+    },
+    {
+      "slot_id": "G-PD-MONEY-001-BOUNDARY_OR_ABSTENTION-3",
+      "rule_id": "PD-MONEY-001",
+      "category": "boundary_or_abstention",
+      "fixture_ref": null,
+      "expected_result": null,
+      "reviewer": null,
+      "status": "UNASSIGNED"
+    }
+  ],
+  "minimums": {
+    "per_rule_positive": 3,
+    "per_rule_negative": 3,
+    "per_rule_boundary_or_abstention": 3,
+    "overall_held_out_distinct_cases": 20,
+    "planned_distinct_cases": 45
+  },
+  "custody": "Independent reviewer creates fresh synthetic artifacts; no use of discovery fixtures or published expected answers. Accountant independently validates meaning and labels; reconcile before freeze. Private separate evaluation workspace accessible only to evaluator/custodian; publish hashes and version identifiers, not held-out values to implementer. No client data. One unique input artifact or case bundle per slot; verify uniqueness by canonical case hash; document justified duplicates separately, not counted toward 20.",
+  "freeze_manifest_required": [
+    "case_id",
+    "rule_id_and_revision",
+    "artifact_sha256",
+    "input_manifest_sha256",
+    "expected_result_sha256",
+    "scope_and_source_revision",
+    "reviewer_identity_and_role",
+    "accountant_approval",
+    "freeze_timestamp",
+    "discovery_overlap_check"
+  ],
+  "expected_result_fields": [
+    "applicability",
+    "verdict",
+    "reason_code",
+    "required_evidence_locator",
+    "difference_if_eligible",
+    "coverage_complete_if_aggregate"
+  ],
+  "metric_policy": "For applicable binary labels report TP/FP/TN/FN and abstentions separately; for all labels require exact applicability/verdict/amount where applicable, evidence locator and reason contract. No unsupported PASS, no incorrect eligible differences, all critical mutations killed, full expected set with no omissions. Unknown/unsupported/review/not applicable cannot be scored as true negatives by default. Report per-rule denominator and any blocked/skipped case separately.",
+  "critical_mutations": [
+    "wrong expanded QName/local-name-only",
+    "missing required occurrence accepted",
+    "duplicate occurrence accepted",
+    "absent parent becomes PASS",
+    "missing currency falls back to header",
+    "two-decimal rounding",
+    "float coercion",
+    "scale alignment omitted",
+    "cross tenant/context pair accepted",
+    "ambiguous pairing chooses first",
+    "empty or stale expected configuration passes",
+    "configured failure masked"
+  ],
+  "status_counts": {
+    "assigned_fixtures": 0,
+    "accepted_labels": 0,
+    "frozen": 0
+  }
+}

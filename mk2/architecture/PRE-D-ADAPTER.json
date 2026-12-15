@@ -1,0 +1,135 @@
+{
+  "id": "MK2-PRE-D-ADAPTER-V0",
+  "status": "PROPOSED_NOT_APPROVED",
+  "baseline_commit": "230104e28ad8298c3c18fb470c38205d63d39ab8",
+  "scope": "MK2-PRE-D-SUBSET-V0",
+  "execution": "Isolated offline deterministic Python adapter candidate (no changes to current app). Lean research artifact is verification-time only; no LLM or Lean runtime dependency. No network, external services or actual records in initial D test.",
+  "pipeline": [
+    "Trusted caller tenant + comparison context and read-only synthetic manifest",
+    "Bounded byte read, SHA-256 and source identity",
+    "Secure XML parse with no DTD/entities/network/XInclude; reject unsupported root/version/type or ambiguous projections",
+    "Namespace-aware direct child observation with indexed locator, hash and parser/locator version; preserve source bytes separately",
+    "Exact typed value projection and explicit metadata/subject mapping",
+    "Versioned candidate selection, eligibility, deterministic checks and findings",
+    "Expected-ID coverage and aggregation, immutable local report with evidence and limitations"
+  ],
+  "contracts": {
+    "input": {
+      "artifact_ref": [
+        "tenant",
+        "artifact_sha256",
+        "byte_length",
+        "local_authorized_ref",
+        "dataset_side",
+        "ingestion_event_id"
+      ],
+      "context": [
+        "trusted_tenant",
+        "declared_period",
+        "dataset_pair_id",
+        "contract_revision"
+      ],
+      "expected_check": [
+        "assertion_id",
+        "assertion_revision",
+        "subject_id",
+        "comparison_context_id"
+      ],
+      "observation": [
+        "presence",
+        "expanded_qname",
+        "indexed_locator",
+        "locator_scheme_version",
+        "parser_version",
+        "lexical_text",
+        "artifact_sha256",
+        "tenant"
+      ],
+      "note": "Source XML bytes remain authoritative; parser character data is not byte-exact lexical spelling (entities/line endings); distinguish parsed text from original bytes; no coercion from legacy records."
+    },
+    "money": {
+      "fields": [
+        "parsed_lexical_text",
+        "coefficient_string",
+        "scale",
+        "amount_kind",
+        "currency_id",
+        "subject_mapping_id",
+        "context_id",
+        "source_locator"
+      ],
+      "projection": "Only PAYABLE at exact direct path, currencyID from amount element; no header fallback. Synthetic currency allowlist SYN-A/SYN-B for local tests; do not infer ISO or fiscal validity. Valid parsed text follows BOUNDED_DOMAIN_V0; coefficient string never JSON numeric; original bytes retained; explicit mapping not positional guessing.",
+      "guards": "Apply presence precedence from V1, then valid parse and V1.2 metadata conflict/incompatibility/missing precedence. Unique matching per side/context, invalid or ambiguous observations do not become zero. No arithmetic on noneligible inputs. Difference signed integer coefficient at common scale."
+    },
+    "finding": {
+      "fields": [
+        "rule_id",
+        "rule_revision",
+        "subject_id",
+        "context_id",
+        "tenant",
+        "applicability",
+        "verdict",
+        "reason_code",
+        "evidence_refs",
+        "difference_or_null",
+        "limitations",
+        "certification_status"
+      ],
+      "verdicts": [
+        "PASS",
+        "FAIL",
+        "UNKNOWN",
+        "UNSUPPORTED",
+        "REQUIRES_REVIEW",
+        "NOT_APPLICABLE"
+      ],
+      "applicability": [
+        "APPLIES",
+        "DOES_NOT_APPLY",
+        "UNDETERMINED"
+      ],
+      "certification_status": "NOT_CERTIFIED",
+      "aggregate": "V1.2 expected nonempty unique versioned tuples; exactly one well-formed finding each; configured FAIL retained, coverage independent, no vacuous PASS."
+    }
+  },
+  "compatibility": [
+    {
+      "id": "INT-01",
+      "existing": "src/contamate/documents.py:51",
+      "resolution": "Read original authorized bytes, not rounded Decimal stored by legacy normalizer; no change to existing normalization."
+    },
+    {
+      "id": "INT-02",
+      "existing": "src/contamate/documents.py:110–117",
+      "resolution": "Amount currency from direct currencyID; header only evidence, not fallback."
+    },
+    {
+      "id": "INT-03",
+      "existing": "src/contamate/review.py:26",
+      "resolution": "New scoped nonunique matching key and occurrence identity separately; no migration or reuse of rounded legacy records."
+    }
+  ],
+  "security": "Private data only in per-tenant isolated local execution context; no public reverse links, global private dedup, path traversal or untrusted tenant selection; trusted root resolved and path access checked; reject symlinks/escape, no writes in input directory. No DB migration or production integration in D. Runtime implementation and negative tests required later.",
+  "resource_policy": {
+    "status": "CANDIDATE_NOT_APPROVED_NOT_BENCHMARKED",
+    "max_xml_bytes_per_artifact": 1048576,
+    "max_batch_input_bytes": 16777216,
+    "max_xml_depth": 64,
+    "max_xml_nodes": 20000,
+    "max_attributes_per_element": 64,
+    "max_key_unicode_scalars": 256,
+    "max_artifacts_per_side": 100,
+    "max_observations_per_batch": 4096,
+    "max_expected_findings_per_batch": 4096,
+    "max_report_bytes": 8388608,
+    "decimal_digits": 38,
+    "decimal_scale": 18,
+    "decimal_raw_scalars": 40,
+    "internal_difference_magnitude_digits": 57,
+    "worker_memory_mib_candidate": 256,
+    "worker_timeout_seconds_candidate": 30,
+    "rule": "Reject/abstain deterministically before unsafe expansion/allocation when feasible; cap violations => UNSUPPORTED/incomplete, do not silently truncate or emit PASS. Timeout/kill => incomplete batch, no partial success claim. OS-enforced worker budget and exact cap enforcement design need review; no measured limits or memory guarantee. Candidate 57-digit bound analytically derived, not formally machine-proved; reviewers decide proof vs reviewed exact-integer bound argument."
+  },
+  "acceptance": "Independent reviewer to accept exact proposal and bounds; test boundary ±1, malicious XML, cross-scope, missing data, malformed and duplicate findings after authorized build; freeze plan first."
+}
