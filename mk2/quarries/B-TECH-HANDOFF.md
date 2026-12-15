@@ -4,3 +4,6 @@ Consume PILOT_SCOPE.json, pinned DOC-038 and dependency manifest. Two independen
 
 ## Dispatch record
 Claude Code fresh restricted session invoked using public official URLs and WebFetch only; no coordinator extraction, prior conclusions or private source bytes supplied. Result pending at coordinator publication. Gemini not available. Both independent review and reconciliation remain open.
+
+## Return
+Claude returned PARTIAL. See B-TECH-CLAUDE-001.json and B-TECH-RECONCILIATION.md. Second model family and full acceptance open.

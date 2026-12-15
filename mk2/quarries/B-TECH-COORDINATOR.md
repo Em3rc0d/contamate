@@ -5,3 +5,6 @@
 Research outputs are derived metadata and local definitions, no original schemas or workbook copies in Git. OASIS notices describe conditions for copies and implementation-related derivatives; source-specific distribution review remains open. No software, tax calculation, real records, gold labels or normative extraction.
 
 Independent Claude Code review dispatched in isolated workspace using public URLs only and no prior answers; result not yet accepted at time of this report. Gemini second-family review unavailable. This is coordinator extraction, not independent certification.
+
+## Subsequent return
+Claude PARTIAL; 29/31 cardinality observations matched, 2 not reviewed. See reconciliation. No certification.

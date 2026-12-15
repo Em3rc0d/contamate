@@ -1,6 +1,6 @@
 {
   "phase": "MK2-B-TECH",
-  "status": "COORDINATOR_EXTRACTION_COMPLETE_INDEPENDENT_REVIEW_OPEN",
+  "status": "COORDINATOR_EXTRACTION_COMPLETE_PARTIAL_INDEPENDENT_RETURN",
   "baseline": "1a3f05f0535920bff3ce2e28f2bac887d21586d7",
   "as_of": "2026-12-15",
   "source_candidates": 13,
@@ -14,14 +14,15 @@
   "pinned_sources": 29,
   "extracted_rules": 0,
   "certified_rules": 0,
-  "independent_reviews": 0,
+  "independent_reviews": 1,
   "tests_executed": 0,
   "implementation_allowed": false,
   "commercial_allowed": false,
-  "next": "MK2-B-TECH-REVIEW",
+  "next": "MK2-B-TECH-R1",
   "blockers": [
-    "independent reviewers not yet accepted; Claude dispatched via public sources, Gemini unavailable",
-    "candidate ontology and extraction not independently reconciled",
+    "Claude partial return, no accepted review; Gemini or second independent model family unavailable",
+    "two cardinality declarations and type chain/standard constraints not fully independently reviewed",
+    "candidate ontology and local contract need adversarial review",
     "source-specific redistribution rights",
     "schema compilation and frozen gold corpus",
     "SUNAT-specific XSD/XSL unavailable; normative temporal closure open",
@@ -37,5 +38,12 @@
   "normative_extraction_allowed": false,
   "technical_extraction_observations": 31,
   "technical_candidate_assertions": 40,
-  "technical_ontology": "DRAFT"
+  "technical_ontology": "DRAFT",
+  "independent_reviews_accepted": 0,
+  "independent_review_families_completed": 1,
+  "technical_review_comparison": {
+    "MATCH": 29,
+    "DISAGREE": 0,
+    "NOT_REVIEWED": 2
+  }
 }
