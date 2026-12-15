@@ -4,7 +4,7 @@ from xml.parsers import expat
 import argparse,hashlib,json,re,unicodedata,sys
 from pathlib import Path
 
-VERSION="0.1.0"
+VERSION="0.1.1"
 PIN="60b80d76394a8a2add90723ecb8e0e2e9d826775de9749df37a72d60703f86ed"
 INV="urn:oasis:names:specification:ubl:schema:xsd:Invoice-2"
 CBC="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2"
@@ -128,6 +128,7 @@ def compare(pair,docs,roots,ctx):
     if not token(left) or not token(right) or left==right:return result("UNKNOWN","METADATA_MISSING","UNDETERMINED")
     if left not in roots or right not in roots:return result("UNKNOWN","VALUE_ABSENT","UNDETERMINED")
     if docs[left]["side"]!="L" or docs[right]["side"]!="R":return result("REQUIRES_REVIEW","METADATA_CONFLICT")
+    if not token(pair.get("subject_mapping")):return result("UNKNOWN","METADATA_MISSING","UNDETERMINED")
     a,b=observe(docs[left],roots[left]),observe(docs[right],roots[right])
     ev=a.get("evidence",[])+b.get("evidence",[])
     for state,v,r in [("INVALID","FAIL","VALUE_INVALID"),("AMBIGUOUS","REQUIRES_REVIEW","VALUE_AMBIGUOUS"),("UNSUPPORTED","UNSUPPORTED","VALUE_UNSUPPORTED"),("ABSENT","UNKNOWN","VALUE_ABSENT")]:
@@ -144,9 +145,14 @@ def compare(pair,docs,roots,ctx):
     return result("PASS" if d==0 else "FAIL","EXACT_EQUAL" if d==0 else "EXACT_DIFFERENT",difference={"coefficient":str(d),"scale":k},evidence=ev,projection=[{"lexical":a["lexical"],"currency":ca,"coefficient":str(x),"scale":s},{"lexical":b["lexical"],"currency":cb,"coefficient":str(y),"scale":t}])
 def key(f):return (f["rule"],f["revision"],f["subject"],f["context"])
 def aggregate(expected,fs):
-    valid=bool(expected) and len(set(expected))==len(expected)
+    def valid_key(k):
+        return isinstance(k,tuple) and len(k)==4 and isinstance(k[0],str) and k[0] in RULES+[MONEY] and type(k[1]) is int and k[1]==1 and token(k[2]) and isinstance(k[3],str) and 0<len(k[3])<=2048
+    if not isinstance(expected,list) or not isinstance(fs,list):return {"status":"INCOMPLETE","coverage_complete":False,"expected":0,"findings":0}
+    valid=bool(expected) and all(valid_key(k) for k in expected) and len(set(expected))==len(expected)
     ids=set(expected) if valid else set()
     def well(f):
+        if not isinstance(f,dict) or not all(k in f for k in ("rule","revision","subject","context")) or not valid_key((f["rule"],f["revision"],f["subject"],f["context"])):return False
+        if not isinstance(f.get("verdict"),str) or not isinstance(f.get("applicability"),str):return False
         return (f.get("applicability")=="APPLIES" and f.get("verdict") in {"PASS","FAIL","UNKNOWN","UNSUPPORTED","REQUIRES_REVIEW"}) or (f.get("applicability")=="DOES_NOT_APPLY" and f.get("verdict")=="NOT_APPLICABLE") or (f.get("applicability")=="UNDETERMINED" and f.get("verdict")=="UNKNOWN")
     relevant=[f for f in fs if well(f) and key(f) in ids]
     coverage=valid and len(relevant)==len(fs) and all(sum(key(f)==k for f in relevant)==1 for k in ids)
@@ -166,7 +172,8 @@ def evaluate(manifest,*,trusted_tenant,trusted_context):
     ds=manifest.get("documents");pair=manifest.get("pair")
     if not isinstance(ds,list) or not 1<=len(ds)<=2 or any(not isinstance(d,dict) or not token(d.get("id")) or d.get("side") not in ("L","R") for d in ds):return reject("INPUT_REJECTED")
     if len({d["id"] for d in ds})!=len(ds) or len({d["side"] for d in ds})!=len(ds):return reject("INPUT_REJECTED")
-    if pair is not None and not isinstance(pair,dict):return reject("INPUT_REJECTED")
+    if pair is not None and (not isinstance(pair,dict) or set(pair)!={"left","right","subject_mapping"}):return reject("INPUT_REJECTED")
+    if len(ds)==2 and pair is None:return reject("PAIR_REQUIRED")
     ctx=context_key(trusted_tenant,trusted_context,period)
     expected=[(rule,1,d["id"],ctx) for d in ds for rule in RULES]
     if pair is not None:expected.append((MONEY,1,"PAIR",ctx))
@@ -192,7 +199,8 @@ def cli():
                 if k in d:raise ValueError("duplicate JSON key")
                 d[k]=v
             return d
-        man=json.loads(raw,object_pairs_hook=no_duplicates)
+        def reject_constant(value):raise ValueError("non-finite JSON constant")
+        man=json.loads(raw,object_pairs_hook=no_duplicates,parse_constant=reject_constant)
         res=evaluate(man,trusted_tenant=a.tenant,trusted_context=a.context)
         print(json.dumps(res,ensure_ascii=True,indent=2))
     except (ValueError,OSError,RecursionError,UnicodeError) as e:

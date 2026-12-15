@@ -1,4 +1,4 @@
-# ContaMate MK2-D experimental technical prototype v0.1.0
+# ContaMate MK2-D experimental technical prototype v0.1.1
 
 **Synthetic data only; NOT_CERTIFIED.** This directory is separate from src/contamate. Five checks: Invoice ID, IssueDate, LegalMonetaryTotal, PayableAmount direct occurrences; exact payable comparison for an explicitly mapped synthetic pair. A PASS is only a result of selected checks, not full UBL or accounting compliance.
 
@@ -16,3 +16,6 @@ Linux/macOS: use python3 instead of py -3 (not tested). No pip install required.
 ## Limits
 
 No automatic matching: at most two inline UTF-8 synthetic docs with distinct sides and explicit subject mapping. Synthetic flag/tenant/context are caller assertions; not authentication or detection of real data. Do not submit real records. No files read from manifest paths; only explicit CLI manifest file. No network, DB, product integration, or actual SUNAT validation. Input source pin is declared, not proof of document authenticity or whole-schema conformance. Partial parser/resource defenses; OS limits, full report caps, full lexical/security/tenant validation, independent acceptance and stronger proof-to-runtime correspondence remain open. No third-party source archive distributed. No new license grant. Public fixtures are not independent Gold. See run-receipt.json, demo-result.json and the gate decision.
+
+## Operational hardening v0.1.1
+Two documents require explicit pair; reject unknown pair keys. Invalid expected tuples and findings cannot produce PASS; strict JSON CLI. The original seal is pinned in verify.py. Run `py -3 verify_operational.py` after `fixture_oracle.py` and `verify.py` (without -O). 45 sealed + 31 adversarial + 7 operational checks, 13 source mutants detected. Historical demo-result.json is v0.1.0; demo-result-v011.json is current. No product changes.

@@ -2,7 +2,7 @@
   "status": "PASS",
   "python": "3.14.2",
   "evaluation_sha256": "73c15bd06f51857b297c22ca5ba796b31c91882033a2842390881ab592dd4742",
-  "engine_sha256": "f3184e06786625647cf23774a71fc9b6cfbfcf52eab7bd2aa583cb42cfc6722b",
+  "engine_sha256": "a9ab519d2ec8f1134e14e94f031354673102346dfa0fcf5a894e2f4ac9d0f069",
   "evaluation": {
     "total": 45,
     "matched": 45,
@@ -715,8 +715,8 @@
     ]
   },
   "adversarial": {
-    "total": 24,
-    "matched": 24,
+    "total": 31,
+    "matched": 31,
     "rows": [
       {
         "id": "dtd",
@@ -812,6 +812,34 @@
       },
       {
         "id": "unexpected_fail",
+        "matched": true
+      },
+      {
+        "id": "stale_config",
+        "matched": true
+      },
+      {
+        "id": "boolean_revision",
+        "matched": true
+      },
+      {
+        "id": "malformed_finding",
+        "matched": true
+      },
+      {
+        "id": "unhashable_expected",
+        "matched": true
+      },
+      {
+        "id": "two_docs_no_pair",
+        "matched": true
+      },
+      {
+        "id": "unknown_pair_key",
+        "matched": true
+      },
+      {
+        "id": "missing_mapping_invalid_amount",
         "matched": true
       }
     ]
@@ -918,7 +946,7 @@
         "id": "stale_expected",
         "status": "KILLED",
         "witnesses": [
-          "stale_revision"
+          "stale_config"
         ]
       },
       {

@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "total": 7,
+  "matched": 7,
+  "rows": [
+    {
+      "case": "demo",
+      "exit": 0,
+      "status": "FAIL",
+      "matched": true
+    },
+    {
+      "case": "duplicate_json_key",
+      "exit": 2,
+      "status": "INCOMPLETE",
+      "matched": true
+    },
+    {
+      "case": "nan_json",
+      "exit": 2,
+      "status": "INCOMPLETE",
+      "matched": true
+    },
+    {
+      "case": "malformed_json",
+      "exit": 2,
+      "status": "INCOMPLETE",
+      "matched": true
+    },
+    {
+      "case": "demo_semantic_replay",
+      "matched": true
+    },
+    {
+      "case": "recomputed_tampered_seal",
+      "matched": true
+    },
+    {
+      "case": "optimized_verifier_rejected",
+      "matched": true
+    }
+  ]
+}

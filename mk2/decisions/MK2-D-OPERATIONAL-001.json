@@ -1,0 +1,107 @@
+{
+  "id": "MK2-D-OPERATIONAL-001",
+  "baseline_commit": "b8b006478e58850ba47ddef307fcb344293fb7a0",
+  "version": "0.1.1",
+  "decision": "BOUNDED_OPERATIONAL_ACCEPTANCE_PASS",
+  "scope": "Existing synthetic prototype only; no automatic matching, product integration, legal certification or commercial GO.",
+  "baseline_replay": {
+    "python": "3.14.2",
+    "sealed": 45,
+    "adversarial": 24,
+    "mutants": 13,
+    "demo_json_identical": true,
+    "seal": "73c15bd06f51857b297c22ca5ba796b31c91882033a2842390881ab592dd4742",
+    "method": "Versioned file texts retrieved through GitHub and written to a new Windows research workspace; text byte normalization changes engine SHA relative to original remote receipt."
+  },
+  "observed_defects": [
+    [
+      "two_docs_no_pair",
+      "PASS",
+      "Reject missing pair; aggregate INCOMPLETE"
+    ],
+    [
+      "unknown_pair_key",
+      "PASS",
+      "Reject unknown fields in pair object"
+    ],
+    [
+      "missing_mapping_invalid_amount",
+      "Applicable FAIL despite undetermined subject",
+      "UNKNOWN / UNDETERMINED for missing mapping"
+    ],
+    [
+      "malformed_expected_key",
+      "Boolean revision accepted as integer 1; PASS",
+      "Require actual integer revision 1"
+    ],
+    [
+      "malformed_finding",
+      "KeyError",
+      "Invalid finding excluded; coverage incomplete"
+    ],
+    [
+      "malformed_expected_unhashable",
+      "TypeError",
+      "Reject malformed expected configuration"
+    ]
+  ],
+  "additional_hardening": [
+    "Pin published original evaluation SHA in verifier, reject Python -O to preserve other harness assertions",
+    "Reject duplicate and non-finite JSON constants at CLI",
+    "Reject stale configuration even if both expected and actual have same old revision"
+  ],
+  "validation": {
+    "sealed": 45,
+    "adversarial": 31,
+    "operational": 7,
+    "mutants": 13,
+    "mutants_killed": 13,
+    "unchanged_evaluation_sha256": "73c15bd06f51857b297c22ca5ba796b31c91882033a2842390881ab592dd4742",
+    "operational_results": [
+      {
+        "case": "demo",
+        "exit": 0,
+        "status": "FAIL",
+        "matched": true
+      },
+      {
+        "case": "duplicate_json_key",
+        "exit": 2,
+        "status": "INCOMPLETE",
+        "matched": true
+      },
+      {
+        "case": "nan_json",
+        "exit": 2,
+        "status": "INCOMPLETE",
+        "matched": true
+      },
+      {
+        "case": "malformed_json",
+        "exit": 2,
+        "status": "INCOMPLETE",
+        "matched": true
+      },
+      {
+        "case": "demo_semantic_replay",
+        "matched": true
+      },
+      {
+        "case": "recomputed_tampered_seal",
+        "matched": true
+      },
+      {
+        "case": "optimized_verifier_rejected",
+        "matched": true
+      }
+    ]
+  },
+  "mutation_note": "Initial patched suite 12/13 mutants killed; old stale-key mutant became redundant because new explicit revision guard prevents it. Replaced with mutation removing the current revision guard; added stale configuration witness. Final 13/13, not a claim of identical mutation set.",
+  "limitations": [
+    "Same coordinator/host; not independent Gold or security certification.",
+    "No runtime resource proof, authentication, actual records or complete UBL validation.",
+    "Versioned source texts retrieved and normalized; final receipt hashes refer to tested Windows source bytes.",
+    "No modification to src/contamate."
+  ],
+  "next": "Recommend a usable local synthetic demo interface with editable synthetic cases and inspectable evidence; scope remains five checks."
+}

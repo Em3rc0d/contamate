@@ -8,7 +8,7 @@ ROOT=Path(__file__).resolve().parent
 def load():
     raw=(ROOT/"evaluation.json").read_bytes()
     seal=json.loads((ROOT/"evaluation-seal.json").read_text(encoding="utf8"))
-    assert fo.digest(raw)==seal["sha256"]
+    if seal.get("sha256")!="73c15bd06f51857b297c22ca5ba796b31c91882033a2842390881ab592dd4742" or fo.digest(raw)!=seal["sha256"]:raise ValueError("pinned evaluation seal mismatch")
     cases=json.loads(raw)
     assert len(cases)==seal["count"]==45
     assert len({fo.digest(fo.canonical(c["manifest"])) for c in cases})==45
@@ -59,6 +59,14 @@ def adversarial(m):
     test("configured_fail_with_missing",m.aggregate([k,m.key(unk)],[fail])["status"]=="FAIL")
     test("configured_fail_with_unknown",m.aggregate([k,m.key(unk)],[fail,unk])["status"]=="FAIL")
     test("unexpected_fail",m.aggregate([k],[f,{**fail,"rule":"PD-STRUCT-002"}])["status"]=="INCOMPLETE")
+    test("stale_config",m.aggregate([m.key(stale)],[stale])["status"]=="INCOMPLETE")
+    test("boolean_revision",m.aggregate([("PD-STRUCT-001",True,"A",ctx)],[f])["status"]=="INCOMPLETE")
+    test("malformed_finding",m.aggregate([k],[{"applicability":"APPLIES","verdict":"PASS"}])["status"]=="INCOMPLETE")
+    test("unhashable_expected",m.aggregate([list(k)],[f])["status"]=="INCOMPLETE")
+    test("two_docs_no_pair",evaluate(m,fo.batch([fo.artifact(x),fo.artifact(x,"B","R")]))["aggregate"]["status"]=="INCOMPLETE")
+    test("unknown_pair_key",evaluate(m,fo.batch([fo.artifact(x),fo.artifact(x,"B","R")],{**fo.pair(),"unexpected":"ignored"}))["aggregate"]["status"]=="INCOMPLETE")
+    r=evaluate(m,fo.batch([fo.artifact(fo.invoice(amount="1e2")),fo.artifact(x,"B","R")],fo.pair(mapping=None)))
+    test("missing_mapping_invalid_amount",r["findings"][-1]["verdict"]=="UNKNOWN" and r["findings"][-1]["applicability"]=="UNDETERMINED")
     return rs
 def mutants():
     return [
@@ -73,7 +81,7 @@ def mutants():
     ("cross_scope",'if doc.get("tenant")!=tenant or doc.get("context_id")!=context:','if False:'),
     ("ambiguous_side",' or len({d["side"] for d in ds})!=len(ds)',''),
     ("empty_config_pass",'elif not coverage or any(f["verdict"] not in {"PASS","NOT_APPLICABLE"} for f in relevant):status="INCOMPLETE"','elif not expected:status="PASS"\n    elif not coverage or any(f["verdict"] not in {"PASS","NOT_APPLICABLE"} for f in relevant):status="INCOMPLETE"'),
-    ("stale_expected",'return (f["rule"],f["revision"],f["subject"],f["context"])','return (f["rule"],1,f["subject"],f["context"])'),
+    ("stale_expected",'type(k[1]) is int and k[1]==1','type(k[1]) is int and k[1]>=0'),
     ("mask_failure",'if any(f["verdict"]=="FAIL" for f in relevant):status="FAIL"','if any(f["verdict"]=="FAIL" for f in relevant) and coverage and all(f["verdict"]!="UNKNOWN" for f in relevant):status="FAIL"')
     ]
 def mutate(cases):
@@ -93,6 +101,7 @@ def mutate(cases):
             finally:sys.modules.pop(p.stem,None)
     return results
 def main():
+    if not __debug__:raise RuntimeError("Run verification without -O")
     cases,seal=load()
     rows=run_cases(engine,cases);extra=adversarial(engine)
     muts=mutate(cases)

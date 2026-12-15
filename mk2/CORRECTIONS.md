@@ -25,3 +25,6 @@ No MK2 defects or corrections recorded yet. Do not interpret as absence of defec
 
 ## PRE-D technical acceptance preparation
 - Stale accountant references in proposed subset corrected per scope decision. Explicit root/version and parent resolution, admission vs findings, selected type overrides and reason codes proposed in PRE-D-SEMANTICS-V1.json. Not independently accepted or regression tested.
+
+## MK2-D operational corrections
+Six observed prototype defects corrected in v0.1.1: omitted pair, unknown pair keys, undetermined subject, boolean/stale revision, malformed finding and unhashable expected tuple. Pinned seal, strict JSON and new regression checks. See MK2-D-OPERATIONAL-001. Research only.
