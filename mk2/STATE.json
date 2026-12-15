@@ -1,6 +1,6 @@
 {
-  "phase": "MK2-D-PROTOTYPE",
-  "status": "LOCAL_SYNTHETIC_DEMO_REPRODUCIBLE_BUNDLE_PASS_MANUAL_ACCEPTANCE_OPEN",
+  "phase": "MK2-E-EXPERIMENTAL",
+  "status": "KNOWLEDGE_EXPANSION_PROFILE_PASS_CERTIFICATION_HOLD",
   "baseline": "1a3f05f0535920bff3ce2e28f2bac887d21586d7",
   "as_of": "2026-12-15",
   "source_candidates": 13,
@@ -18,7 +18,7 @@
   "tests_executed": 0,
   "implementation_allowed": false,
   "commercial_allowed": false,
-  "next": "MK2-D_LOCAL_DEMO_USER_EVALUATION",
+  "next": "MK2-E_NESTED_OCCURRENCE_AND_ARITHMETIC_RULE_EXPANSION",
   "blockers": [
     "Independent technical acceptance and independent Gold not obtained; prototype exception only",
     "Source rights/notice and project license decisions remain open for distribution",
@@ -162,5 +162,17 @@
   "prototype_ui_manual_acceptance": false,
   "prototype_bundle_checks": 21,
   "prototype_bundle_matches": 21,
-  "prototype_bundle_format": "contamate.synthetic.case.v1"
+  "prototype_bundle_format": "contamate.synthetic.case.v1",
+  "expansion_decision": "MK2-E-TECH-EXPANSION-001",
+  "expansion_profile": "MK2-E-TECH-001",
+  "expansion_profile_version": "0.2.0",
+  "expanded_profile_checks": 17,
+  "expanded_profile_additional_checks": 12,
+  "expansion_source_declarations_matched": 12,
+  "expansion_checks": 106,
+  "expansion_matches": 106,
+  "expansion_source_mutants": 7,
+  "expansion_source_mutants_killed": 7,
+  "expansion_catalog_sha256": "7b95eb28d196673b0f0034c87a51de978256af944ed3d8013571825d895803b5",
+  "expansion_baseline_replay": "PASS_83_CHECKS_13_MUTANTS"
 }

@@ -1,0 +1,536 @@
+{
+  "status": "PASS",
+  "checks": 106,
+  "matched": 106,
+  "rows": [
+    {
+      "id": "E-TECH-XSD-004_direct_0",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-004_direct_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-004_direct_2",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-004_direct_3",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-004_wrong_ns_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-004_nested_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-004_override_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-005_direct_0",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-005_direct_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-005_direct_2",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-005_direct_3",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-005_wrong_ns_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-005_nested_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-005_override_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-006_direct_0",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-006_direct_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-006_direct_2",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-006_direct_3",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-006_wrong_ns_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-006_nested_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-006_override_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-007_direct_0",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-007_direct_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-007_direct_2",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-007_direct_3",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-007_wrong_ns_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-007_nested_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-007_override_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-010_direct_0",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-010_direct_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-010_direct_2",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-010_direct_3",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-010_wrong_ns_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-010_nested_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-010_override_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-018_direct_0",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-018_direct_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-018_direct_2",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-018_direct_3",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-018_wrong_ns_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-018_nested_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-018_override_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-018_absent_parent",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-018_duplicate_parent",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-019_direct_0",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-019_direct_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-019_direct_2",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-019_direct_3",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-019_wrong_ns_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-019_nested_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-019_override_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-019_absent_parent",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-019_duplicate_parent",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-020_direct_0",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-020_direct_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-020_direct_2",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-020_direct_3",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-020_wrong_ns_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-020_nested_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-020_override_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-020_absent_parent",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-020_duplicate_parent",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-021_direct_0",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-021_direct_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-021_direct_2",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-021_direct_3",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-021_wrong_ns_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-021_nested_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-021_override_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-021_absent_parent",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-021_duplicate_parent",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-022_direct_0",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-022_direct_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-022_direct_2",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-022_direct_3",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-022_wrong_ns_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-022_nested_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-022_override_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-022_absent_parent",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-022_duplicate_parent",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-023_direct_0",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-023_direct_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-023_direct_2",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-023_direct_3",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-023_wrong_ns_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-023_nested_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-023_override_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-023_absent_parent",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-023_duplicate_parent",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-024_direct_0",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-024_direct_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-024_direct_2",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-024_direct_3",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-024_wrong_ns_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-024_nested_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-024_override_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-024_absent_parent",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-024_duplicate_parent",
+      "matched": true
+    },
+    {
+      "id": "evidence_cap",
+      "matched": true
+    },
+    {
+      "id": "complete_profile",
+      "matched": true
+    },
+    {
+      "id": "missing_required_root",
+      "matched": true
+    },
+    {
+      "id": "optional_duplicate_propagation",
+      "matched": true
+    },
+    {
+      "id": "pair_profile",
+      "matched": true
+    },
+    {
+      "id": "rejected_artifact_coverage",
+      "matched": true
+    },
+    {
+      "id": "fail_with_missing_coverage",
+      "matched": true
+    },
+    {
+      "id": "legacy_unchanged_shape",
+      "matched": true
+    }
+  ],
+  "mutants": [
+    {
+      "id": "ignore_min",
+      "status": "KILLED",
+      "witnesses": [
+        "E-TECH-XSD-006_direct_0",
+        "E-TECH-XSD-006_wrong_ns_1",
+        "E-TECH-XSD-006_nested_1",
+        "E-TECH-XSD-007_direct_0",
+        "E-TECH-XSD-007_wrong_ns_1",
+        "E-TECH-XSD-007_nested_1",
+        "E-TECH-XSD-010_direct_0",
+        "E-TECH-XSD-010_wrong_ns_1",
+        "E-TECH-XSD-010_nested_1",
+        "missing_required_root",
+        "fail_with_missing_coverage"
+      ]
+    },
+    {
+      "id": "ignore_max",
+      "status": "KILLED",
+      "witnesses": [
+        "E-TECH-XSD-004_direct_2",
+        "E-TECH-XSD-004_direct_3",
+        "E-TECH-XSD-005_direct_2",
+        "E-TECH-XSD-005_direct_3",
+        "E-TECH-XSD-006_direct_2",
+        "E-TECH-XSD-006_direct_3",
+        "E-TECH-XSD-007_direct_2",
+        "E-TECH-XSD-007_direct_3",
+        "E-TECH-XSD-018_direct_2",
+        "E-TECH-XSD-018_direct_3",
+        "E-TECH-XSD-019_direct_2",
+        "E-TECH-XSD-019_direct_3",
+        "E-TECH-XSD-020_direct_2",
+        "E-TECH-XSD-020_direct_3",
+        "E-TECH-XSD-021_direct_2",
+        "E-TECH-XSD-021_direct_3",
+        "E-TECH-XSD-022_direct_2",
+        "E-TECH-XSD-022_direct_3",
+        "E-TECH-XSD-023_direct_2",
+        "E-TECH-XSD-023_direct_3",
+        "E-TECH-XSD-024_direct_2",
+        "E-TECH-XSD-024_direct_3",
+        "optional_duplicate_propagation"
+      ]
+    },
+    {
+      "id": "choose_first_parent",
+      "status": "KILLED",
+      "witnesses": [
+        "E-TECH-XSD-018_duplicate_parent",
+        "E-TECH-XSD-019_duplicate_parent",
+        "E-TECH-XSD-020_duplicate_parent",
+        "E-TECH-XSD-021_duplicate_parent",
+        "E-TECH-XSD-022_duplicate_parent",
+        "E-TECH-XSD-023_duplicate_parent",
+        "E-TECH-XSD-024_duplicate_parent"
+      ]
+    },
+    {
+      "id": "ignore_override",
+      "status": "KILLED",
+      "witnesses": [
+        "E-TECH-XSD-004_override_1",
+        "E-TECH-XSD-005_override_1",
+        "E-TECH-XSD-006_override_1",
+        "E-TECH-XSD-007_override_1",
+        "E-TECH-XSD-010_override_1",
+        "E-TECH-XSD-018_override_1",
+        "E-TECH-XSD-019_override_1",
+        "E-TECH-XSD-020_override_1",
+        "E-TECH-XSD-021_override_1",
+        "E-TECH-XSD-022_override_1",
+        "E-TECH-XSD-023_override_1",
+        "E-TECH-XSD-024_override_1"
+      ]
+    },
+    {
+      "id": "mask_new_failure",
+      "status": "KILLED",
+      "witnesses": [
+        "missing_required_root",
+        "optional_duplicate_propagation",
+        "fail_with_missing_coverage"
+      ]
+    },
+    {
+      "id": "ignore_missing_coverage",
+      "status": "KILLED",
+      "witnesses": [
+        "rejected_artifact_coverage",
+        "fail_with_missing_coverage"
+      ]
+    },
+    {
+      "id": "ignore_evidence_cap",
+      "status": "KILLED",
+      "witnesses": [
+        "evidence_cap"
+      ]
+    }
+  ],
+  "catalog_sha256": "7b95eb28d196673b0f0034c87a51de978256af944ed3d8013571825d895803b5",
+  "limitations": "Synthetic coordinator checks using a separate DOM oracle. Not independent Gold or complete XSD validation."
+}

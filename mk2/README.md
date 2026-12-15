@@ -1,3 +1,3 @@
 # MK2 — Peruvian Accounting Knowledge & Formal Verification
 
-Local synthetic demo UI v0.1.1 / engine v0.1.1. Reproducible case bundle validation PASS; manual acceptance open. 37/37 GUI checks and 21/21 bundle checks. Engine unchanged; prior 83/83 engine checks and 13/13 mutants retained as historical baseline. No independent Gold, normative certification or product integration. [Demo](prototype/README.md) · [decision](decisions/MK2-D-LOCAL-DEMO-002.json) · [state](STATE.json).
+Isolated experimental profile MK2-E-TECH-001 v0.2.0: 17 technical checks (5 baseline + 12 added), 12/12 source declarations matched, 106/106 expansion checks, 7/7 expansion mutants detected; baseline 83/83 and 13/13 reproduced. GUI remains on baseline engine v0.1.1. Zero certified rules; no independent Gold, product integration or commercial authorization. [Prototype](prototype/README.md) · [expansion decision](decisions/MK2-E-TECH-EXPANSION-001.json) · [state](STATE.json).

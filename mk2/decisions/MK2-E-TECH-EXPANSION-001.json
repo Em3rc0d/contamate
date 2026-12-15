@@ -1,0 +1,73 @@
+{
+  "id": "MK2-E-TECH-EXPANSION-001",
+  "baseline_commit": "8e3f01d1fad8714d6f7fee2e28ebf570c8fd338a",
+  "date": "2026-12-15",
+  "authority": "User authorized MK2-E Knowledge Expansion & Rule Verification, interpreted as extension of isolated synthetic technical prototype, not permission to expand normative or product scope.",
+  "decision": "EXPERIMENTAL_PROFILE_PASS_CERTIFICATION_HOLD",
+  "profile": "MK2-E-TECH-001",
+  "profile_version": "0.2.0",
+  "baseline_engine": "0.1.1",
+  "catalog_sha256": "7b95eb28d196673b0f0034c87a51de978256af944ed3d8013571825d895803b5",
+  "selected_candidate_ids": [
+    "TECH-XSD-004",
+    "TECH-XSD-005",
+    "TECH-XSD-006",
+    "TECH-XSD-007",
+    "TECH-XSD-010",
+    "TECH-XSD-018",
+    "TECH-XSD-019",
+    "TECH-XSD-020",
+    "TECH-XSD-021",
+    "TECH-XSD-022",
+    "TECH-XSD-023",
+    "TECH-XSD-024"
+  ],
+  "counts": {
+    "baseline_checks": 5,
+    "added_checks": 12,
+    "profile_distinct_checks": 17,
+    "selected_source_declarations_matched": 12,
+    "new_synthetic_checks": 106,
+    "new_synthetic_matches": 106,
+    "new_source_mutants": 7,
+    "new_source_mutants_killed": 7,
+    "baseline_replay_checks": 83,
+    "baseline_replay_matches": 83,
+    "baseline_replay_mutants": 13,
+    "baseline_replay_mutants_killed": 13,
+    "certified_rules": 0
+  },
+  "design": "Opt-in separate expansion.py and pinned JSON catalog. Base engine, UI and original seal unchanged. Direct expanded QName cardinalities only; optional absence is not zero; for nested totals absent parent NOT_APPLICABLE, duplicate parent UNKNOWN. Newly selected xsi override yields UNKNOWN per rule. 256 selected child evidence cap => UNSUPPORTED; no silent truncation. New and baseline failure preserved separately from coverage. No unconstrained 0..n rules counted as substantive checks.",
+  "cli": {
+    "complete_single_example": {
+      "baseline": {
+        "status": "PASS",
+        "expected": 4,
+        "findings": 4
+      },
+      "expanded": {
+        "status": "PASS",
+        "expected": 16,
+        "findings": 16,
+        "coverage_complete": true
+      }
+    },
+    "paired_expected": 33,
+    "limitations": "PASS means selected checks only; empty role or InvoiceLine elements may count structurally without proving content or schema conformance."
+  },
+  "limitations": [
+    "Selected declaration hashes matched against local pinned OASIS archive, no full instance validation or source rights clearance.",
+    "Coordinator-authored DOM oracle; no independent Gold or reviewer. No new Lean theorems or proof/runtime certification.",
+    "Existing UI stays on old profile deliberately to preserve saved case compatibility; expanded profile CLI only.",
+    "No line-level content, amount formulas, IGV, SUNAT/SIRE, real records, production deployment or commercial claims.",
+    "Source files retrieved as normalized text from isolated Windows workspace."
+  ],
+  "permissions": {
+    "isolated_synthetic_profile": true,
+    "production_integration": false,
+    "normative_extraction": false,
+    "normative_certification": false,
+    "commercial": false
+  },
+  "next": "Evaluate practical nested InvoiceLine and party identification semantics with per-occurrence evidence, then exact arithmetic invariants only where applicable; do not treat structural cardinality as accounting knowledge."
+}

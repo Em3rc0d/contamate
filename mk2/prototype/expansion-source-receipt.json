@@ -1,0 +1,176 @@
+{
+  "status": "PASS",
+  "archive_sha256": "60b80d76394a8a2add90723ecb8e0e2e9d826775de9749df37a72d60703f86ed",
+  "matched": 12,
+  "rows": [
+    {
+      "id": "E-TECH-XSD-004",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/maindoc/UBL-Invoice-2.1.xsd",
+        "sha256": "40fae8cb436f3a9506d7acce65ba162caef3b0bed4d5cbc0992b2153ded4edf4",
+        "locator": "xs:schema/xs:complexType[@name='InvoiceType']/xs:sequence/xs:element[@ref='cbc:InvoiceTypeCode']"
+      },
+      "cardinality": {
+        "min": 0,
+        "max": 1
+      },
+      "status": "MATCH"
+    },
+    {
+      "id": "E-TECH-XSD-005",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/maindoc/UBL-Invoice-2.1.xsd",
+        "sha256": "40fae8cb436f3a9506d7acce65ba162caef3b0bed4d5cbc0992b2153ded4edf4",
+        "locator": "xs:schema/xs:complexType[@name='InvoiceType']/xs:sequence/xs:element[@ref='cbc:DocumentCurrencyCode']"
+      },
+      "cardinality": {
+        "min": 0,
+        "max": 1
+      },
+      "status": "MATCH"
+    },
+    {
+      "id": "E-TECH-XSD-006",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/maindoc/UBL-Invoice-2.1.xsd",
+        "sha256": "40fae8cb436f3a9506d7acce65ba162caef3b0bed4d5cbc0992b2153ded4edf4",
+        "locator": "xs:schema/xs:complexType[@name='InvoiceType']/xs:sequence/xs:element[@ref='cac:AccountingSupplierParty']"
+      },
+      "cardinality": {
+        "min": 1,
+        "max": 1
+      },
+      "status": "MATCH"
+    },
+    {
+      "id": "E-TECH-XSD-007",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/maindoc/UBL-Invoice-2.1.xsd",
+        "sha256": "40fae8cb436f3a9506d7acce65ba162caef3b0bed4d5cbc0992b2153ded4edf4",
+        "locator": "xs:schema/xs:complexType[@name='InvoiceType']/xs:sequence/xs:element[@ref='cac:AccountingCustomerParty']"
+      },
+      "cardinality": {
+        "min": 1,
+        "max": 1
+      },
+      "status": "MATCH"
+    },
+    {
+      "id": "E-TECH-XSD-010",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/maindoc/UBL-Invoice-2.1.xsd",
+        "sha256": "40fae8cb436f3a9506d7acce65ba162caef3b0bed4d5cbc0992b2153ded4edf4",
+        "locator": "xs:schema/xs:complexType[@name='InvoiceType']/xs:sequence/xs:element[@ref='cac:InvoiceLine']"
+      },
+      "cardinality": {
+        "min": 1,
+        "max": null
+      },
+      "status": "MATCH"
+    },
+    {
+      "id": "E-TECH-XSD-018",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+        "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+        "locator": "xs:schema/xs:complexType[@name='MonetaryTotalType']/xs:sequence/xs:element[@ref='cbc:LineExtensionAmount']"
+      },
+      "cardinality": {
+        "min": 0,
+        "max": 1
+      },
+      "status": "MATCH"
+    },
+    {
+      "id": "E-TECH-XSD-019",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+        "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+        "locator": "xs:schema/xs:complexType[@name='MonetaryTotalType']/xs:sequence/xs:element[@ref='cbc:TaxExclusiveAmount']"
+      },
+      "cardinality": {
+        "min": 0,
+        "max": 1
+      },
+      "status": "MATCH"
+    },
+    {
+      "id": "E-TECH-XSD-020",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+        "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+        "locator": "xs:schema/xs:complexType[@name='MonetaryTotalType']/xs:sequence/xs:element[@ref='cbc:TaxInclusiveAmount']"
+      },
+      "cardinality": {
+        "min": 0,
+        "max": 1
+      },
+      "status": "MATCH"
+    },
+    {
+      "id": "E-TECH-XSD-021",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+        "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+        "locator": "xs:schema/xs:complexType[@name='MonetaryTotalType']/xs:sequence/xs:element[@ref='cbc:AllowanceTotalAmount']"
+      },
+      "cardinality": {
+        "min": 0,
+        "max": 1
+      },
+      "status": "MATCH"
+    },
+    {
+      "id": "E-TECH-XSD-022",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+        "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+        "locator": "xs:schema/xs:complexType[@name='MonetaryTotalType']/xs:sequence/xs:element[@ref='cbc:ChargeTotalAmount']"
+      },
+      "cardinality": {
+        "min": 0,
+        "max": 1
+      },
+      "status": "MATCH"
+    },
+    {
+      "id": "E-TECH-XSD-023",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+        "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+        "locator": "xs:schema/xs:complexType[@name='MonetaryTotalType']/xs:sequence/xs:element[@ref='cbc:PrepaidAmount']"
+      },
+      "cardinality": {
+        "min": 0,
+        "max": 1
+      },
+      "status": "MATCH"
+    },
+    {
+      "id": "E-TECH-XSD-024",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+        "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+        "locator": "xs:schema/xs:complexType[@name='MonetaryTotalType']/xs:sequence/xs:element[@ref='cbc:PayableRoundingAmount']"
+      },
+      "cardinality": {
+        "min": 0,
+        "max": 1
+      },
+      "status": "MATCH"
+    }
+  ],
+  "limitations": "Selected source declaration mapping only; no instance-level XSD validation or legal inference."
+}
