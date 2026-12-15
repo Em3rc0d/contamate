@@ -1,0 +1,158 @@
+{
+  "status": "PASS",
+  "total": 37,
+  "matched": 37,
+  "rows": [
+    {
+      "id": "Diferencia exacta_stale",
+      "matched": true
+    },
+    {
+      "id": "Diferencia exacta_evaluate",
+      "matched": true
+    },
+    {
+      "id": "Diferencia exacta_direct_parity",
+      "matched": true
+    },
+    {
+      "id": "Importes iguales_stale",
+      "matched": true
+    },
+    {
+      "id": "Importes iguales_evaluate",
+      "matched": true
+    },
+    {
+      "id": "Importes iguales_direct_parity",
+      "matched": true
+    },
+    {
+      "id": "Moneda ausente_stale",
+      "matched": true
+    },
+    {
+      "id": "Moneda ausente_evaluate",
+      "matched": true
+    },
+    {
+      "id": "Moneda ausente_direct_parity",
+      "matched": true
+    },
+    {
+      "id": "Monedas distintas_stale",
+      "matched": true
+    },
+    {
+      "id": "Monedas distintas_evaluate",
+      "matched": true
+    },
+    {
+      "id": "Monedas distintas_direct_parity",
+      "matched": true
+    },
+    {
+      "id": "Total duplicado_stale",
+      "matched": true
+    },
+    {
+      "id": "Total duplicado_evaluate",
+      "matched": true
+    },
+    {
+      "id": "Total duplicado_direct_parity",
+      "matched": true
+    },
+    {
+      "id": "Identificador ausente_stale",
+      "matched": true
+    },
+    {
+      "id": "Identificador ausente_evaluate",
+      "matched": true
+    },
+    {
+      "id": "Identificador ausente_direct_parity",
+      "matched": true
+    },
+    {
+      "id": "Relación sin confirmar_stale",
+      "matched": true
+    },
+    {
+      "id": "Relación sin confirmar_evaluate",
+      "matched": true
+    },
+    {
+      "id": "Relación sin confirmar_direct_parity",
+      "matched": true
+    },
+    {
+      "id": "Versión no soportada_stale",
+      "matched": true
+    },
+    {
+      "id": "Versión no soportada_evaluate",
+      "matched": true
+    },
+    {
+      "id": "Versión no soportada_direct_parity",
+      "matched": true
+    },
+    {
+      "id": "selected_evidence",
+      "matched": true
+    },
+    {
+      "id": "other_finding",
+      "matched": true
+    },
+    {
+      "id": "xml_hashes",
+      "matched": true
+    },
+    {
+      "id": "read_only_views",
+      "matched": true
+    },
+    {
+      "id": "json_export",
+      "matched": true
+    },
+    {
+      "id": "edit_invalidates",
+      "matched": true
+    },
+    {
+      "id": "edited_amount",
+      "matched": true
+    },
+    {
+      "id": "invalid_decimal",
+      "matched": true
+    },
+    {
+      "id": "reject_non_numeric",
+      "matched": true
+    },
+    {
+      "id": "reject_oversize",
+      "matched": true
+    },
+    {
+      "id": "single_document",
+      "matched": true
+    },
+    {
+      "id": "layout_1180x750",
+      "matched": true
+    },
+    {
+      "id": "layout_960x680",
+      "matched": true
+    }
+  ],
+  "python": "3.14.2",
+  "tk": 8.6,
+  "limits": "Actual Tk widgets on Windows; programmatic interactions and geometry checks, not manual user acceptance or screenshot review."
+}

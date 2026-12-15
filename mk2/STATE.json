@@ -1,6 +1,6 @@
 {
   "phase": "MK2-D-PROTOTYPE",
-  "status": "ISOLATED_PROTOTYPE_OPERATIONAL_ACCEPTANCE_PASS_PRODUCT_HOLD",
+  "status": "LOCAL_SYNTHETIC_DEMO_FUNCTIONAL_PASS_MANUAL_ACCEPTANCE_OPEN",
   "baseline": "1a3f05f0535920bff3ce2e28f2bac887d21586d7",
   "as_of": "2026-12-15",
   "source_candidates": 13,
@@ -18,7 +18,7 @@
   "tests_executed": 0,
   "implementation_allowed": false,
   "commercial_allowed": false,
-  "next": "MK2-D_LOCAL_SYNTHETIC_DEMO_INTERFACE",
+  "next": "MK2-D_LOCAL_DEMO_USER_EVALUATION",
   "blockers": [
     "Independent technical acceptance and independent Gold not obtained; prototype exception only",
     "Source rights/notice and project license decisions remain open for distribution",
@@ -152,5 +152,12 @@
   "prototype_operational_checks": 7,
   "prototype_operational_matches": 7,
   "prototype_reproduction": "PASS_FROM_PUBLISHED_FILE_TEXTS",
-  "prototype_operational_decision": "MK2-D-OPERATIONAL-001"
+  "prototype_operational_decision": "MK2-D-OPERATIONAL-001",
+  "prototype_ui_version": "0.1.0",
+  "prototype_ui_checks": 37,
+  "prototype_ui_matches": 37,
+  "prototype_ui_presets": 8,
+  "prototype_ui_decision": "MK2-D-LOCAL-DEMO-001",
+  "prototype_ui_launch_observed": true,
+  "prototype_ui_manual_acceptance": false
 }

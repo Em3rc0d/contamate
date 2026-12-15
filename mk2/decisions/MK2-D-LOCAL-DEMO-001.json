@@ -1,0 +1,36 @@
+{
+  "id": "MK2-D-LOCAL-DEMO-001",
+  "baseline_commit": "f3049229ec81bb3a850dc1f8ad494be09312e611",
+  "ui_version": "0.1.0",
+  "engine_version": "0.1.1",
+  "decision": "LOCAL_SYNTHETIC_DEMO_FUNCTIONAL_PASS_MANUAL_ACCEPTANCE_OPEN",
+  "scope": "Existing isolated prototype only. Eight synthetic presets, editable decimal-like tokens and controlled structural faults, explicit pair/single mode, local generated XML, evidence view and user-selected JSON export. No actual invoice upload, real data, server, external service, automatic reconciliation, normative certification or production integration.",
+  "technology": "Python 3.14.2 / Tk 8.6 on Windows; standard library only; engine unchanged.",
+  "validation": {
+    "ui_checks": 37,
+    "ui_matches": 37,
+    "engine_sealed": 45,
+    "engine_adversarial": 31,
+    "engine_operational": 7,
+    "source_mutants_killed": 13,
+    "source_mutants_total": 13,
+    "seal": "73c15bd06f51857b297c22ca5ba796b31c91882033a2842390881ab592dd4742",
+    "window_geometry": [
+      "1180x750",
+      "960x680"
+    ],
+    "launch": {
+      "pythonw": true,
+      "observed_window_handle": true,
+      "observed_running": true
+    }
+  },
+  "correction": "Initial GUI test 36/37: buttons clipped at 960x680. Compact form layout and horizontal scrollbar, final 37/37. Evidence view separates rule references from observed document hashes/locators; no formal proof of runtime implied.",
+  "limitations": [
+    "Programmatic widget interactions, geometry measurements and engine regressions; no screenshot or manual UX review.",
+    "No independent Gold or actual accounting, normative, commercial or production acceptance.",
+    "Export stores engine report only, generated XML separately visible in UI. No default persistence.",
+    "Repository copies normalized text from isolated Windows workspace. Engine source not modified."
+  ],
+  "next": "User hands-on evaluation of local interface, then prioritize a concrete capability improvement within authorized scope."
+}

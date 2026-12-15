@@ -1,3 +1,3 @@
 # MK2 — Peruvian Accounting Knowledge & Formal Verification
 
-Isolated prototype v0.1.1 operational acceptance PASS; product, normative and commercial HOLD. Five checks, 45/45 sealed synthetic cases, 31/31 adversarial, 7/7 operational, 13/13 source mutants. No independent Gold. [Prototype](prototype/README.md) · [operational decision](decisions/MK2-D-OPERATIONAL-001.json) · [state](STATE.json).
+Local synthetic demo UI v0.1.0 / engine v0.1.1 functional validation PASS; manual acceptance open. 37/37 GUI checks, 83/83 engine checks and 13/13 source mutants detected. Eight synthetic presets; no independent Gold, normative certification or product integration. [Open demo](prototype/README.md) · [decision](decisions/MK2-D-LOCAL-DEMO-001.json) · [state](STATE.json).

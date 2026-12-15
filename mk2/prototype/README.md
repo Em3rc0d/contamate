@@ -19,3 +19,6 @@ No automatic matching: at most two inline UTF-8 synthetic docs with distinct sid
 
 ## Operational hardening v0.1.1
 Two documents require explicit pair; reject unknown pair keys. Invalid expected tuples and findings cannot produce PASS; strict JSON CLI. The original seal is pinned in verify.py. Run `py -3 verify_operational.py` after `fixture_oracle.py` and `verify.py` (without -O). 45 sealed + 31 adversarial + 7 operational checks, 13 source mutants detected. Historical demo-result.json is v0.1.0; demo-result-v011.json is current. No product changes.
+
+## Local graphical demo (UI v0.1.0)
+On Windows with Python/Tkinter installed, open `Abrir-ContaMate.pyw` (file association permitting), or `py -3 demo_ui.py`. The GUI generates only synthetic XML and delegates all verdicts to engine v0.1.1. Eight presets, editable amounts/currencies/structural faults, single or pair mode, coverage, exact delta, selected evidence, generated XML and JSON export. Changes invalidate stale reports. No external dependencies. Run `py -3 verify_ui.py` in an interactive Windows session; 37/37 widget/geometry checks passed. Manual visual/user acceptance remains open; no production or real records. See MK2-D-LOCAL-DEMO-001.
