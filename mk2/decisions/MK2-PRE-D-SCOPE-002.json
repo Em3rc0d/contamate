@@ -1,0 +1,30 @@
+{
+  "id": "MK2-PRE-D-SCOPE-002",
+  "date": "2026-12-15",
+  "baseline_commit": "6c04e90d07ebaa5a8938bfedcf90e26d88e1f5b5",
+  "supersedes": "MK2-PRE-D-001 only where accountant participation was required for the technical pilot; historical decisions remain evidence",
+  "authority": "User explicitly rejects external professional accountant review; coordinator applies the previously proposed separation between technical and normative scope.",
+  "decision": "NO_EXTERNAL_ACCOUNTANT_REVIEW_TECHNICAL_SCOPE_ONLY",
+  "professional_accountant_review": "NOT_PLANNED_BY_USER_DECISION",
+  "technical_scope": {
+    "pilot": "MK2-PILOT-TECH-001",
+    "proposed_checks": 5,
+    "allowed_claims": "Selected generic XML cardinality and exact arithmetic over explicitly comparable synthetic values. No validation of accounting meaning or fiscal compliance.",
+    "accountant_signoff_required": false,
+    "technical_review_required": true,
+    "independent_gold_required": true
+  },
+  "normative_scope": {
+    "status": "HOLD",
+    "professional_validation_performed": false,
+    "reason": "No professional review will be sought under current direction. Do not replace this missing evidence with AI consensus or imply professional approval. Any future normative admission requires a separate scope and acceptance decision supported by adequate evidence."
+  },
+  "other_gates": "Source-specific rights and license, independent technical review, frozen independent Gold and approved adapter remain open; explicit D authorization remains required.",
+  "permissions": {
+    "implementation": false,
+    "production_integration": false,
+    "normative_extraction": false,
+    "normative_certification": false,
+    "commercial": false
+  }
+}

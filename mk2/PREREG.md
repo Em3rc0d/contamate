@@ -27,3 +27,6 @@ SUNAT XSD/XSL remain 403 and temporal/rights closure remains unavailable. Invoke
 
 ## Revision 2 — mathematical research authorization
 MK2-C-RESEARCH-GATE-001 permits research on abstract L1/L2 propositions and isolated experiments while independent acceptance remains open. No change to normative scope, certification, gold freeze or implementation gates. Research findings are provisional.
+
+## Revision 3 — technical-only acceptance without accountant participation
+User rejects external accountant review. Under MK2-PRE-D-SCOPE-002, technical pilot structural and synthetic arithmetic checks require independent technical source/label review, not accountant signoff. No normative admission, professional validation, real-record pilot or compliance claim follows. All other technical readiness gates remain. No implementation authorization.

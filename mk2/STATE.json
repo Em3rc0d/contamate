@@ -18,13 +18,13 @@
   "tests_executed": 0,
   "implementation_allowed": false,
   "commercial_allowed": false,
-  "next": "PRE-D_EXTERNAL_ACCEPTANCE_AND_GOLD_FREEZE",
+  "next": "PRE-D_TECHNICAL_ACCEPTANCE_AND_GOLD_FREEZE",
   "blockers": [
-    "Independent exact-package review and qualified accountant acceptance missing; second model family unavailable",
+    "Independent exact-package technical review missing; second model family unavailable",
     "Source-specific rights and project license not cleared",
-    "Five proposed rules not admitted; no independent gold fixtures/labels frozen",
+    "Five proposed technical rules not admitted; independent synthetic gold not frozen",
     "Adapter and resource bounds candidate only; independent approval missing",
-    "Explicit D authorization after prerequisites; MK0/MK1 and normative gates retained"
+    "Explicit D authorization after prerequisites; normative and commercial gates retained"
   ],
   "acquisition_counts": {
     "verified": 29,
@@ -92,7 +92,7 @@
   "pre_d_work_items": [
     {
       "id": "PRE-D-01",
-      "status": "HOLD_EXTERNAL_REVIEW"
+      "status": "HOLD_INDEPENDENT_TECHNICAL_REVIEW"
     },
     {
       "id": "PRE-D-02",
@@ -122,7 +122,7 @@
     "G7": "HOLD"
   },
   "research_exit_assessed_commit": "b410b3118aa46e839f0d4c0aeb2aa90c02c4445b",
-  "pre_d_decision": "MK2-PRE-D-001",
+  "pre_d_decision": "MK2-PRE-D-002",
   "pre_d_closed": 0,
   "proposed_pilot_rules": 5,
   "admitted_pilot_rules": 0,
@@ -130,5 +130,8 @@
   "gold_assigned_fixtures": 0,
   "gold_accepted_labels": 0,
   "gold_frozen": false,
-  "rights_inventory_members_rechecked": 14
+  "rights_inventory_members_rechecked": 14,
+  "scope_decision": "MK2-PRE-D-SCOPE-002",
+  "external_accountant_review": "NOT_PLANNED_BY_USER_DECISION",
+  "professional_accounting_validation": false
 }

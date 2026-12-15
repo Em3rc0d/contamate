@@ -416,7 +416,7 @@
     "overall_held_out_distinct_cases": 20,
     "planned_distinct_cases": 45
   },
-  "custody": "Independent reviewer creates fresh synthetic artifacts; no use of discovery fixtures or published expected answers. Accountant independently validates meaning and labels; reconcile before freeze. Private separate evaluation workspace accessible only to evaluator/custodian; publish hashes and version identifiers, not held-out values to implementer. No client data. One unique input artifact or case bundle per slot; verify uniqueness by canonical case hash; document justified duplicates separately, not counted toward 20.",
+  "custody": "Independent reviewer creates fresh synthetic artifacts; no use of discovery fixtures or published expected answers. Separate independent technical evaluator validates labels against the explicit XML/cardinality or synthetic arithmetic contract; reconcile before freeze. No professional accounting validation or normative labels. Private separate evaluation workspace accessible only to evaluator/custodian; publish hashes and version identifiers, not held-out values to implementer. No client data. One unique input artifact or case bundle per slot; verify uniqueness by canonical case hash; document justified duplicates separately, not counted toward 20.",
   "freeze_manifest_required": [
     "case_id",
     "rule_id_and_revision",
@@ -425,7 +425,7 @@
     "expected_result_sha256",
     "scope_and_source_revision",
     "reviewer_identity_and_role",
-    "accountant_approval",
+    "independent_technical_label_approval",
     "freeze_timestamp",
     "discovery_overlap_check"
   ],
@@ -456,5 +456,8 @@
     "assigned_fixtures": 0,
     "accepted_labels": 0,
     "frozen": 0
-  }
+  },
+  "revision": 1,
+  "authority": "MK2-PRE-D-SCOPE-002",
+  "limitations": "Technical-only synthetic Gold; no accountant certification or legal interpretation. All slots remain unassigned."
 }

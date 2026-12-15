@@ -24,3 +24,6 @@ MK2-C-EXIT-001 closes current bounded research objectives only. Formal design ac
 
 ## PRE-D package prepared
 See decisions/MK2-PRE-D-001.json. Five proposed checks, 45 reserved independent gold slots, adapter and rights assessment. Zero admitted rules or frozen labels. External acceptance HOLD, implementation HOLD.
+
+## Technical scope amendment
+No accountant participation under user direction. MK2-PRE-D-002 controls technical readiness; independent technical review and held-out Gold remain required, normative certification remains held. No D GO.

@@ -1,0 +1,51 @@
+{
+  "id": "MK2-PRE-D-002",
+  "date": "2026-12-15",
+  "baseline_commit": "6c04e90d07ebaa5a8938bfedcf90e26d88e1f5b5",
+  "decision": "HOLD_IMPLEMENTATION_READINESS_PACKAGE_PREPARED",
+  "work_items": [
+    {
+      "id": "PRE-D-01",
+      "status": "HOLD_INDEPENDENT_TECHNICAL_REVIEW",
+      "artifact": "plan/PRE-D-INDEPENDENT-REVIEW.json",
+      "remaining": "Independent technical exact-package review and separate evaluator; no accountant review for technical scope. Second model family availability remains unresolved."
+    },
+    {
+      "id": "PRE-D-02",
+      "status": "PARTIAL_NOTICE_INVENTORY",
+      "artifact": "mining-site/PRE-D-RIGHTS.json",
+      "remaining": "Per-artifact terms and project license approval."
+    },
+    {
+      "id": "PRE-D-03",
+      "status": "PARTIAL_DRAFT_SUBSET_PROTOCOL",
+      "artifacts": [
+        "plan/PRE-D-RULE-SUBSET.json",
+        "test/PRE-D-GOLD-PROTOCOL.json"
+      ],
+      "remaining": "Admission, independent fixtures/labels, review and freeze; 0/45 slots assigned."
+    },
+    {
+      "id": "PRE-D-04",
+      "status": "PARTIAL_ARCHITECTURE_PROPOSED",
+      "artifact": "architecture/PRE-D-ADAPTER.json",
+      "remaining": "Independent acceptance of projection, contracts, resource caps and proof scope."
+    },
+    {
+      "id": "PRE-D-05",
+      "status": "HOLD_DEPENDENCIES",
+      "remaining": "Explicit user implementation authorization only after PRE-D-01–04 and relevant prior gates."
+    }
+  ],
+  "closed_count": 0,
+  "permissions": {
+    "implementation": false,
+    "production_integration": false,
+    "normative_extraction": false,
+    "normative_certification": false,
+    "commercial": false
+  },
+  "next": "Obtain independent technical acceptance, rights decision, architecture acceptance and freeze synthetic technical Gold. Then seek explicit D decision.",
+  "supersedes": "MK2-PRE-D-001",
+  "authority": "MK2-PRE-D-SCOPE-002"
+}
