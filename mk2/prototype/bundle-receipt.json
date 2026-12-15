@@ -1,0 +1,92 @@
+{
+  "status": "PASS",
+  "total": 21,
+  "matched": 21,
+  "rows": [
+    {
+      "id": "Diferencia exacta",
+      "matched": true
+    },
+    {
+      "id": "Importes iguales",
+      "matched": true
+    },
+    {
+      "id": "Moneda ausente",
+      "matched": true
+    },
+    {
+      "id": "Monedas distintas",
+      "matched": true
+    },
+    {
+      "id": "Total duplicado",
+      "matched": true
+    },
+    {
+      "id": "Identificador ausente",
+      "matched": true
+    },
+    {
+      "id": "Relación sin confirmar",
+      "matched": true
+    },
+    {
+      "id": "Versión no soportada",
+      "matched": true
+    },
+    {
+      "id": "tamper_digest",
+      "matched": true
+    },
+    {
+      "id": "tamper_rehash_report",
+      "matched": true
+    },
+    {
+      "id": "foreign_xml_rehashed",
+      "matched": true
+    },
+    {
+      "id": "wrong_version",
+      "matched": true
+    },
+    {
+      "id": "wrong_references",
+      "matched": true
+    },
+    {
+      "id": "foreign_parameter",
+      "matched": true
+    },
+    {
+      "id": "false_certification",
+      "matched": true
+    },
+    {
+      "id": "oversize",
+      "matched": true
+    },
+    {
+      "id": "duplicate",
+      "matched": true
+    },
+    {
+      "id": "nan",
+      "matched": true
+    },
+    {
+      "id": "gui_import",
+      "matched": true
+    },
+    {
+      "id": "gui_rejection_preserves_state",
+      "matched": true
+    },
+    {
+      "id": "import_button_geometry",
+      "matched": true
+    }
+  ],
+  "limitations": "Same engine/runtime exact replay, synthetic generator only; hash detects inconsistency but is not a signature. No manual UX or security certification."
+}

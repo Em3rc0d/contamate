@@ -1,12 +1,13 @@
 """Local synthetic demo. Delegates every verdict to engine.evaluate."""
-import json
+import json, hashlib, platform
+from xml.parsers import expat
 import tkinter as tk
 from tkinter import ttk, filedialog, messagebox
 from xml.sax.saxutils import escape
 from pathlib import Path
 import engine
 
-UI_VERSION = "0.1.0"
+UI_VERSION = "0.1.1"
 TENANT, CONTEXT = "SYN-T", "SYN-C"
 RULE_NAMES = {
     "PD-STRUCT-001": "Identificador de factura",
@@ -82,6 +83,48 @@ def run_case(values):
     manifest=build_manifest(values)
     return manifest,engine.evaluate(manifest,trusted_tenant=TENANT,trusted_context=CONTEXT)
 
+BUNDLE_FORMAT = "contamate.synthetic.case.v1"
+MAX_BUNDLE = 256 * 1024
+def canonical(value):
+    return json.dumps(value,sort_keys=True,ensure_ascii=True,separators=(",",":"),allow_nan=False).encode("utf8")
+def digest(value):return hashlib.sha256(canonical(value)).hexdigest()
+def runtime():
+    return {"engine_version":engine.VERSION,"engine_text_sha256":hashlib.sha256(Path(engine.__file__).read_text(encoding="utf8").encode("utf8")).hexdigest(),"ui_version":UI_VERSION,"python":platform.python_version(),"expat":expat.EXPAT_VERSION}
+def validate_values(values):
+    if not isinstance(values,dict) or set(values)!=set(FIELDS) or any(type(v) is not str for v in values.values()):
+        raise ValueError("Parámetros sintéticos inválidos.")
+    for suffix in ("a","b"):
+        synthetic_xml(values["amount_"+suffix],values["currency_"+suffix],values["fault_"+suffix])
+    if values["mode"] not in MODES or values["mapping"] not in MAPPINGS:raise ValueError("Modo o relación inválidos.")
+def make_bundle(values,manifest,report):
+    validate_values(values)
+    if build_manifest(values)!=manifest:raise ValueError("El caso ya no coincide con la evaluación.")
+    payload={"format":BUNDLE_FORMAT,"certification":"NOT_CERTIFIED","parameters":dict(values),"manifest":manifest,"report":report,"rule_references":RULE_SOURCES,"runtime":runtime()}
+    return {"payload":payload,"sha256":digest(payload)}
+def read_bundle(path):
+    with Path(path).open("rb") as f:raw=f.read(MAX_BUNDLE+1)
+    if len(raw)>MAX_BUNDLE:raise ValueError("Paquete demasiado grande.")
+    def unique(pairs):
+        d={}
+        for k,v in pairs:
+            if k in d:raise ValueError("Clave JSON duplicada.")
+            d[k]=v
+        return d
+    def reject_constant(x):raise ValueError("Constante JSON inválida.")
+    bundle=json.loads(raw,object_pairs_hook=unique,parse_constant=reject_constant)
+    if not isinstance(bundle,dict) or set(bundle)!={"payload","sha256"}:raise ValueError("Formato desconocido.")
+    p=bundle["payload"]
+    if not isinstance(p,dict) or set(p)!={"format","certification","parameters","manifest","report","rule_references","runtime"}:raise ValueError("Contenido incompleto.")
+    if p["format"]!=BUNDLE_FORMAT or p["certification"]!="NOT_CERTIFIED":raise ValueError("Formato o alcance incompatible.")
+    if digest(p)!=bundle["sha256"]:raise ValueError("Integridad SHA-256 incorrecta.")
+    validate_values(p["parameters"])
+    manifest=build_manifest(p["parameters"])
+    if canonical(manifest)!=canonical(p["manifest"]):raise ValueError("El XML no corresponde al generador sintético.")
+    if p["runtime"]!=runtime() or p["rule_references"]!=RULE_SOURCES:raise ValueError("Versión de ejecución o referencias incompatibles.")
+    report=engine.evaluate(manifest,trusted_tenant=TENANT,trusted_context=CONTEXT)
+    if canonical(report)!=canonical(p["report"]):raise ValueError("El informe no coincide con la nueva ejecución.")
+    return p["parameters"],manifest,report
+
 class Demo:
     def __init__(self, root):
         self.root=root
@@ -134,7 +177,8 @@ class Demo:
         self.bframe=self.doc_frame(left,"Documento B","b")
         self.mapping_frame=self.field(left,"Relación","mapping",MAPPINGS)
         self.run_button=ttk.Button(left,text="Ejecutar verificación",style="Primary.TButton",command=self.evaluate);self.run_button.pack(fill="x",pady=(12,5))
-        self.export_button=ttk.Button(left,text="Exportar informe JSON",command=self.export);self.export_button.pack(fill="x")
+        self.export_button=ttk.Button(left,text="Guardar caso reproducible",command=self.export);self.export_button.pack(fill="x")
+        self.import_button=ttk.Button(left,text="Abrir caso guardado",command=self.import_case);self.import_button.pack(fill="x",pady=(5,0))
         ttk.Label(left,text="Solo se generan facturas ficticias. No se admite carga de documentos reales.",wraplength=268,style="Muted.TLabel").pack(anchor="w",pady=(9,0))
         ttk.Label(right,text="Resultado de verificación",style="Section.TLabel").grid(row=0,column=0,sticky="w")
         metrics=ttk.Frame(right);metrics.grid(row=1,column=0,sticky="ew",pady=(8,8))
@@ -240,11 +284,23 @@ class Demo:
         self.text(self.detail,"\n".join(lines))
     def export(self):
         if self.result is None:return
-        path=filedialog.asksaveasfilename(parent=self.root,title="Guardar informe sintético",defaultextension=".json",filetypes=[("JSON","*.json")],initialfile="contamate-synthetic-report.json")
+        path=filedialog.asksaveasfilename(parent=self.root,title="Guardar informe sintético",defaultextension=".json",filetypes=[("JSON","*.json")],initialfile="contamate-synthetic-case.json")
         if not path:return
-        try:Path(path).write_text(json.dumps(self.result,ensure_ascii=False,indent=2)+"\n",encoding="utf8")
-        except OSError as e:messagebox.showerror("No se guardó el informe",str(e),parent=self.root)
-        else:self.info.set("Informe sintético guardado.")
+        try:Path(path).write_text(json.dumps(make_bundle(self.values(),self.manifest,self.result),ensure_ascii=False,indent=2)+"\n",encoding="utf8")
+        except (OSError,ValueError) as e:messagebox.showerror("No se guardó el caso",str(e),parent=self.root)
+        else:self.info.set("Caso reproducible guardado. SHA-256 no equivale a firma.")
+    def import_case(self):
+        path=filedialog.askopenfilename(parent=self.root,title="Abrir caso sintético",filetypes=[("JSON","*.json")])
+        if not path:return
+        try:values,_,_=read_bundle(path)
+        except (OSError,ValueError,TypeError,RecursionError) as e:
+            messagebox.showerror("Caso rechazado",str(e),parent=self.root);return
+        self.loading=True
+        try:
+            for k,v in values.items():self.vars[k].set(v)
+            self.preset.set(next((name for name,items in PRESETS.items() if dict(zip(FIELDS,items))==values),"Caso personalizado"))
+        finally:self.loading=False
+        self.evaluate();self.info.set("Caso reproducido: integridad y resultado coinciden.")
 
 def main():
     root=tk.Tk();Demo(root);root.mainloop()

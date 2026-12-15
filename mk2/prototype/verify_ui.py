@@ -36,7 +36,7 @@ try:
     with tempfile.TemporaryDirectory() as t:
         path=Path(t)/"export.json"
         with patch.object(ui.filedialog,"asksaveasfilename",return_value=str(path)):app.export_button.invoke()
-        test("json_export",json.loads(path.read_text(encoding="utf8"))==app.result)
+        test("json_export",ui.read_bundle(path)[2]==app.result)
     app.vars["amount_a"].set("100.00");root.update()
     test("edit_invalidates",app.result is None and len(app.tree.get_children())==0 and app.export_button.instate(["disabled"]))
     app.run_button.invoke();root.update()

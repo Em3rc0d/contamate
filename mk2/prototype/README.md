@@ -22,3 +22,6 @@ Two documents require explicit pair; reject unknown pair keys. Invalid expected 
 
 ## Local graphical demo (UI v0.1.0)
 On Windows with Python/Tkinter installed, open `Abrir-ContaMate.pyw` (file association permitting), or `py -3 demo_ui.py`. The GUI generates only synthetic XML and delegates all verdicts to engine v0.1.1. Eight presets, editable amounts/currencies/structural faults, single or pair mode, coverage, exact delta, selected evidence, generated XML and JSON export. Changes invalidate stale reports. No external dependencies. Run `py -3 verify_ui.py` in an interactive Windows session; 37/37 widget/geometry checks passed. Manual visual/user acceptance remains open; no production or real records. See MK2-D-LOCAL-DEMO-001.
+
+## Reproducible synthetic cases (UI v0.1.1)
+Guardar caso reproducible exports JSON containing synthetic parameters, generated XML/manifest, engine report, rule references, runtime fingerprint and payload SHA-256. Abrir caso guardado accepts only this format, regenerates synthetic XML, checks integrity and runtime, reruns engine and compares results. A hash is not a signature. Original plain report exports are not bundles. No real XML upload. Run `py -3 verify_ui.py` and `py -3 verify_bundle.py`: 37/37 and 21/21 on Windows. Engine unchanged. Manual acceptance open.

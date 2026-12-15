@@ -1,0 +1,36 @@
+{
+  "id": "MK2-D-LOCAL-DEMO-002",
+  "baseline_commit": "8993a9cab399d59fe804c8b313d90a424b7de0d0",
+  "decision": "REPRODUCIBLE_SYNTHETIC_CASE_BUNDLE_PASS_MANUAL_ACCEPTANCE_OPEN",
+  "ui_version": "0.1.1",
+  "engine_version": "0.1.1",
+  "scope": "Local synthetic demo only; no change to engine or actual-document ingestion.",
+  "bundle_format": "contamate.synthetic.case.v1",
+  "contents": [
+    "Synthetic form parameters",
+    "Generated XML and manifest",
+    "Engine result and evidence",
+    "Rule references",
+    "Engine version and normalized source text SHA-256",
+    "Python and Expat versions",
+    "Payload SHA-256"
+  ],
+  "verification": "Strict bounded JSON; duplicate and nonfinite rejection; recompute checksum; regenerate synthetic manifest from bounded form inputs and compare; require same runtime and rule references; rerun engine and compare exact result. SHA-256 is not signature/authenticity or a security certificate. A malicious actor can construct a new internally consistent synthetic case. Legacy plain report is not an importable bundle.",
+  "validation": {
+    "ui_checks": 37,
+    "ui_matched": 37,
+    "bundle_checks": 21,
+    "bundle_matched": 21,
+    "preset_roundtrips": 8,
+    "engine_modified": false,
+    "engine_regressions": "Previously verified at baseline, not re-run in this turn",
+    "old_window_observed_running": true
+  },
+  "limitations": [
+    "Same coordinator and Windows host, automated widget tests not manual UX acceptance.",
+    "Reopen requires matching runtime fingerprint, not cross-version portability.",
+    "Only user-initiated save/open; no default persistence or real invoice ingestion.",
+    "Source text retrieved from isolated host normalized. No rights, normative, security or production certification."
+  ],
+  "next": "User hands-on evaluation; avoid further automatic interface revisions absent a concrete need."
+}
