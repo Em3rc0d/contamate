@@ -31,3 +31,6 @@ Run `py -3 expansion.py expansion-demo-complete.json --tenant SYN-T --context SY
 
 ## Nested profile v0.3.0
 `py -3 nested.py nested-demo.json --tenant SYN-T --context SYN-C --sum-lines` evaluates the opt-in nested profile and explicit local sum. 26 distinct checks available, 25 without sum; actual findings depend on occurrences. Demo 31/31 findings, PASS, line sum 3, header 3, delta 0. `py -3 verify_nested.py` runs 84 checks and eight source mutants. `verify_nested_sources.py` rechecks private archive (13 declarations and six type links). No whole-schema, accounting or tax validation. Existing engine/UI unchanged; no new Lean proof or independent Gold.
+
+## Unified synthetic laboratory v0.1.0
+Open `Abrir-Laboratorio.pyw` on Windows (Python/Tk file association), or `py -3 lab_ui.py`. Select basic, expanded or nested profile and explicitly enable local line sum. Edit up to 32 lines per synthetic document, select controlled faults, filter findings, inspect sources and export/reopen same-runtime bundles. Legacy `Abrir-ContaMate.pyw` and its prior bundle format remain unchanged. `py -3 verify_lab.py` passed 45/45, and previous 331 checks and 28 mutants were replayed successfully on Windows. No actual documents or normative validation. Manual acceptance open.

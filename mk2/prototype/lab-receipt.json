@@ -1,0 +1,188 @@
+{
+  "status": "PASS",
+  "checks": 45,
+  "matched": 45,
+  "rows": [
+    {
+      "id": "catalog_26",
+      "matched": true
+    },
+    {
+      "id": "Suma exacta_stale",
+      "matched": true
+    },
+    {
+      "id": "Suma exacta_status",
+      "matched": true
+    },
+    {
+      "id": "Suma exacta_parity",
+      "matched": true
+    },
+    {
+      "id": "Suma exacta_render",
+      "matched": true
+    },
+    {
+      "id": "Diferencia de líneas_stale",
+      "matched": true
+    },
+    {
+      "id": "Diferencia de líneas_status",
+      "matched": true
+    },
+    {
+      "id": "Diferencia de líneas_parity",
+      "matched": true
+    },
+    {
+      "id": "Diferencia de líneas_render",
+      "matched": true
+    },
+    {
+      "id": "Falta Item_stale",
+      "matched": true
+    },
+    {
+      "id": "Falta Item_status",
+      "matched": true
+    },
+    {
+      "id": "Falta Item_parity",
+      "matched": true
+    },
+    {
+      "id": "Falta Item_render",
+      "matched": true
+    },
+    {
+      "id": "Moneda incompatible_stale",
+      "matched": true
+    },
+    {
+      "id": "Moneda incompatible_status",
+      "matched": true
+    },
+    {
+      "id": "Moneda incompatible_parity",
+      "matched": true
+    },
+    {
+      "id": "Moneda incompatible_render",
+      "matched": true
+    },
+    {
+      "id": "Proveedor duplicado_stale",
+      "matched": true
+    },
+    {
+      "id": "Proveedor duplicado_status",
+      "matched": true
+    },
+    {
+      "id": "Proveedor duplicado_parity",
+      "matched": true
+    },
+    {
+      "id": "Proveedor duplicado_render",
+      "matched": true
+    },
+    {
+      "id": "Comparación de documentos_stale",
+      "matched": true
+    },
+    {
+      "id": "Comparación de documentos_status",
+      "matched": true
+    },
+    {
+      "id": "Comparación de documentos_parity",
+      "matched": true
+    },
+    {
+      "id": "Comparación de documentos_render",
+      "matched": true
+    },
+    {
+      "id": "base_profile",
+      "matched": true
+    },
+    {
+      "id": "expanded_profile",
+      "matched": true
+    },
+    {
+      "id": "nested_profile",
+      "matched": true
+    },
+    {
+      "id": "sum_opt_out",
+      "matched": true
+    },
+    {
+      "id": "add_invalidates",
+      "matched": true
+    },
+    {
+      "id": "add_changes_sum",
+      "matched": true
+    },
+    {
+      "id": "update_line",
+      "matched": true
+    },
+    {
+      "id": "remove_line",
+      "matched": true
+    },
+    {
+      "id": "filter_not_recompute",
+      "matched": true
+    },
+    {
+      "id": "sum_evidence",
+      "matched": true
+    },
+    {
+      "id": "source_catalog",
+      "matched": true
+    },
+    {
+      "id": "xml_hashes",
+      "matched": true
+    },
+    {
+      "id": "save_replay",
+      "matched": true
+    },
+    {
+      "id": "open_restores",
+      "matched": true
+    },
+    {
+      "id": "rehash_tampered_report",
+      "matched": true
+    },
+    {
+      "id": "legacy_still_replays",
+      "matched": true
+    },
+    {
+      "id": "legacy_not_silently_migrated",
+      "matched": true
+    },
+    {
+      "id": "pair_mode",
+      "matched": true
+    },
+    {
+      "id": "geometry_1280x800",
+      "matched": true
+    },
+    {
+      "id": "geometry_1050x740",
+      "matched": true
+    }
+  ],
+  "limitations": "Actual Tk widget tests on Windows, not manual visual/user acceptance. Same coordinator; no independent certification."
+}

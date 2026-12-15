@@ -1,0 +1,65 @@
+{
+  "id": "MK2-E-LAB-003",
+  "date": "2026-12-15",
+  "baseline_commit": "ca22e3b27e4613220a78eb35aaf8af01c791e9a1",
+  "decision": "UNIFIED_SYNTHETIC_LAB_FUNCTIONAL_PASS_MANUAL_ACCEPTANCE_OPEN",
+  "version": "0.1.0",
+  "scope": "Local synthetic laboratory only. Three existing profiles selected explicitly, up to 32 editable lines per document, two synthetic documents with explicit pair mapping, bounded controlled faults, optional local sum, result filtering and rule/source references, reproducible same-runtime bundles. No verdicts calculated by GUI. Prior engines and old launcher untouched.",
+  "profiles": [
+    {
+      "id": "base",
+      "rules": 5
+    },
+    {
+      "id": "expanded",
+      "rules": 17
+    },
+    {
+      "id": "nested",
+      "rules_without_sum": 25,
+      "rules_with_sum": 26
+    }
+  ],
+  "validation": {
+    "lab_checks": 45,
+    "lab_matches": 45,
+    "baseline_checks": 83,
+    "expansion_checks": 106,
+    "nested_checks": 84,
+    "legacy_gui_checks": 37,
+    "legacy_bundle_checks": 21,
+    "total_check_executions": 376,
+    "total_mutants_killed": 28,
+    "total_mutants": 28,
+    "regression_exit": 0,
+    "actual_geometry": [
+      "1280x800",
+      "1050x740"
+    ],
+    "observed_launch": {
+      "pid": 4936,
+      "window_handle": 984978,
+      "running": true
+    }
+  },
+  "correction": "Initial geometry probe did not wait for Windows resize; tightened actual-dimensions assertion and compacted form; final exact dimensions measured. Added lab model fingerprint to bundle runtime.",
+  "bundle": {
+    "format": "contamate.synthetic.lab.v1",
+    "max_bytes": 8388608,
+    "policy": "Strict JSON, payload digest, identical runtime fingerprint, regenerated synthetic manifest and reevaluation; not digital signature or cross-runtime guarantee. Previous contamate.synthetic.case.v1 uses unchanged Abrir-ContaMate.pyw; no silent migration."
+  },
+  "limitations": [
+    "Automated widgets and geometry, not screenshot or manual acceptance.",
+    "Synthetic fixtures only; no actual invoices, full schema validation, independent Gold, new Lean proof or normative certification.",
+    "No product code, commercial release or rights clearance; current rules remain experimental.",
+    "The three profile counts are distinct rule types; executed finding counts depend on occurrence and mode."
+  ],
+  "next": "End iterative interface expansion by default. Assess source-grounded Peruvian normative research feasibility and explicit scope authorization before extracting new statutory rules.",
+  "permissions": {
+    "isolated_synthetic_lab": true,
+    "normative_extraction": false,
+    "normative_certification": false,
+    "production_integration": false,
+    "commercial": false
+  }
+}

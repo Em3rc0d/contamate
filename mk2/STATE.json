@@ -1,6 +1,6 @@
 {
   "phase": "MK2-E-EXPERIMENTAL",
-  "status": "NESTED_ARITHMETIC_PROFILE_PASS_CERTIFICATION_HOLD",
+  "status": "UNIFIED_SYNTHETIC_LAB_FUNCTIONAL_PASS_MANUAL_ACCEPTANCE_OPEN",
   "baseline": "1a3f05f0535920bff3ce2e28f2bac887d21586d7",
   "as_of": "2026-12-15",
   "source_candidates": 13,
@@ -18,7 +18,7 @@
   "tests_executed": 0,
   "implementation_allowed": false,
   "commercial_allowed": false,
-  "next": "MK2-E_PROFILE_CONSOLIDATION_AND_SYNTHETIC_LAB",
+  "next": "MK2_E_NORMATIVE_RESEARCH_SCOPE_GATE",
   "blockers": [
     "Independent technical acceptance and independent Gold not obtained; prototype exception only",
     "Source rights/notice and project license decisions remain open for distribution",
@@ -188,5 +188,18 @@
   "nested_matches": 84,
   "nested_source_mutants": 8,
   "nested_source_mutants_killed": 8,
-  "nested_regression_replay": "PASS_83_BASELINE_106_EXPANSION_CHECKS"
+  "nested_regression_replay": "PASS_83_BASELINE_106_EXPANSION_CHECKS",
+  "lab_version": "0.1.0",
+  "lab_decision": "MK2-E-LAB-003",
+  "lab_profiles": 3,
+  "lab_distinct_checks_available": 26,
+  "lab_checks": 45,
+  "lab_matches": 45,
+  "lab_regression_checks": 331,
+  "lab_regression_matches": 331,
+  "lab_total_check_executions": 376,
+  "lab_mutants_detected": 28,
+  "lab_launch_observed": true,
+  "lab_manual_acceptance": false,
+  "lab_bundle_format": "contamate.synthetic.lab.v1"
 }
