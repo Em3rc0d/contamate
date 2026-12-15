@@ -1,7 +1,7 @@
 {
   "id": "CONTAMATE-TECH-ONTOLOGY",
-  "revision": 2,
-  "status": "REVISED_DRAFT_RESEARCH_PROBES_ONLY",
+  "revision": 3,
+  "status": "REVISED_DRAFT_REFERENCE_MODEL_PROBED",
   "scope": "MK2-PILOT-TECH-001",
   "namespaces": {
     "inv": "urn:oasis:names:specification:ubl:schema:xsd:Invoice-2",
@@ -36,7 +36,9 @@
         "expanded_qname",
         "presence_status",
         "indexed_locator",
-        "normalized_projection?"
+        "normalized_projection?",
+        "locator_scheme_version",
+        "parser_version"
       ],
       "relations": [
         "supports Fact"
@@ -53,7 +55,8 @@
         "document_currency?",
         "invoice_type_code?",
         "ubl_version_id?",
-        "occurrence_id"
+        "occurrence_id",
+        "locator_scheme_version"
       ],
       "relations": [
         "1 supplier_role: PartyRole",
@@ -245,7 +248,9 @@
         "certification_status",
         "assertion_revision",
         "applicability",
-        "evidence_refs"
+        "evidence_refs",
+        "subject_id",
+        "comparison_context_id"
       ],
       "relations": [
         "references CandidateAssertion",
@@ -370,9 +375,10 @@
     "Schema cardinality only within parent; absence of parent is not a pass of whole invoice.",
     "No default amount, currency or identification.",
     "Document graph is an observed projection, not a constructor that fills missing required fields. Public knowledge definitions have no tenant data; private findings scoped to tenant. Placeholder nested concepts are opaque observed nodes, not new certified schema claims.",
-    "Typed edges govern scope; inverse traversal from public metadata to private nodes forbidden. Occurrence locators are evidence, not automatic subject alignment. This is not an authorization implementation."
+    "Typed edges govern scope; inverse traversal from public metadata to private nodes forbidden. Occurrence locators are evidence, not automatic subject alignment. This is not an authorization implementation.",
+    "Locators have explicit scheme/version; expected finding identity includes assertion revision and subject/context. No public-to-private reverse traversal; runtime enforcement unproven."
   ],
-  "contract": "LOCAL-CONTRACT-V1.1",
+  "contract": "LOCAL-CONTRACT-V1.2",
   "applicability_states": [
     "APPLIES",
     "DOES_NOT_APPLY",

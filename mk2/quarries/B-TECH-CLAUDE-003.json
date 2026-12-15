@@ -1,0 +1,30 @@
+{
+  "id": "B-TECH-CLAUDE-003",
+  "status": "PARTIAL_DESIGN_SUMMARY_ONLY",
+  "session_id": "474c805c-5b3c-4663-8461-4da10e228e5b",
+  "model_reported": "claude-opus-5-5",
+  "raw_transcript_sha256": "91b3ab3050ea5694ecca6eb128d7af382c03e0b3e0183013488bd4e5f0f971bd",
+  "raw_transcript_bytes": 11840,
+  "reported_cost_usd": 0.0749658,
+  "actual_charge": "UNKNOWN",
+  "scope": "summary of V1 plus planned V1.1 clarifications; no direct review of repo or source bytes",
+  "findings": [
+    {
+      "id": "clarifications",
+      "resolution": "V1.1 persisted explicit scope/coverage/presence/subject rules; V1.2 refines coverage"
+    },
+    {
+      "id": "key",
+      "resolution": "V1.1 already explicitly forbids normalization and Cc/Cf/Cs; supplemental Unicode cases added"
+    },
+    {
+      "id": "money precedence",
+      "resolution": "V1.2 specifies priority and combined-condition cases"
+    },
+    {
+      "id": "aggregate coverage",
+      "resolution": "V1.2 rejects empty config, revision/subject/context mismatch, tracks completeness separately from FAIL"
+    }
+  ],
+  "remaining": "Reviewer has not assessed actual V1.2 or accepted it. No second independent family."
+}

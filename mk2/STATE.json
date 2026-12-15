@@ -1,6 +1,6 @@
 {
   "phase": "MK2-B-TECH-R1-ACCEPTANCE",
-  "status": "REFERENCE_MODEL_PASS_INDEPENDENT_ACCEPTANCE_HOLD",
+  "status": "REFERENCE_MODEL_PASS_REVISED_CONTRACT_INDEPENDENT_ACCEPTANCE_HOLD",
   "baseline": "1a3f05f0535920bff3ce2e28f2bac887d21586d7",
   "as_of": "2026-12-15",
   "source_candidates": 13,
@@ -14,17 +14,17 @@
   "pinned_sources": 29,
   "extracted_rules": 0,
   "certified_rules": 0,
-  "independent_reviews": 2,
+  "independent_reviews": 3,
   "tests_executed": 0,
   "implementation_allowed": false,
   "commercial_allowed": false,
-  "next": "MK2-B-TECH-R1-ACCEPTANCE",
+  "next": "INDEPENDENT_ACCEPTANCE_OR_EXPLICIT_RESEARCH_GATE_DECISION",
   "blockers": [
-    "independent design re-review dispatched; return not yet verified",
+    "Claude review of design summary PARTIAL; actual V1.2 not independently reaccepted",
     "second independent model family unavailable",
     "source review incomplete and source-specific rights",
-    "formal bounds and gold corpus not frozen; runtime security untested",
-    "normative track open and SUNAT schemas unavailable",
+    "formal bounds, frozen gold corpus and runtime security untested",
+    "normative track open; SUNAT schemas unavailable",
     "existing MK0/MK1 acceptance"
   ],
   "acquisition_counts": {
@@ -37,7 +37,7 @@
   "normative_extraction_allowed": false,
   "technical_extraction_observations": 31,
   "technical_candidate_assertions": 40,
-  "technical_ontology": "REVISION_2_DRAFT",
+  "technical_ontology": "REVISION_3_DRAFT",
   "independent_reviews_accepted": 0,
   "independent_review_families_completed": 1,
   "technical_review_comparison": {
@@ -49,9 +49,12 @@
   "exploratory_xsd_unique_instances": 15,
   "exploratory_xsd_expected_matches": 16,
   "schema_compiled": true,
-  "documented_design_corrections": 11,
+  "documented_design_corrections": 14,
   "design_regressions_executed": 8,
-  "semantic_contract": "LOCAL-CONTRACT-V1.1",
+  "semantic_contract": "LOCAL-CONTRACT-V1.2",
   "reference_model_cases": 105,
-  "reference_model_matches": 105
+  "reference_model_matches": 105,
+  "supplemental_reference_model_cases": 34,
+  "supplemental_reference_model_matches": 34,
+  "reference_model_baseline_revision": "V1.1"
 }

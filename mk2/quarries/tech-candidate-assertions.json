@@ -902,12 +902,12 @@
       "level": "L1",
       "statement": "Synthetic comparison key is nonunique, separate from occurrence identity; explicit tenant, period, kind, issuer and recipient scheme authority/scheme/value, and document ID.",
       "source": {
-        "id": "LOCAL-CONTRACT-V1.1",
-        "locator": "design/LOCAL_CONTRACT_V1_1.json; inherits design/LOCAL_CONTRACT_V1.json"
+        "id": "LOCAL-CONTRACT-V1.2",
+        "locator": "design/LOCAL_CONTRACT_V1_2.json; inherits V1.1 and V1"
       },
       "counterexample": "Same document ID from different issuer, scheme or tenant must not merge.",
       "status": "CANDIDATE_NOT_CERTIFIED",
-      "revision": 2
+      "revision": 3
     },
     {
       "id": "TECH-LOCAL-002",
@@ -915,12 +915,12 @@
       "level": "L1",
       "statement": "Only unique eligible candidates per side/context may compare. Missing => UNKNOWN; ambiguity => REQUIRES_REVIEW; identical occurrence grouped within side/context only, retain ingestion events.",
       "source": {
-        "id": "LOCAL-CONTRACT-V1.1",
-        "locator": "design/LOCAL_CONTRACT_V1_1.json; inherits design/LOCAL_CONTRACT_V1.json"
+        "id": "LOCAL-CONTRACT-V1.2",
+        "locator": "design/LOCAL_CONTRACT_V1_2.json; inherits V1.1 and V1"
       },
       "counterexample": "Two invoices with same key but different values must not silently choose first.",
       "status": "CANDIDATE_NOT_CERTIFIED",
-      "revision": 2
+      "revision": 3
     },
     {
       "id": "TECH-LOCAL-003",
@@ -928,12 +928,12 @@
       "level": "L2",
       "statement": "Exact decimal comparison only for valid present values with aligned amount kind, currency, subject and context; no rounding or statutory inference.",
       "source": {
-        "id": "LOCAL-CONTRACT-V1.1",
-        "locator": "design/LOCAL_CONTRACT_V1_1.json; inherits design/LOCAL_CONTRACT_V1.json"
+        "id": "LOCAL-CONTRACT-V1.2",
+        "locator": "design/LOCAL_CONTRACT_V1_2.json; inherits V1.1 and V1"
       },
       "counterexample": "1.000 versus 1.00 equal in value; 1.001 versus 1.00 not equal; 1 PEN and 1 USD not comparable.",
       "status": "CANDIDATE_NOT_CERTIFIED",
-      "revision": 2
+      "revision": 3
     },
     {
       "id": "TECH-LOCAL-004",
@@ -941,12 +941,12 @@
       "level": "L2",
       "statement": "For eligible exact rational amounts a,b, delta=a-b; equality iff delta=0. Candidate invariant; no Lean proof.",
       "source": {
-        "id": "LOCAL-CONTRACT-V1.1",
-        "locator": "design/LOCAL_CONTRACT_V1_1.json; inherits design/LOCAL_CONTRACT_V1.json"
+        "id": "LOCAL-CONTRACT-V1.2",
+        "locator": "design/LOCAL_CONTRACT_V1_2.json; inherits V1.1 and V1"
       },
       "counterexample": "Rounded difference can be zero for distinct amounts; binary float can yield nonzero for exact equality.",
       "status": "CANDIDATE_NOT_CERTIFIED",
-      "revision": 2
+      "revision": 3
     }
   ]
 }

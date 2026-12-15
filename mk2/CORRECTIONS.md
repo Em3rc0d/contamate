@@ -17,3 +17,8 @@ No MK2 defects or corrections recorded yet. Do not interpret as absence of defec
 - **CORR-MK2-009 (BLOCKER)** — Count-based aggregate can confuse duplicate with missing coverage. Explicit expected rule/subject ID set and exactly one well-formed finding per ID. REG-GRAPH-001; reference-model cases matched; runtime and independent closure open.
 - **CORR-MK2-010 (BLOCKER)** — Public definitions linked to tenant observations may expose private reverse edges. Separate public metadata source artifacts/observations; directed private-to-public references only. REG-TENANT-001; reference-model cases matched; runtime and independent closure open.
 - **CORR-MK2-011 (IMPROVEMENT)** — Repeated XML locator index not sufficient subject identity; PRESENT may be unvalidated. Explicit subject alignment and valid parse eligibility; fail closed for inconsistent input. REG-MONEY-001; reference-model cases matched; runtime and independent closure open.
+
+## Independent re-review reconciliation
+- **CORR-MK2-012** — Exact Unicode token boundaries clarified and tested against format/whitespace/surrogates; no normalization.
+- **CORR-MK2-013** — Conflict vs incompatibility precedence explicit; tested in supplemental model.
+- **CORR-MK2-014** — Empty expected configuration is incomplete; versioned subject/context keys required; fail and coverage reported separately. Supplemental model probes pass. No independent acceptance or production verification.

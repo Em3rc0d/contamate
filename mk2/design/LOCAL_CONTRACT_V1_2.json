@@ -1,0 +1,20 @@
+{
+  "id": "LOCAL-CONTRACT-V1.2",
+  "extends": "LOCAL-CONTRACT-V1.1",
+  "status": "REVISED_RESEARCH_DRAFT_NOT_INDEPENDENTLY_ACCEPTED",
+  "scope": "MK2-PILOT-TECH-001",
+  "clarifications": {
+    "context": "Synthetic comparison context is the tuple (trusted tenant, declared YYYY-MM, dataset-pair ID, contract revision). No inference from issue date. A locator carries scheme/version; if locator schemes differ, no automatic occurrence equivalence; require mapping/review. Parser and locator version recorded as provenance.",
+    "key": "Exact Unicode scalar string equality, no NFC/NFD, case folding, trimming, or numeric conversion. Reject Cc, Cf, Cs and leading/trailing Unicode White_Space. In particular reject U+200B, U+FEFF anywhere; reject edge U+00A0 and U+3000. Different valid lexical keys never automatically merge, even if visually similar. No assertion of distinct real business identity.",
+    "money_precedence": [
+      "FAIL_INVALID_INPUT",
+      "REQUIRES_REVIEW_CONFLICT",
+      "UNSUPPORTED_INCOMPATIBILITY",
+      "UNKNOWN_MISSING",
+      "ELIGIBLE_FOR_EXACT_COMPARISON"
+    ],
+    "money_precedence_rationale": "Known invalid input remains a local failure. Explicit metadata/subject conflict requires review before comparing incompatible semantics. Known incompatible kind/currency/context cannot pass. Missing required observation is UNKNOWN. Eligibility is not PASS. Presence-state precedence remains as V1; this order governs additional comparison metadata after PRESENT/PRESENT and valid parse.",
+    "coverage": "Expected configuration must be explicitly supplied, versioned, nonempty and unique. Expected IDs are tuples (assertion ID, assertion revision, subject ID, comparison-context ID). Empty/duplicate/malformed configuration => INCOMPLETE, never NO_APPLICABLE_CHECKS. Exactly one well-formed finding per expected tuple; older revision does not satisfy expected revision. Unexpected, stale, duplicate, malformed or missing findings set coverage_complete=false. Preserve all findings, and report coverage separately. An applicable FAIL in the valid expected set remains FAIL even when coverage is incomplete; unexpected FAIL is retained but not used to assert a failure of the configured set. NO_APPLICABLE_CHECKS is permitted only for a nonempty valid expected set fully covered by NOT_APPLICABLE results. PASS requires complete coverage and nonempty applicable set with all PASS; unresolved results or applicability => INCOMPLETE.",
+    "unchanged": "V1.1 directed public/private scope, valid PRESENT, explicit subject alignment and V1 nonnormative scope remain. Numeric bounds and full date/decimal semantics must be designed at C; no product implementation or certification."
+  }
+}

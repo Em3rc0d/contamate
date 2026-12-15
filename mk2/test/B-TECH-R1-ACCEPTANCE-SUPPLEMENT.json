@@ -1,0 +1,367 @@
+{
+  "status": "SUPPLEMENTAL_REFERENCE_MODEL_PASS",
+  "policy": "LOCAL-CONTRACT-V1.2",
+  "total": 34,
+  "matched": 34,
+  "cases": [
+    {
+      "family": "REG-KEY-001",
+      "id": "NBSP edge",
+      "expected": false,
+      "actual": false,
+      "match": true
+    },
+    {
+      "family": "REG-KEY-001",
+      "id": "ideographic space edge",
+      "expected": false,
+      "actual": false,
+      "match": true
+    },
+    {
+      "family": "REG-KEY-001",
+      "id": "zero-width space",
+      "expected": false,
+      "actual": false,
+      "match": true
+    },
+    {
+      "family": "REG-KEY-001",
+      "id": "BOM/format",
+      "expected": false,
+      "actual": false,
+      "match": true
+    },
+    {
+      "family": "REG-KEY-001",
+      "id": "lone surrogate",
+      "expected": false,
+      "actual": false,
+      "match": true
+    },
+    {
+      "family": "REG-KEY-001",
+      "id": "interior literal space",
+      "expected": true,
+      "actual": true,
+      "match": true
+    },
+    {
+      "family": "REG-KEY-001",
+      "id": "composed",
+      "expected": true,
+      "actual": true,
+      "match": true
+    },
+    {
+      "family": "REG-KEY-001",
+      "id": "decomposed",
+      "expected": true,
+      "actual": true,
+      "match": true
+    },
+    {
+      "family": "REG-KEY-001",
+      "id": "no Unicode normalization",
+      "expected": false,
+      "actual": false,
+      "match": true
+    },
+    {
+      "family": "REG-MONEY-001",
+      "id": "invalid overrides other states",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "match": true
+    },
+    {
+      "family": "REG-MONEY-001",
+      "id": "conflict plus incompatibility",
+      "expected": "REQUIRES_REVIEW",
+      "actual": "REQUIRES_REVIEW",
+      "match": true
+    },
+    {
+      "family": "REG-MONEY-001",
+      "id": "conflict plus missing",
+      "expected": "REQUIRES_REVIEW",
+      "actual": "REQUIRES_REVIEW",
+      "match": true
+    },
+    {
+      "family": "REG-MONEY-001",
+      "id": "incompatibility plus missing",
+      "expected": "UNSUPPORTED",
+      "actual": "UNSUPPORTED",
+      "match": true
+    },
+    {
+      "family": "REG-MONEY-001",
+      "id": "missing only",
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN",
+      "match": true
+    },
+    {
+      "family": "REG-MONEY-001",
+      "id": "no blocker",
+      "expected": "ELIGIBLE_NOT_PASS",
+      "actual": "ELIGIBLE_NOT_PASS",
+      "match": true
+    },
+    {
+      "family": "REG-GRAPH-001",
+      "id": "empty configuration",
+      "expected": {
+        "status": "INCOMPLETE",
+        "coverage_complete": false,
+        "findings_retained": 0
+      },
+      "actual": {
+        "status": "INCOMPLETE",
+        "coverage_complete": false,
+        "findings_retained": 0
+      },
+      "match": true
+    },
+    {
+      "family": "REG-GRAPH-001",
+      "id": "missing configuration",
+      "expected": {
+        "status": "INCOMPLETE",
+        "coverage_complete": false,
+        "findings_retained": 0
+      },
+      "actual": {
+        "status": "INCOMPLETE",
+        "coverage_complete": false,
+        "findings_retained": 0
+      },
+      "match": true
+    },
+    {
+      "family": "REG-GRAPH-001",
+      "id": "duplicate configured tuple",
+      "expected": {
+        "status": "INCOMPLETE",
+        "coverage_complete": false,
+        "findings_retained": 1
+      },
+      "actual": {
+        "status": "INCOMPLETE",
+        "coverage_complete": false,
+        "findings_retained": 1
+      },
+      "match": true
+    },
+    {
+      "family": "REG-GRAPH-001",
+      "id": "wrong configured revision",
+      "expected": {
+        "status": "INCOMPLETE",
+        "coverage_complete": false,
+        "findings_retained": 1
+      },
+      "actual": {
+        "status": "INCOMPLETE",
+        "coverage_complete": false,
+        "findings_retained": 1
+      },
+      "match": true
+    },
+    {
+      "family": "REG-GRAPH-001",
+      "id": "wrong subject",
+      "expected": {
+        "status": "INCOMPLETE",
+        "coverage_complete": false,
+        "findings_retained": 1
+      },
+      "actual": {
+        "status": "INCOMPLETE",
+        "coverage_complete": false,
+        "findings_retained": 1
+      },
+      "match": true
+    },
+    {
+      "family": "REG-GRAPH-001",
+      "id": "wrong context",
+      "expected": {
+        "status": "INCOMPLETE",
+        "coverage_complete": false,
+        "findings_retained": 1
+      },
+      "actual": {
+        "status": "INCOMPLETE",
+        "coverage_complete": false,
+        "findings_retained": 1
+      },
+      "match": true
+    },
+    {
+      "family": "REG-GRAPH-001",
+      "id": "unexpected result",
+      "expected": {
+        "status": "INCOMPLETE",
+        "coverage_complete": false,
+        "findings_retained": 2
+      },
+      "actual": {
+        "status": "INCOMPLETE",
+        "coverage_complete": false,
+        "findings_retained": 2
+      },
+      "match": true
+    },
+    {
+      "family": "REG-GRAPH-001",
+      "id": "duplicate cannot cover missing",
+      "expected": {
+        "status": "INCOMPLETE",
+        "coverage_complete": false,
+        "findings_retained": 2
+      },
+      "actual": {
+        "status": "INCOMPLETE",
+        "coverage_complete": false,
+        "findings_retained": 2
+      },
+      "match": true
+    },
+    {
+      "family": "REG-GRAPH-001",
+      "id": "fail plus missing",
+      "expected": {
+        "status": "FAIL",
+        "coverage_complete": false,
+        "findings_retained": 1
+      },
+      "actual": {
+        "status": "FAIL",
+        "coverage_complete": false,
+        "findings_retained": 1
+      },
+      "match": true
+    },
+    {
+      "family": "REG-GRAPH-001",
+      "id": "fail plus abstention",
+      "expected": {
+        "status": "FAIL",
+        "coverage_complete": true,
+        "findings_retained": 2
+      },
+      "actual": {
+        "status": "FAIL",
+        "coverage_complete": true,
+        "findings_retained": 2
+      },
+      "match": true
+    },
+    {
+      "family": "REG-GRAPH-001",
+      "id": "unexpected fail retained but not configured failure",
+      "expected": {
+        "status": "INCOMPLETE",
+        "coverage_complete": false,
+        "findings_retained": 2
+      },
+      "actual": {
+        "status": "INCOMPLETE",
+        "coverage_complete": false,
+        "findings_retained": 2
+      },
+      "match": true
+    },
+    {
+      "family": "REG-GRAPH-001",
+      "id": "complete no applicable checks",
+      "expected": {
+        "status": "NO_APPLICABLE_CHECKS",
+        "coverage_complete": true,
+        "findings_retained": 1
+      },
+      "actual": {
+        "status": "NO_APPLICABLE_CHECKS",
+        "coverage_complete": true,
+        "findings_retained": 1
+      },
+      "match": true
+    },
+    {
+      "family": "REG-GRAPH-001",
+      "id": "complete pass",
+      "expected": {
+        "status": "PASS",
+        "coverage_complete": true,
+        "findings_retained": 1
+      },
+      "actual": {
+        "status": "PASS",
+        "coverage_complete": true,
+        "findings_retained": 1
+      },
+      "match": true
+    },
+    {
+      "family": "REG-GRAPH-001",
+      "id": "complete unknown",
+      "expected": {
+        "status": "INCOMPLETE",
+        "coverage_complete": true,
+        "findings_retained": 1
+      },
+      "actual": {
+        "status": "INCOMPLETE",
+        "coverage_complete": true,
+        "findings_retained": 1
+      },
+      "match": true
+    },
+    {
+      "family": "REG-GRAPH-001",
+      "id": "malformed applicable result",
+      "expected": {
+        "status": "INCOMPLETE",
+        "coverage_complete": false,
+        "findings_retained": 1
+      },
+      "actual": {
+        "status": "INCOMPLETE",
+        "coverage_complete": false,
+        "findings_retained": 1
+      },
+      "match": true
+    },
+    {
+      "family": "REG-IDENTITY-001",
+      "id": "locator version not silently merged",
+      "expected": false,
+      "actual": false,
+      "match": true
+    },
+    {
+      "family": "REG-IDENTITY-001",
+      "id": "different dataset pair separate context",
+      "expected": false,
+      "actual": false,
+      "match": true
+    },
+    {
+      "family": "REG-IDENTITY-001",
+      "id": "different period separate context",
+      "expected": false,
+      "actual": false,
+      "match": true
+    },
+    {
+      "family": "REG-IDENTITY-001",
+      "id": "different contract separate context",
+      "expected": false,
+      "actual": false,
+      "match": true
+    }
+  ],
+  "limitations": "Coordinator research model only; no product or independently frozen gold, no legal proof."
+}
