@@ -13,3 +13,6 @@ Presence and applicability are separate. A comparison with two PRESENT observati
 
 ## Revision 2 — acceptance draft
 LOCAL_CONTRACT_V1_1.json clarifies scope, coverage and alignment. PublicSourceArtifact/PublicSourceObservation separate from private tenant evidence. Typed directed edges are authoritative for the research model; no reverse public-to-private traversal. All findings remain draft; no runtime or formal certification.
+
+## Revision 3 — acceptance reconciliation
+LOCAL_CONTRACT_V1_2.json adds explicit comparison-context and locator versioning, exact Unicode policy, metadata conflict precedence and versioned expected-coverage semantics. Empty configuration is INCOMPLETE. Report coverage separately even when FAIL. The V1.2 supplemental research probe reproduced 34/34; independent acceptance remains open.

@@ -8,3 +8,7 @@ Reproduction: node mk2/test/research/acceptance_probe.mjs (Node supporting BigIn
 
 ## Supplemental reconciliation
 Claude returned PARTIAL (summary only). V1.2 addresses the four listed design points, with 34/34 additional research checks. V1.1 baseline 105 checks remains historical; empty-set expectation superseded by V1.2. Do not sum as a single suite for one revision. Reviewer has not accepted V1.2. The original Node reproduction attempt hit Windows command-length limit, then an isolated sparse clone was attempted; no successful external reproduction asserted yet. No product changes. No normative or implementation gate authorization.
+
+## Windows reproduction — PASS
+
+Both separate reference probes reproduced exactly in Node v24.11.1, exit 0 and JSON result identical to recorded receipt. Baseline V1.1 pinned clone at a56364c (105/105); supplemental V1.2 files retrieved from c96e9e6 (34/34). Prior command-length failure superseded. This does not constitute a consolidated suite for V1.2 or third-party verification. No further automatic agent retries; obtain independent acceptance of actual V1.2 and remaining source review, or an explicit documented research-only gate decision. Implementation and normative certification remain held.

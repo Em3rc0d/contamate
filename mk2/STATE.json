@@ -56,5 +56,9 @@
   "reference_model_matches": 105,
   "supplemental_reference_model_cases": 34,
   "supplemental_reference_model_matches": 34,
-  "reference_model_baseline_revision": "V1.1"
+  "reference_model_baseline_revision": "V1.1",
+  "reference_model_reproduction": "PASS_TWO_SEPARATE_REVISIONS",
+  "reference_model_reproduction_runs": 2,
+  "second_reviewer_family_available": false,
+  "formal_design_gate": "HOLD_UNTIL_INDEPENDENT_ACCEPTANCE_OR_EXPLICIT_RESEARCH_ONLY_SCOPE_DECISION"
 }

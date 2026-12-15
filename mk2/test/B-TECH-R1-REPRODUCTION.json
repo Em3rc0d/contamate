@@ -1,0 +1,26 @@
+{
+  "as_of": "2026-12-15",
+  "status": "PASS_SEPARATE_RESEARCH_PROBES",
+  "node": "v24.11.1",
+  "runs": [
+    {
+      "revision": "V1.1",
+      "commit": "a56364ce9f81be5468b8be56343966227d0cf752",
+      "method": "isolated sparse clone pinned HEAD on Windows",
+      "total": 105,
+      "matched": 105,
+      "exit_code": 0,
+      "json_receipt_identical": true
+    },
+    {
+      "revision": "V1.2 supplemental",
+      "commit": "c96e9e69ff182011685db4bf959f479dcde0b5ec",
+      "method": "three versioned files retrieved via GitHub and written to isolated Windows research folder; Node execution",
+      "total": 34,
+      "matched": 34,
+      "exit_code": 0,
+      "json_receipt_identical": true
+    }
+  ],
+  "limitations": "Two historical revisions; no single consolidated V1.2 suite. V1.1 empty-configuration result superseded. Reproduction by same coordinator on authorized host; not independent third-party validation. No runtime security or tax proof."
+}
