@@ -1,0 +1,53 @@
+{
+  "id": "MK2-E-TECH-NESTED-002",
+  "baseline_commit": "1e8fc6a8a75c6c8953ed6def6b978d5860fa8323",
+  "date": "2026-12-15",
+  "decision": "NESTED_EXPERIMENTAL_PROFILE_PASS_CERTIFICATION_HOLD",
+  "profile": "MK2-E-TECH-002",
+  "profile_version": "0.3.0",
+  "authority": "User authorized nested occurrence and arithmetic expansion within existing isolated synthetic scope.",
+  "catalog_sha256": "bee49f93fb14db2f35b5b836c208190721d2aaad69ecaaf899b3a7275554d798",
+  "counts": {
+    "prior_distinct_checks": 17,
+    "new_cardinality_checks": 8,
+    "new_local_arithmetic_checks": 1,
+    "max_distinct_checks_enabled": 26,
+    "distinct_checks_without_sum": 25,
+    "source_declarations_matched": 13,
+    "source_type_links": 6,
+    "nested_checks": 84,
+    "nested_matches": 84,
+    "nested_mutants": 8,
+    "nested_mutants_killed": 8,
+    "baseline_replay_checks": 83,
+    "baseline_replay_mutants_killed": 13,
+    "expansion_replay_checks": 106,
+    "expansion_replay_mutants_killed": 7,
+    "certified_rules": 0
+  },
+  "design": "Separate opt-in profile; direct QName checks per indexed occurrence subject, supplier/customer and identification paths, unresolved or absent parent placeholders. Bounded 32 lines or identifications per path; cap and rejected document prevent claiming complete discovery, expected count lower bound. Exact integer aligned sum compares direct line LineExtensionAmount to header LineExtensionAmount only with explicit --sum-lines and compatible currency. No implicit zero, no payable/tax inference. Source references are structural only; sum is local synthetic assertion. Source types and declarations checked against local pinned archive.",
+  "demo": {
+    "aggregate": "PASS",
+    "expected": 31,
+    "findings": 31,
+    "coverage_complete": true,
+    "line_sum": "3",
+    "header": "3",
+    "difference": "0"
+  },
+  "correction": "Initial 82/82 checks, 7/8 mutants detected; first-role mutant survived. Added duplicate-role identification witness and cap coverage regression; adjusted coverage semantics at occurrence limit. Final 84/84, 8/8. No errors counted as kills.",
+  "limitations": [
+    "No independent Gold, professional review, legal rights clearance or full XSD validation.",
+    "No new Lean proof of sum or runtime linkage. Fraction/DOM separate algorithms under same coordinator.",
+    "CLI only; previous GUI/bundles and profiles remain intact. Report coverage concerns selected checks, not all invoice properties.",
+    "No real records, statutory accounting or tax computation, production integration or commercial authorization."
+  ],
+  "permissions": {
+    "isolated_synthetic_profile": true,
+    "production_integration": false,
+    "normative_extraction": false,
+    "normative_certification": false,
+    "commercial": false
+  },
+  "next": "Consolidate profiles into a usable synthetic rule laboratory and evaluate explicit scope before normative research; do not claim accounting certification."
+}

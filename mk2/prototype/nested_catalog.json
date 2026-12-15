@@ -1,0 +1,271 @@
+{
+  "format": "contamate.experimental.nested.v1",
+  "profile": "MK2-E-TECH-002",
+  "baseline_commit": "1e8fc6a8a75c6c8953ed6def6b978d5860fa8323",
+  "rules": [
+    {
+      "id": "E-TECH-XSD-011",
+      "revision": 1,
+      "candidate": "TECH-XSD-011",
+      "parent_type": "CustomerPartyType",
+      "child_ref": "cac:Party",
+      "cardinality": {
+        "min": 0,
+        "max": 1
+      },
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+        "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+        "locator": "xs:schema/xs:complexType[@name='CustomerPartyType']/xs:sequence/xs:element[@ref='cac:Party']"
+      },
+      "certification": "NOT_CERTIFIED"
+    },
+    {
+      "id": "E-TECH-XSD-012",
+      "revision": 1,
+      "candidate": "TECH-XSD-012",
+      "parent_type": "InvoiceLineType",
+      "child_ref": "cbc:ID",
+      "cardinality": {
+        "min": 1,
+        "max": 1
+      },
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+        "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+        "locator": "xs:schema/xs:complexType[@name='InvoiceLineType']/xs:sequence/xs:element[@ref='cbc:ID']"
+      },
+      "certification": "NOT_CERTIFIED"
+    },
+    {
+      "id": "E-TECH-XSD-013",
+      "revision": 1,
+      "candidate": "TECH-XSD-013",
+      "parent_type": "InvoiceLineType",
+      "child_ref": "cbc:InvoicedQuantity",
+      "cardinality": {
+        "min": 0,
+        "max": 1
+      },
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+        "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+        "locator": "xs:schema/xs:complexType[@name='InvoiceLineType']/xs:sequence/xs:element[@ref='cbc:InvoicedQuantity']"
+      },
+      "certification": "NOT_CERTIFIED"
+    },
+    {
+      "id": "E-TECH-XSD-014",
+      "revision": 1,
+      "candidate": "TECH-XSD-014",
+      "parent_type": "InvoiceLineType",
+      "child_ref": "cbc:LineExtensionAmount",
+      "cardinality": {
+        "min": 1,
+        "max": 1
+      },
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+        "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+        "locator": "xs:schema/xs:complexType[@name='InvoiceLineType']/xs:sequence/xs:element[@ref='cbc:LineExtensionAmount']"
+      },
+      "certification": "NOT_CERTIFIED"
+    },
+    {
+      "id": "E-TECH-XSD-016",
+      "revision": 1,
+      "candidate": "TECH-XSD-016",
+      "parent_type": "InvoiceLineType",
+      "child_ref": "cac:Item",
+      "cardinality": {
+        "min": 1,
+        "max": 1
+      },
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+        "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+        "locator": "xs:schema/xs:complexType[@name='InvoiceLineType']/xs:sequence/xs:element[@ref='cac:Item']"
+      },
+      "certification": "NOT_CERTIFIED"
+    },
+    {
+      "id": "E-TECH-XSD-017",
+      "revision": 1,
+      "candidate": "TECH-XSD-017",
+      "parent_type": "InvoiceLineType",
+      "child_ref": "cac:Price",
+      "cardinality": {
+        "min": 0,
+        "max": 1
+      },
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+        "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+        "locator": "xs:schema/xs:complexType[@name='InvoiceLineType']/xs:sequence/xs:element[@ref='cac:Price']"
+      },
+      "certification": "NOT_CERTIFIED"
+    },
+    {
+      "id": "E-TECH-XSD-028",
+      "revision": 1,
+      "candidate": "TECH-XSD-028",
+      "parent_type": "PartyIdentificationType",
+      "child_ref": "cbc:ID",
+      "cardinality": {
+        "min": 1,
+        "max": 1
+      },
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+        "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+        "locator": "xs:schema/xs:complexType[@name='PartyIdentificationType']/xs:sequence/xs:element[@ref='cbc:ID']"
+      },
+      "certification": "NOT_CERTIFIED"
+    },
+    {
+      "id": "E-TECH-XSD-029",
+      "revision": 1,
+      "candidate": "TECH-XSD-029",
+      "parent_type": "SupplierPartyType",
+      "child_ref": "cac:Party",
+      "cardinality": {
+        "min": 0,
+        "max": 1
+      },
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+        "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+        "locator": "xs:schema/xs:complexType[@name='SupplierPartyType']/xs:sequence/xs:element[@ref='cac:Party']"
+      },
+      "certification": "NOT_CERTIFIED"
+    }
+  ],
+  "path_support": [
+    {
+      "id": "E-TECH-XSD-006",
+      "revision": 1,
+      "candidate": "TECH-XSD-006",
+      "parent_type": "InvoiceType",
+      "child_ref": "cac:AccountingSupplierParty",
+      "cardinality": {
+        "min": 1,
+        "max": 1
+      },
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/maindoc/UBL-Invoice-2.1.xsd",
+        "sha256": "40fae8cb436f3a9506d7acce65ba162caef3b0bed4d5cbc0992b2153ded4edf4",
+        "locator": "xs:schema/xs:complexType[@name='InvoiceType']/xs:sequence/xs:element[@ref='cac:AccountingSupplierParty']"
+      },
+      "certification": "NOT_CERTIFIED"
+    },
+    {
+      "id": "E-TECH-XSD-007",
+      "revision": 1,
+      "candidate": "TECH-XSD-007",
+      "parent_type": "InvoiceType",
+      "child_ref": "cac:AccountingCustomerParty",
+      "cardinality": {
+        "min": 1,
+        "max": 1
+      },
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/maindoc/UBL-Invoice-2.1.xsd",
+        "sha256": "40fae8cb436f3a9506d7acce65ba162caef3b0bed4d5cbc0992b2153ded4edf4",
+        "locator": "xs:schema/xs:complexType[@name='InvoiceType']/xs:sequence/xs:element[@ref='cac:AccountingCustomerParty']"
+      },
+      "certification": "NOT_CERTIFIED"
+    },
+    {
+      "id": "E-TECH-XSD-010",
+      "revision": 1,
+      "candidate": "TECH-XSD-010",
+      "parent_type": "InvoiceType",
+      "child_ref": "cac:InvoiceLine",
+      "cardinality": {
+        "min": 1,
+        "max": null
+      },
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/maindoc/UBL-Invoice-2.1.xsd",
+        "sha256": "40fae8cb436f3a9506d7acce65ba162caef3b0bed4d5cbc0992b2153ded4edf4",
+        "locator": "xs:schema/xs:complexType[@name='InvoiceType']/xs:sequence/xs:element[@ref='cac:InvoiceLine']"
+      },
+      "certification": "NOT_CERTIFIED"
+    },
+    {
+      "id": "E-TECH-XSD-026",
+      "revision": 1,
+      "candidate": "TECH-XSD-026",
+      "parent_type": "PartyType",
+      "child_ref": "cac:PartyIdentification",
+      "cardinality": {
+        "min": 0,
+        "max": null
+      },
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+        "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+        "locator": "xs:schema/xs:complexType[@name='PartyType']/xs:sequence/xs:element[@ref='cac:PartyIdentification']"
+      },
+      "certification": "NOT_CERTIFIED"
+    }
+  ],
+  "arithmetic": {
+    "id": "E-LOCAL-SUM-001",
+    "revision": 1,
+    "level": "L2",
+    "authority": "LOCAL_SYNTHETIC_ASSERTION_ONLY",
+    "condition": "Explicit --sum-lines opt-in; one or more direct InvoiceLine, one LegalMonetaryTotal, each selected direct LineExtensionAmount unique/simple, no selected xsi overrides; all values inside BOUNDED_DOMAIN_V0 and same explicit synthetic element currency. Compare sum of line amounts to header LineExtensionAmount; no PayableAmount, tax, rounding or allowance inference.",
+    "source_refs": [
+      {
+        "id": "E-TECH-XSD-014",
+        "revision": 1,
+        "candidate": "TECH-XSD-014",
+        "parent_type": "InvoiceLineType",
+        "child_ref": "cbc:LineExtensionAmount",
+        "cardinality": {
+          "min": 1,
+          "max": 1
+        },
+        "source": {
+          "id": "DOC-038",
+          "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+          "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+          "locator": "xs:schema/xs:complexType[@name='InvoiceLineType']/xs:sequence/xs:element[@ref='cbc:LineExtensionAmount']"
+        },
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "id": "E-TECH-XSD-018",
+        "revision": 1,
+        "candidate": "TECH-XSD-018",
+        "parent_type": "MonetaryTotalType",
+        "child_ref": "cbc:LineExtensionAmount",
+        "cardinality": {
+          "min": 0,
+          "max": 1
+        },
+        "source": {
+          "id": "DOC-038",
+          "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+          "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+          "locator": "xs:schema/xs:complexType[@name='MonetaryTotalType']/xs:sequence/xs:element[@ref='cbc:LineExtensionAmount']"
+        },
+        "certification": "NOT_CERTIFIED"
+      }
+    ],
+    "certification": "NOT_CERTIFIED"
+  }
+}

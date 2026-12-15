@@ -1,0 +1,186 @@
+{
+  "status": "PASS",
+  "matched_declarations": 13,
+  "type_links": {
+    "AccountingSupplierParty": "SupplierPartyType",
+    "AccountingCustomerParty": "CustomerPartyType",
+    "InvoiceLine": "InvoiceLineType",
+    "Party": "PartyType",
+    "PartyIdentification": "PartyIdentificationType",
+    "LegalMonetaryTotal": "MonetaryTotalType"
+  },
+  "rows": [
+    {
+      "candidate": "TECH-XSD-011",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+        "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+        "locator": "xs:schema/xs:complexType[@name='CustomerPartyType']/xs:sequence/xs:element[@ref='cac:Party']"
+      },
+      "cardinality": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    {
+      "candidate": "TECH-XSD-012",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+        "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+        "locator": "xs:schema/xs:complexType[@name='InvoiceLineType']/xs:sequence/xs:element[@ref='cbc:ID']"
+      },
+      "cardinality": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "candidate": "TECH-XSD-013",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+        "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+        "locator": "xs:schema/xs:complexType[@name='InvoiceLineType']/xs:sequence/xs:element[@ref='cbc:InvoicedQuantity']"
+      },
+      "cardinality": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    {
+      "candidate": "TECH-XSD-014",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+        "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+        "locator": "xs:schema/xs:complexType[@name='InvoiceLineType']/xs:sequence/xs:element[@ref='cbc:LineExtensionAmount']"
+      },
+      "cardinality": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "candidate": "TECH-XSD-016",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+        "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+        "locator": "xs:schema/xs:complexType[@name='InvoiceLineType']/xs:sequence/xs:element[@ref='cac:Item']"
+      },
+      "cardinality": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "candidate": "TECH-XSD-017",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+        "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+        "locator": "xs:schema/xs:complexType[@name='InvoiceLineType']/xs:sequence/xs:element[@ref='cac:Price']"
+      },
+      "cardinality": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    {
+      "candidate": "TECH-XSD-028",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+        "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+        "locator": "xs:schema/xs:complexType[@name='PartyIdentificationType']/xs:sequence/xs:element[@ref='cbc:ID']"
+      },
+      "cardinality": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "candidate": "TECH-XSD-029",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+        "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+        "locator": "xs:schema/xs:complexType[@name='SupplierPartyType']/xs:sequence/xs:element[@ref='cac:Party']"
+      },
+      "cardinality": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    {
+      "candidate": "TECH-XSD-006",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/maindoc/UBL-Invoice-2.1.xsd",
+        "sha256": "40fae8cb436f3a9506d7acce65ba162caef3b0bed4d5cbc0992b2153ded4edf4",
+        "locator": "xs:schema/xs:complexType[@name='InvoiceType']/xs:sequence/xs:element[@ref='cac:AccountingSupplierParty']"
+      },
+      "cardinality": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "candidate": "TECH-XSD-007",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/maindoc/UBL-Invoice-2.1.xsd",
+        "sha256": "40fae8cb436f3a9506d7acce65ba162caef3b0bed4d5cbc0992b2153ded4edf4",
+        "locator": "xs:schema/xs:complexType[@name='InvoiceType']/xs:sequence/xs:element[@ref='cac:AccountingCustomerParty']"
+      },
+      "cardinality": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "candidate": "TECH-XSD-010",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/maindoc/UBL-Invoice-2.1.xsd",
+        "sha256": "40fae8cb436f3a9506d7acce65ba162caef3b0bed4d5cbc0992b2153ded4edf4",
+        "locator": "xs:schema/xs:complexType[@name='InvoiceType']/xs:sequence/xs:element[@ref='cac:InvoiceLine']"
+      },
+      "cardinality": {
+        "min": 1,
+        "max": null
+      }
+    },
+    {
+      "candidate": "TECH-XSD-026",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+        "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+        "locator": "xs:schema/xs:complexType[@name='PartyType']/xs:sequence/xs:element[@ref='cac:PartyIdentification']"
+      },
+      "cardinality": {
+        "min": 0,
+        "max": null
+      }
+    },
+    {
+      "candidate": "TECH-XSD-018",
+      "source": {
+        "id": "DOC-038",
+        "member": "xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+        "sha256": "939172ad8dd057cd403e7f763f6532184dd5ed4b9de24c42ebb35db4792ba613",
+        "locator": "xs:schema/xs:complexType[@name='MonetaryTotalType']/xs:sequence/xs:element[@ref='cbc:LineExtensionAmount']"
+      },
+      "cardinality": {
+        "min": 0,
+        "max": 1
+      }
+    }
+  ],
+  "archive_sha256": "60b80d76394a8a2add90723ecb8e0e2e9d826775de9749df37a72d60703f86ed",
+  "catalog_sha256": "bee49f93fb14db2f35b5b836c208190721d2aaad69ecaaf899b3a7275554d798",
+  "limitation": "Source declarations and type links, not full instance validation or normative authority for the sum assertion."
+}

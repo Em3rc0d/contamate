@@ -1,0 +1,442 @@
+{
+  "status": "PASS",
+  "checks": 84,
+  "matched": 84,
+  "rows": [
+    {
+      "id": "E-TECH-XSD-011_direct_0",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-011_direct_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-011_direct_2",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-011_direct_3",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-011_wrong_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-011_nested_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-011_override_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-012_direct_0",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-012_direct_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-012_direct_2",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-012_direct_3",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-012_wrong_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-012_nested_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-012_override_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-013_direct_0",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-013_direct_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-013_direct_2",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-013_direct_3",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-013_wrong_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-013_nested_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-013_override_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-014_direct_0",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-014_direct_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-014_direct_2",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-014_direct_3",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-014_wrong_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-014_nested_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-014_override_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-016_direct_0",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-016_direct_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-016_direct_2",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-016_direct_3",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-016_wrong_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-016_nested_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-016_override_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-017_direct_0",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-017_direct_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-017_direct_2",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-017_direct_3",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-017_wrong_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-017_nested_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-017_override_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-028_direct_0",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-028_direct_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-028_direct_2",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-028_direct_3",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-028_wrong_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-028_nested_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-028_override_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-029_direct_0",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-029_direct_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-029_direct_2",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-029_direct_3",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-029_wrong_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-029_nested_1",
+      "matched": true
+    },
+    {
+      "id": "E-TECH-XSD-029_override_1",
+      "matched": true
+    },
+    {
+      "id": "complete",
+      "matched": true
+    },
+    {
+      "id": "same_lexical_id_distinct_occurrence",
+      "matched": true
+    },
+    {
+      "id": "second_line_failure",
+      "matched": true
+    },
+    {
+      "id": "no_lines",
+      "matched": true
+    },
+    {
+      "id": "duplicate_role",
+      "matched": true
+    },
+    {
+      "id": "duplicate_role_identity_not_resolved",
+      "matched": true
+    },
+    {
+      "id": "duplicate_party_no_first",
+      "matched": true
+    },
+    {
+      "id": "line_cap",
+      "matched": true
+    },
+    {
+      "id": "cap_coverage_unknown",
+      "matched": true
+    },
+    {
+      "id": "identity_cap",
+      "matched": true
+    },
+    {
+      "id": "fraction_0",
+      "matched": true
+    },
+    {
+      "id": "fraction_1",
+      "matched": true
+    },
+    {
+      "id": "fraction_2",
+      "matched": true
+    },
+    {
+      "id": "fraction_3",
+      "matched": true
+    },
+    {
+      "id": "fraction_4",
+      "matched": true
+    },
+    {
+      "id": "fraction_5",
+      "matched": true
+    },
+    {
+      "id": "fraction_6",
+      "matched": true
+    },
+    {
+      "id": "absent_header",
+      "matched": true
+    },
+    {
+      "id": "absent_line_amount",
+      "matched": true
+    },
+    {
+      "id": "different_currency",
+      "matched": true
+    },
+    {
+      "id": "missing_currency",
+      "matched": true
+    },
+    {
+      "id": "invalid_amount",
+      "matched": true
+    },
+    {
+      "id": "scale_overflow",
+      "matched": true
+    },
+    {
+      "id": "duplicate_amount",
+      "matched": true
+    },
+    {
+      "id": "scalar_override",
+      "matched": true
+    },
+    {
+      "id": "explicit_opt_in",
+      "matched": true
+    },
+    {
+      "id": "unresolved_discovery",
+      "matched": true
+    },
+    {
+      "id": "failure_survives_gap",
+      "matched": true
+    }
+  ],
+  "mutants": [
+    {
+      "id": "ignore_min",
+      "status": "KILLED",
+      "witnesses": [
+        "E-TECH-XSD-012_direct_0",
+        "E-TECH-XSD-012_wrong_1",
+        "E-TECH-XSD-012_nested_1",
+        "E-TECH-XSD-014_direct_0",
+        "E-TECH-XSD-014_wrong_1",
+        "E-TECH-XSD-014_nested_1",
+        "E-TECH-XSD-016_direct_0",
+        "E-TECH-XSD-016_wrong_1",
+        "E-TECH-XSD-016_nested_1",
+        "E-TECH-XSD-028_direct_0",
+        "E-TECH-XSD-028_wrong_1",
+        "E-TECH-XSD-028_nested_1",
+        "second_line_failure"
+      ]
+    },
+    {
+      "id": "ignore_max",
+      "status": "KILLED",
+      "witnesses": [
+        "E-TECH-XSD-011_direct_2",
+        "E-TECH-XSD-011_direct_3",
+        "E-TECH-XSD-012_direct_2",
+        "E-TECH-XSD-012_direct_3",
+        "E-TECH-XSD-013_direct_2",
+        "E-TECH-XSD-013_direct_3",
+        "E-TECH-XSD-014_direct_2",
+        "E-TECH-XSD-014_direct_3",
+        "E-TECH-XSD-016_direct_2",
+        "E-TECH-XSD-016_direct_3",
+        "E-TECH-XSD-017_direct_2",
+        "E-TECH-XSD-017_direct_3",
+        "E-TECH-XSD-028_direct_2",
+        "E-TECH-XSD-028_direct_3",
+        "E-TECH-XSD-029_direct_2",
+        "E-TECH-XSD-029_direct_3"
+      ]
+    },
+    {
+      "id": "collapse_occurrences",
+      "status": "KILLED",
+      "witnesses": [
+        "complete",
+        "same_lexical_id_distinct_occurrence",
+        "second_line_failure"
+      ]
+    },
+    {
+      "id": "first_role",
+      "status": "KILLED",
+      "witnesses": [
+        "duplicate_role_identity_not_resolved"
+      ]
+    },
+    {
+      "id": "skip_line",
+      "status": "KILLED",
+      "witnesses": [
+        "complete",
+        "fraction_0",
+        "fraction_1",
+        "fraction_2",
+        "fraction_3",
+        "fraction_4",
+        "fraction_6",
+        "unresolved_discovery"
+      ]
+    },
+    {
+      "id": "no_scale",
+      "status": "KILLED",
+      "witnesses": [
+        "fraction_1",
+        "fraction_2",
+        "fraction_4"
+      ]
+    },
+    {
+      "id": "missing_currency_accepted",
+      "status": "KILLED",
+      "witnesses": [
+        "missing_currency"
+      ]
+    },
+    {
+      "id": "ignore_cap",
+      "status": "KILLED",
+      "witnesses": [
+        "line_cap",
+        "cap_coverage_unknown",
+        "identity_cap"
+      ]
+    }
+  ],
+  "limitations": "Coordinator synthetic tests, separate DOM and Fraction reference; no independent Gold, normative proof or runtime certification."
+}

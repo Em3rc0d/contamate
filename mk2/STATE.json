@@ -1,6 +1,6 @@
 {
   "phase": "MK2-E-EXPERIMENTAL",
-  "status": "KNOWLEDGE_EXPANSION_PROFILE_PASS_CERTIFICATION_HOLD",
+  "status": "NESTED_ARITHMETIC_PROFILE_PASS_CERTIFICATION_HOLD",
   "baseline": "1a3f05f0535920bff3ce2e28f2bac887d21586d7",
   "as_of": "2026-12-15",
   "source_candidates": 13,
@@ -18,7 +18,7 @@
   "tests_executed": 0,
   "implementation_allowed": false,
   "commercial_allowed": false,
-  "next": "MK2-E_NESTED_OCCURRENCE_AND_ARITHMETIC_RULE_EXPANSION",
+  "next": "MK2-E_PROFILE_CONSOLIDATION_AND_SYNTHETIC_LAB",
   "blockers": [
     "Independent technical acceptance and independent Gold not obtained; prototype exception only",
     "Source rights/notice and project license decisions remain open for distribution",
@@ -174,5 +174,19 @@
   "expansion_source_mutants": 7,
   "expansion_source_mutants_killed": 7,
   "expansion_catalog_sha256": "7b95eb28d196673b0f0034c87a51de978256af944ed3d8013571825d895803b5",
-  "expansion_baseline_replay": "PASS_83_CHECKS_13_MUTANTS"
+  "expansion_baseline_replay": "PASS_83_CHECKS_13_MUTANTS",
+  "nested_decision": "MK2-E-TECH-NESTED-002",
+  "nested_profile": "MK2-E-TECH-002",
+  "nested_profile_version": "0.3.0",
+  "nested_distinct_checks_enabled": 26,
+  "nested_distinct_checks_without_sum": 25,
+  "nested_new_cardinality_checks": 8,
+  "nested_new_arithmetic_checks": 1,
+  "nested_source_declarations_matched": 13,
+  "nested_source_type_links": 6,
+  "nested_checks": 84,
+  "nested_matches": 84,
+  "nested_source_mutants": 8,
+  "nested_source_mutants_killed": 8,
+  "nested_regression_replay": "PASS_83_BASELINE_106_EXPANSION_CHECKS"
 }
