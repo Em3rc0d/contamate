@@ -1,6 +1,6 @@
 {
   "phase": "MK2-E-EXPERIMENTAL",
-  "status": "NORMATIVE_RESEARCH_SCOPE_BOUNDED_GO_ADMISSION_HOLD",
+  "status": "PE_N01_SOURCE_PARTIAL_CANDIDATE_MODEL_PASS_ADMISSION_HOLD",
   "baseline": "1a3f05f0535920bff3ce2e28f2bac887d21586d7",
   "as_of": "2026-12-15",
   "source_candidates": 13,
@@ -18,7 +18,7 @@
   "tests_executed": 0,
   "implementation_allowed": false,
   "commercial_allowed": false,
-  "next": "MK2-E_PE-N01_SOURCE_CLOSURE_AND_CANDIDATE_MODEL",
+  "next": "PE_N01_TARGETED_SOURCE_GAP_RESOLUTION_AND_ADMISSION_DECISION",
   "blockers": [
     "Independent technical acceptance and independent Gold not obtained; prototype exception only",
     "Source rights/notice and project license decisions remain open for distribution",
@@ -206,5 +206,16 @@
   "normative_research_allowed": true,
   "normative_candidate_observations": 5,
   "normative_new_pinned_supplement": 3,
-  "normative_prior_rehash_matches": 2
+  "normative_prior_rehash_matches": 2,
+  "pe_n01_decision": "MK2-E-PE-N01-002",
+  "pe_n01_candidate_model": "PE-N01-CANDIDATE-V0",
+  "pe_n01_new_pinned": 1,
+  "pe_n01_prior_rehashed": 5,
+  "pe_n01_failed_acquisitions": 5,
+  "pe_n01_candidate_rules": 2,
+  "pe_n01_probe_checks": 10030,
+  "pe_n01_probe_matches": 10030,
+  "pe_n01_exact_component_bases": 52,
+  "pe_n01_rounding_abstentions": 9950,
+  "pe_n01_temporal_closure": false
 }

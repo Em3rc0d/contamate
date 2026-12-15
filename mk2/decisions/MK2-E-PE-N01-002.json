@@ -1,0 +1,37 @@
+{
+  "id": "MK2-E-PE-N01-002",
+  "baseline_commit": "904c857deb7667d9e6bc1806002bd30e6371cb9d",
+  "date": "2026-12-15",
+  "decision": "SOURCE_CLOSURE_PARTIAL_CANDIDATE_MODEL_PASS_ADMISSION_HOLD",
+  "research_scope": "PE-N01 conditional general-rate arithmetic, February 2026 only",
+  "source_counts": {
+    "new_pinned": 1,
+    "failed": 5,
+    "prior_rehashed": 5,
+    "prior_anchor_sets_matched": 5,
+    "new_pdf_anchor_checks": 4
+  },
+  "candidate_rules": 2,
+  "admitted_rules": 0,
+  "certified_rules": 0,
+  "probe": {
+    "total": 10030,
+    "matched": 10030,
+    "exact_component_bases": 52,
+    "rounding_abstentions": 9950
+  },
+  "permissions": {
+    "source_research": true,
+    "conditional_model_research": true,
+    "normative_admission": false,
+    "normative_engine_implementation": false,
+    "production": false,
+    "commercial": false
+  },
+  "next": "PE-N01 targeted primary-source gap resolution and explicit admission decision; no repeated UI or proof sprint. If unresolved, preserve conditional research result and pivot to PCGE source acquisition rather than fabricate closure.",
+  "limitations": [
+    "No determination of tax event, taxable base, actual regime, real transactions, tax credit, liability, XML mapping or legal compliance.",
+    "No professional review per user decision; no independent Gold or normative admission.",
+    "Finite same-coordinator rational probe, no new Lean proof."
+  ]
+}

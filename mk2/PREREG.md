@@ -36,3 +36,6 @@ MK2-D-PROTOTYPE-GATE-001 records user GO to build an isolated synthetic technica
 
 ## Revision 5 — bounded normative source research
 MK2-E-NORMATIVE-SCOPE-001 opens separate candidate source research for PE-N01 and acquisition for PE-N02. No admitted normative rules, engine extraction or implementation. Proposed February 2026 period not closed. User's no-external-accountant decision retained; no professional signoff claimed. All prior normative certification gates remain.
+
+## PE-N01 candidate model
+MK2-E-PE-N01-002 records conditional source research and finite arithmetic probe only. February 2026 temporal closure remains partial. No rule admitted. Component precision restriction is research policy, not statutory rounding. No professional review, independent Gold or engine changes.

@@ -1,0 +1,97 @@
+{
+  "acquisitions": [
+    {
+      "id": "N01-006",
+      "url": "https://www.sunat.gob.pe/legislacion/igv/ley/capitul1.pdf",
+      "final_url": "https://www.sunat.gob.pe/legislacion/igv/ley/capitul1.pdf",
+      "status": "PINNED",
+      "sha256": "65640f33fdbc011e900ca2c3fc27feb26ff1e00a7838350dce5a40ac5e3b04dd",
+      "bytes": 284749,
+      "media_type": "application/pdf",
+      "storage_filename": "65640f33fdbc011e900ca2c3fc27feb26ff1e00a7838350dce5a40ac5e3b04dd.pdf",
+      "retrieved_at": "2026-12-15T22:25:43.328695+00:00"
+    },
+    {
+      "id": "N01-007",
+      "url": "https://www.mef.gob.pe/es/normatividad-sp-9322/por-temas/textos-unicos-ordenados/7393-texto-de-la-ley-de-tributacion-municipal-1/file",
+      "status": "FAILED",
+      "error": "unexpected content"
+    },
+    {
+      "id": "N01-008",
+      "url": "https://busquedas.elperuano.pe/dispositivo/EX/2095516-2",
+      "status": "FAILED",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "id": "N01-009",
+      "url": "https://busquedas.elperuano.pe/dispositivo/NL/2115082-3",
+      "status": "FAILED",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "id": "N01-010",
+      "url": "https://busquedas.elperuano.pe/api/visor_html/2473466-4",
+      "status": "FAILED",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "id": "N01-011",
+      "url": "https://busquedas.elperuano.pe/dispositivo/NL/2531904-4",
+      "status": "FAILED",
+      "error": "<urlopen error timed out>"
+    }
+  ],
+  "retained_checks": [
+    {
+      "id": "DOC-011",
+      "sha256": "b865f191d3327673cb9197f34b61dd97c44be91b635b8995adb47054fb0c120a",
+      "rehash": true,
+      "anchors": {
+        "0.5 %": true,
+        "Vacatio legis": true,
+        "14 %": true
+      }
+    },
+    {
+      "id": "DOC-012",
+      "sha256": "d74eadde4d9970a350b6413052144a53f10f6d0697291b0df02e3e76d41cf9d9",
+      "rehash": true,
+      "anchors": {
+        "32387": true,
+        "base imponible": true,
+        "14 %": true
+      }
+    },
+    {
+      "id": "NORM-003",
+      "sha256": "4956464e7d5d6b20e87fecdc44799433fdd5977e0519c9052676e858e89d8a9a",
+      "rehash": true,
+      "anchors": {
+        "15.5": true,
+        "2.5": true,
+        "18%": true
+      }
+    },
+    {
+      "id": "NORM-004",
+      "sha256": "432d7b16aee9301af6cacd847c8a9a79bcd5e5afd8ddff2bdd0bd0c5e396a432",
+      "rehash": true,
+      "anchors": {
+        "2026": true,
+        "10.5": true,
+        "70%": true
+      }
+    },
+    {
+      "id": "NORM-005",
+      "sha256": "1be30ee5771c51251cad8fec1f54aacf9bbb4f5a5f77357e65e0dfc7fc5c4c2b",
+      "rehash": true,
+      "anchors": {
+        "32219": true,
+        "31 de diciembre del 2026": true
+      }
+    }
+  ],
+  "limitations": "Byte and anchor checks only; no exhaustive amendment closure or professional validation."
+}

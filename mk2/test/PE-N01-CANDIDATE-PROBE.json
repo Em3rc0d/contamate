@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "total": 10030,
+  "matched": 10030,
+  "arithmetic_bases": 10002,
+  "exact_component_bases": 52,
+  "rounding_abstentions": 9950,
+  "source_anchor_checks": {
+    "art1_domestic_goods": true,
+    "art4_issue": true,
+    "art4_delivery": true,
+    "art4_first": true
+  },
+  "source_sha256": "65640f33fdbc011e900ca2c3fc27feb26ff1e00a7838350dce5a40ac5e3b04dd",
+  "failed": [],
+  "limits": "Finite research calculations under declared synthetic premises; same coordinator; not independent Gold, full temporal closure, tax classification, tax compliance or engine implementation."
+}

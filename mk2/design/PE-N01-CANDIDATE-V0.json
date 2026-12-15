@@ -1,0 +1,169 @@
+{
+  "id": "PE-N01-CANDIDATE-V0",
+  "date": "2026-12-15",
+  "status": "RESEARCH_ONLY_NOT_ADMITTED",
+  "period": {
+    "from": "2026-02-01",
+    "through": "2026-02-28",
+    "closure": "PARTIAL"
+  },
+  "source_facts": [
+    {
+      "id": "SF01",
+      "sources": [
+        "DOC-011",
+        "DOC-012",
+        "NORM-003"
+      ],
+      "locators": [
+        "Ley32387 art.2; fourth DCF; first and third DCM",
+        "TUO IGV art.17 and amendment note"
+      ],
+      "observation": "General component schedule 2025–2029 in basis points: [1600,200],[1550,250],[1500,300],[1450,350],[1400,400]. Future schedule is not a guarantee."
+    },
+    {
+      "id": "SF02",
+      "sources": [
+        "N01-006"
+      ],
+      "locators": [
+        "PDF p.1 art.1(a)",
+        "PDF p.17 art.4(a),(c)"
+      ],
+      "observation": "Domestic movable goods sales within general scope; tax event depends on statutory timing and regulations, not document issue date alone. Date must be established externally as a synthetic premise."
+    },
+    {
+      "id": "SF03",
+      "sources": [
+        "DOC-012"
+      ],
+      "locators": [
+        "PDF p.1 arts.12–13",
+        "art.14"
+      ],
+      "observation": "Gross tax applies relevant rate to taxable base; base definition depends on operation. Do not derive base from payable or invoice total."
+    },
+    {
+      "id": "SF04",
+      "sources": [
+        "N01-007",
+        "DOC-011"
+      ],
+      "locators": [
+        "DL776 art.76 historic MEF compilation p.15",
+        "Ley32387 first DCM and fourth DCF"
+      ],
+      "observation": "Historic IPM 2%, progressive amendment. MEF bytes not pinned."
+    },
+    {
+      "id": "SF05",
+      "sources": [
+        "NORM-005",
+        "NORM-004",
+        "N01-008",
+        "N01-009"
+      ],
+      "locators": [
+        "Ley32219 art. único, new arts.3–4 Ley31556",
+        "DS237-2022-EF"
+      ],
+      "observation": "Special 8% IGV in 2026 plus IPM 2.5% for eligible MYPE; exclusion witness only, no eligibility evaluator."
+    },
+    {
+      "id": "SF06",
+      "sources": [
+        "N01-010"
+      ],
+      "locators": [
+        "Ley32542 art.1 and final provision"
+      ],
+      "observation": "Appendices I/II exemptions extended through 2028, effective 2026-01-01; local bytes not acquired."
+    },
+    {
+      "id": "SF07",
+      "sources": [
+        "N01-011"
+      ],
+      "locators": [
+        "Ley32711 art. único, published 2026-07-05"
+      ],
+      "observation": "Later modification concerns third DCF municipal moratorium, not observed tax-rate provisions; outside candidate period. Search not exhaustive."
+    }
+  ],
+  "candidate_rules": [
+    {
+      "id": "PE-N01-RATE-001",
+      "status": "CANDIDATE_NOT_ADMITTED",
+      "premises": [
+        "Tax event date established as synthetic premise in February 2026",
+        "General domestic ordinary sale treatment explicitly stipulated",
+        "No inference from issue date or business activity"
+      ],
+      "conclusion": {
+        "igv_bp": 1550,
+        "ipm_bp": 250,
+        "total_bp": 1800
+      },
+      "authority": [
+        "SF01",
+        "SF02",
+        "SF04"
+      ],
+      "exclusions": [
+        "exempt",
+        "unaffected",
+        "special MYPE",
+        "export",
+        "mixed",
+        "unknown"
+      ]
+    },
+    {
+      "id": "PE-N01-EXACT-002",
+      "status": "CANDIDATE_NOT_ADMITTED",
+      "premises": [
+        "All RATE-001 premises",
+        "Positive integer base in PEN cents, at most 10^12 cents (research cap, not statutory)",
+        "Base independently stipulated; no automatic extraction or determination",
+        "Both components individually exact to cents"
+      ],
+      "math": {
+        "igv": "B*1550/10000",
+        "ipm": "B*250/10000",
+        "combined": "B*1800/10000",
+        "unit": "cents",
+        "joint_exact_condition": "B divisible by 200",
+        "combined_only_condition": "B divisible by 50"
+      },
+      "abstention": "ROUNDING_AUTHORITY_OPEN when component is not cent-exact. No statutory rounding policy asserted.",
+      "authority": [
+        "SF01",
+        "SF03",
+        "SF04"
+      ]
+    }
+  ],
+  "status_contract": [
+    "REQUIRES_REVIEW on explicit conflict",
+    "UNKNOWN on missing premise",
+    "INVALID_INPUT on invalid typed dates or bounded base",
+    "OUTSIDE_RESEARCH_PERIOD outside February 2026",
+    "UNSUPPORTED for treatments other than stipulated general sale",
+    "ROUNDING_AUTHORITY_OPEN for fractional cent component",
+    "EXACT_CONDITIONAL_RESULT only for supported hypothetical arithmetic"
+  ],
+  "limitations": [
+    "No determination of tax event, taxable base, actual regime, real transactions, tax credit, liability, XML mapping or legal compliance.",
+    "No professional review per user decision; no independent Gold or normative admission.",
+    "Finite same-coordinator rational probe, no new Lean proof."
+  ],
+  "evidence": [
+    "mining-site/PE-N01-source-receipt.json",
+    "test/PE-N01-CANDIDATE-PROBE.json"
+  ],
+  "remaining": [
+    "Pin prior IPM text, Ley31556, DS237-2022-EF, Ley32542 and relevant amendment/regulatory chain; verify whether further sources needed.",
+    "Confirm applicable treatment and timing/precision with authoritative provisions; no default general classification.",
+    "Resolve source-specific rights, independent technical acceptance or explicit bounded revised gate; no production permission."
+  ]
+}
