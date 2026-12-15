@@ -5,3 +5,6 @@ Decision: use exact integer/rational arithmetic and deterministic finite probes 
 Observed Windows: Python 3.14.2, Node v24.11.1; Lean/Elan not found via PATH and expected Elan location. No Lean build, theorem, axiom audit or installation executed. Pin a toolchain only after a reproducible environment is available; prefer core/Std before adding libraries; do not presume Mathlib required. Reject sorry/admit/unapproved axioms; inspect transitive axioms with #print axioms, record compiler/version, prove conditional propositions, run negative mutations and parity checks. Finite tests complement rather than replace proof.
 
 Official references: https://lean-lang.org/theorem_proving_in_lean4/Propositions-and-Proofs/ ; https://lean-lang.org/doc/reference/latest/Axioms ; https://docs.python.org/3/library/fractions.html . No license or production dependency choice implied.
+
+## Bounded-domain evidence
+Python Fraction research probes passed; Lean candidate remains blocked, ProofSketch.lean uncompiled. No production dependency or policy selected.

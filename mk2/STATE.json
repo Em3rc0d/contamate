@@ -1,6 +1,6 @@
 {
   "phase": "MK2-C",
-  "status": "MATHEMATICAL_RESEARCH_OPEN_INDEPENDENT_ACCEPTANCE_HOLD",
+  "status": "BOUNDED_DOMAIN_RESEARCH_PASS_LEAN_EXECUTION_HOLD",
   "baseline": "1a3f05f0535920bff3ce2e28f2bac887d21586d7",
   "as_of": "2026-12-15",
   "source_candidates": 13,
@@ -18,14 +18,16 @@
   "tests_executed": 0,
   "implementation_allowed": false,
   "commercial_allowed": false,
-  "next": "MK2-C_MATHEMATICAL_PROOF_FEASIBILITY_AND_BOUNDED_DOMAIN_DESIGN",
+  "next": "MK2-C_PROOF_TOOLCHAIN_AND_FORMAL_MODEL_VALIDATION",
   "blockers": [
     "Claude review of design summary PARTIAL; actual V1.2 not independently reaccepted",
     "second independent model family unavailable",
     "source review incomplete and source-specific rights",
     "formal bounds, frozen gold corpus and runtime security untested",
     "normative track open; SUNAT schemas unavailable",
-    "existing MK0/MK1 acceptance"
+    "existing MK0/MK1 acceptance",
+    "Lean compiler unavailable; sketch not machine checked",
+    "candidate numeric/date bounds not independently accepted; broader resource limits open"
   ],
   "acquisition_counts": {
     "verified": 29,
@@ -68,5 +70,12 @@
   "mathematical_finite_checks": 22362,
   "mathematical_finite_matches": 22362,
   "lean_available_observed": false,
-  "normative_certification_allowed": false
+  "normative_certification_allowed": false,
+  "bounded_domain_candidate": "MK2-C-BOUNDED-DOMAIN-V0",
+  "bounded_probe_evaluations": 27686,
+  "bounded_probe_matches": 27686,
+  "bounded_probe_pairs": 9168,
+  "synthetic_mutant_witnesses_detected": 10,
+  "synthetic_mutant_witnesses_total": 10,
+  "lean_draft_declarations": 7
 }

@@ -4,3 +4,6 @@ G0: source bytes/rights/locators/version/applicability closed for each rule; G1:
 
 ## C research probes
 MK2-C-FINITE-RESULTS.json records discovery-only finite mathematical checks. These do not close any certification gate; no held-out gold labels or runtime validation.
+
+## Bounded-domain research
+bounded_probe.py is discovery-only; isolated mutant witnesses are not production mutation coverage. ProofSketch.lean is UNCOMPILED.

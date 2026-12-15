@@ -5,7 +5,8 @@
   "numeric_domain": {
     "mathematical": "Z × N, exact rational value c/10^s; equality/difference only for eligible aligned values",
     "research_probe": "c ∈ [-10,10], s ∈ [0,3]",
-    "production_bounds": "UNSELECTED; require explicit digit/scale limits, parser resource budget, and fail-closed behavior before D"
+    "production_bounds": "CANDIDATE_ONLY; resource policy and independent acceptance open",
+    "candidate_bounds": "MK2-C-BOUNDED-DOMAIN-V0"
   },
   "propositions": [
     {
@@ -111,5 +112,10 @@
   "obligations": [
     "Proof and runtime model parity; exact lexical projection/whitespace/date bounds; versioned expected coverage including unexpected/malformed/duplicate tuples; tenant authorization and storage isolation; independent review and gold fixture acceptance.",
     "No statutory rate, SUNAT compliance, professional judgment, source authenticity or completeness theorem."
-  ]
+  ],
+  "research_evidence": {
+    "bounded_probe": "test/MK2-C-BOUNDED-RESULTS.json",
+    "proof_draft": "mk2/test/research/ProofSketch.lean",
+    "machine_checked_theorems": 0
+  }
 }

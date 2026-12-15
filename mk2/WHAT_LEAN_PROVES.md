@@ -12,3 +12,6 @@ Lean 4 is a candidate for universal invariants and conditional rules, not yet se
 
 ## MK2-C research authorization
 Lean remains a candidate for machine-checked research only. MATHEMATICAL_MODEL.json records eight uncompiled propositions with analytical arguments; finite probes are not proofs. No machine-checked theorem exists yet.
+
+## Bounded-domain research
+Seven uncompiled draft sublemmas; zero machine-checked proofs/axiom reports. Finite probes and analytical bounds do not replace proofs or normative semantics.

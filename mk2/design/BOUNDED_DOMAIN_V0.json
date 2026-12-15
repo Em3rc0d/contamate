@@ -1,0 +1,63 @@
+{
+  "id": "MK2-C-BOUNDED-DOMAIN-V0",
+  "status": "CANDIDATE_RESEARCH_POLICY_NOT_PRODUCTION_APPROVED",
+  "scope": "MK2-PILOT-TECH-001",
+  "authority": "Coordinator engineering choice under research gate; no statutory or UBL precision claim.",
+  "decimal": {
+    "raw_max_unicode_scalars": 40,
+    "max_lexical_digits": 38,
+    "max_scale": 18,
+    "grammar": "[+-]?(?:[0-9]+(?:\\.[0-9]*)?|\\.[0-9]+)",
+    "representation": "Signed integer coefficient and nonnegative scale; count every digit including leading zeros. Preserve original spelling; -0 equals 0 numerically.",
+    "precedence": [
+      "Non-string INVALID",
+      "Raw length >40 UNSUPPORTED before parsing",
+      "Any Unicode White_Space UNSUPPORTED",
+      "Grammar failure INVALID",
+      "Digits >38 or scale >18 UNSUPPORTED",
+      "Otherwise VALID"
+    ],
+    "unicode_white_space_codepoints": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      32,
+      133,
+      160,
+      5760,
+      8192,
+      8193,
+      8194,
+      8195,
+      8196,
+      8197,
+      8198,
+      8199,
+      8200,
+      8201,
+      8202,
+      8232,
+      8233,
+      8239,
+      8287,
+      12288
+    ],
+    "projection": "No implicit trimming, rounding, exponent, comma or binary float. V1.2 comparison guards remain. Over-cap text may be unsupported even if malformed; no arithmetic attempted. Local status not XSD verdict.",
+    "arithmetic": "k=max(s1,s2) ≤18; |aligned coefficient| <10^56; |D| <2*10^56 <10^57; up to 57 magnitude digits suffice for internal difference. Difference has scale k; do not apply input digit cap to internal result.",
+    "storage": "Candidate serialization: coefficient as decimal string, not JSON floating-point number; preserve scale/raw separately."
+  },
+  "date": {
+    "grammar": "YYYY-MM-DD ASCII",
+    "year": [
+      1,
+      9999
+    ],
+    "calendar": "proleptic Gregorian",
+    "timezone": "UNSUPPORTED",
+    "precedence": "Non-string INVALID; outside grammar UNSUPPORTED; impossible date in grammar INVALID; valid date VALID",
+    "context": "No inferred tax period."
+  },
+  "other_resource_bounds": "Key size, XML bytes/depth, graph/result cardinality, runtime budgets and parser robustness remain OPEN. Independent acceptance pending."
+}

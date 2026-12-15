@@ -1,0 +1,96 @@
+{
+  "status": "PASS",
+  "python": "3.14.2",
+  "seed": 20261215,
+  "bounds": {
+    "max_raw_scalars": 40,
+    "max_digits_including_leading_zero": 38,
+    "max_scale": 18,
+    "aligned_difference_digits_upper_bound": 57
+  },
+  "small_pairs": 7056,
+  "boundary_seeded_pairs": 2112,
+  "graph_subsets": 32,
+  "groups": {
+    "bounded_lexical": {
+      "checked": 31,
+      "matched": 31
+    },
+    "lexical_fraction_oracle": {
+      "checked": 10,
+      "matched": 10
+    },
+    "bounded_date": {
+      "checked": 13,
+      "matched": 13
+    },
+    "fraction_small": {
+      "checked": 21168,
+      "matched": 21168
+    },
+    "fraction_boundary_seeded": {
+      "checked": 6336,
+      "matched": 6336
+    },
+    "finite_graph": {
+      "checked": 128,
+      "matched": 128
+    }
+  },
+  "totals": {
+    "checked": 27686,
+    "matched": 27686
+  },
+  "mutations": [
+    {
+      "id": "raw_coefficient_equality",
+      "killed": true
+    },
+    {
+      "id": "reversed_subtraction",
+      "killed": true
+    },
+    {
+      "id": "one_sided_scaling",
+      "killed": true
+    },
+    {
+      "id": "binary_float_equality",
+      "killed": true
+    },
+    {
+      "id": "unbounded_scale",
+      "killed": true
+    },
+    {
+      "id": "missing_default_zero",
+      "killed": true
+    },
+    {
+      "id": "empty_all_pass",
+      "killed": true
+    },
+    {
+      "id": "unknown_masks_fail",
+      "killed": true
+    },
+    {
+      "id": "public_reverse_edge",
+      "killed": true
+    },
+    {
+      "id": "drop_tenant_key",
+      "killed": true
+    }
+  ],
+  "failures": [],
+  "exit_code": 0,
+  "receipt_provenance": "Observed remote process PID 14252 stdout and exit 0; structured transcription. Source read back from remote; BOM and line endings normalized. No second-run result asserted.",
+  "limitations": [
+    "Synthetic research, not product or held-out gold.",
+    "Fraction is an independent arithmetic representation, not an independent reviewer.",
+    "Graph enumerates 3 nodes, not runtime isolation or arbitrary-size proof.",
+    "Mutants are isolated witness behaviors, not source-level product mutations.",
+    "Resource caps are candidate policy, not statutory limits."
+  ]
+}

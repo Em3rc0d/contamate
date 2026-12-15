@@ -1,0 +1,21 @@
+{
+  "status": "LEAN_EXECUTION_BLOCKED_PROOF_DRAFT_ONLY",
+  "observations": [
+    "Prior Windows check: Lean/Elan not found.",
+    "Current local sandbox: lean/lake absent; official GitHub release HTTPS HEAD failed DNS resolution.",
+    "No compiler installed or executed; no theorem/axiom output."
+  ],
+  "draft": {
+    "path": "mk2/test/research/ProofSketch.lean",
+    "declarations": 7,
+    "machine_checked": 0,
+    "coverage": "Aligned integer sublemmas for MATH-001–003, presence-only MATH-004, abstract conjunct projections MATH-005. Full scale bridge, guards, aggregation, graph and tuple proofs open."
+  },
+  "acceptance": [
+    "Pin official isolated Lean toolchain and verify provenance/version.",
+    "Compile without warnings, placeholders, unapproved axioms or trust bypass; review transitive axioms.",
+    "Complete model proof obligations and negative compiler mutations.",
+    "Check model/reference/runtime parity separately."
+  ],
+  "reference": "https://lean-lang.org/doc/reference/latest/ValidatingProofs/"
+}
