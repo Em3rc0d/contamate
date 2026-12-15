@@ -19,7 +19,14 @@
       "negative_mutation": "Replace aligned coefficients with raw coefficients; (1,0) and (10,1) then compare unequal.",
       "level": "L2",
       "status": "ANALYTICAL_ARGUMENT_NOT_MACHINE_CHECKED",
-      "probe": "MATH-001_scaled_equality"
+      "probe": "MATH-001_scaled_equality",
+      "formal_research": {
+        "declarations": [
+          "aligned_zero_iff"
+        ],
+        "status": "SUBCLAIMS_MACHINE_CHECKED_NOT_FULL_PROPOSITION",
+        "limits": "Aligned integer difference only; decimal scale-to-value bridge open."
+      }
     },
     {
       "id": "MATH-002",
@@ -31,7 +38,15 @@
       "negative_mutation": "Reverse subtraction; 2−1 changes sign.",
       "level": "L2",
       "status": "ANALYTICAL_ARGUMENT_NOT_MACHINE_CHECKED",
-      "probe": "MATH-002_difference_sign"
+      "probe": "MATH-002_difference_sign",
+      "formal_research": {
+        "declarations": [
+          "aligned_positive_iff",
+          "aligned_negative_iff"
+        ],
+        "status": "SUBCLAIMS_MACHINE_CHECKED_NOT_FULL_PROPOSITION",
+        "limits": "Sign of integer difference only; rational scale bridge open."
+      }
     },
     {
       "id": "MATH-003",
@@ -43,7 +58,14 @@
       "negative_mutation": "Increase only one aligned coefficient's scale; equal amounts can differ.",
       "level": "L2",
       "status": "ANALYTICAL_ARGUMENT_NOT_MACHINE_CHECKED",
-      "probe": "MATH-003_scale_invariance"
+      "probe": "MATH-003_scale_invariance",
+      "formal_research": {
+        "declarations": [
+          "aligned_scale_step"
+        ],
+        "status": "SUBCLAIMS_MACHINE_CHECKED_NOT_FULL_PROPOSITION",
+        "limits": "Multiplication by ten for aligned coefficients; actual exponent/scale bridge open."
+      }
     },
     {
       "id": "MATH-004",
@@ -55,7 +77,14 @@
       "negative_mutation": "Treat ABSENT as numeric zero; two missing amounts incorrectly pass.",
       "level": "L1/L2",
       "status": "CONDITIONAL_DESIGN_ARGUMENT_NOT_MACHINE_CHECKED",
-      "probe": "MATH-004_presence_guard"
+      "probe": "MATH-004_presence_guard",
+      "formal_research": {
+        "declarations": [
+          "localPass_guard"
+        ],
+        "status": "SUBCLAIMS_MACHINE_CHECKED_NOT_FULL_PROPOSITION",
+        "limits": "Boolean gates assumed, no concrete parser or currency/subject validator."
+      }
     },
     {
       "id": "MATH-005",
@@ -67,7 +96,15 @@
       "negative_mutation": "Use all([])=true without nonempty/config guard.",
       "level": "L1",
       "status": "CONDITIONAL_DESIGN_ARGUMENT_NOT_MACHINE_CHECKED",
-      "probe": "MATH-005_nonvacuous_pass"
+      "probe": "MATH-005_nonvacuous_pass",
+      "formal_research": {
+        "declarations": [
+          "aggregate_pass_guard",
+          "invalid_config_not_pass"
+        ],
+        "status": "SUBCLAIMS_MACHINE_CHECKED_NOT_FULL_PROPOSITION",
+        "limits": "Abstract configuration/coverage/applicability flags; versioned ID semantics not proved."
+      }
     },
     {
       "id": "MATH-006",
@@ -79,7 +116,14 @@
       "negative_mutation": "Prioritize UNKNOWN over an existing FAIL and conceal failure.",
       "level": "L1",
       "status": "CONDITIONAL_DESIGN_ARGUMENT_NOT_MACHINE_CHECKED",
-      "probe": "MATH-006_failure_preservation"
+      "probe": "MATH-006_failure_preservation",
+      "formal_research": {
+        "declarations": [
+          "aggregate_preserves_fail"
+        ],
+        "status": "SUBCLAIMS_MACHINE_CHECKED_NOT_FULL_PROPOSITION",
+        "limits": "Failure flag preserves verdict, actual membership/well-formedness not proved."
+      }
     },
     {
       "id": "MATH-007",
@@ -92,7 +136,18 @@
       "negative_mutation": "Permit public assertion→private Finding reverse edge.",
       "level": "L1",
       "status": "CONDITIONAL_DESIGN_ARGUMENT_NOT_MACHINE_CHECKED",
-      "probe": null
+      "probe": null,
+      "formal_research": {
+        "declarations": [
+          "allowed_refl",
+          "allowed_trans",
+          "path_allowed",
+          "no_cross_tenant",
+          "no_public_private"
+        ],
+        "status": "ABSTRACT_RELATION_MACHINE_CHECKED",
+        "limits": "Directed allowed scope path only; no database/access control proof."
+      }
     },
     {
       "id": "MATH-008",
@@ -106,7 +161,16 @@
       "negative_mutation": "Remove tenant or context from grouping key; merge distinct scopes.",
       "level": "L1",
       "status": "ANALYTICAL_ARGUMENT_NOT_MACHINE_CHECKED",
-      "probe": null
+      "probe": null,
+      "formal_research": {
+        "declarations": [
+          "same_key_refl",
+          "same_key_symm",
+          "same_key_trans"
+        ],
+        "status": "ABSTRACT_RELATION_MACHINE_CHECKED",
+        "limits": "Equality of arbitrary supplied key; correct extraction/grouping of full tuple not proved."
+      }
     }
   ],
   "obligations": [
@@ -116,6 +180,9 @@
   "research_evidence": {
     "bounded_probe": "test/MK2-C-BOUNDED-RESULTS.json",
     "proof_draft": "mk2/test/research/ProofSketch.lean",
-    "machine_checked_theorems": 0
+    "machine_checked_theorems": 16,
+    "formal_model": "test/research/FormalModel.lean",
+    "toolchain_receipt": "test/MK2-C-FORMAL-VALIDATION.json",
+    "full_contract_proven": false
   }
 }

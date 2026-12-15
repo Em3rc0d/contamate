@@ -15,3 +15,6 @@ Lean remains a candidate for machine-checked research only. MATHEMATICAL_MODEL.j
 
 ## Bounded-domain research
 Seven uncompiled draft sublemmas; zero machine-checked proofs/axiom reports. Finite probes and analytical bounds do not replace proofs or normative semantics.
+
+## Compiled research model
+16 canonical named Lean declarations verified with ordinary compiler checking, standard axiom reports only. Six positive controls and six semantically false negative claims. Exact proposition-to-subclaim mapping in MATHEMATICAL_MODEL.json. Full model, parser and fiscal premises remain unproved.

@@ -8,3 +8,6 @@ Official references: https://lean-lang.org/theorem_proving_in_lean4/Propositions
 
 ## Bounded-domain evidence
 Python Fraction research probes passed; Lean candidate remains blocked, ProofSketch.lean uncompiled. No production dependency or policy selected.
+
+## Portable proof toolchain
+Lean 4.24.0 selected for isolated research only, official asset digest verified. FormalModel.lean compiled 16 declarations; no Mathlib. No production dependency selection. See formal validation receipt.

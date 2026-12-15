@@ -1,5 +1,5 @@
 {
-  "status": "LEAN_EXECUTION_BLOCKED_PROOF_DRAFT_ONLY",
+  "status": "PORTABLE_LEAN_AVAILABLE_SUBCLAIMS_MACHINE_CHECKED",
   "observations": [
     "Prior Windows check: Lean/Elan not found.",
     "Current local sandbox: lean/lake absent; official GitHub release HTTPS HEAD failed DNS resolution.",
@@ -17,5 +17,15 @@
     "Complete model proof obligations and negative compiler mutations.",
     "Check model/reference/runtime parity separately."
   ],
-  "reference": "https://lean-lang.org/doc/reference/latest/ValidatingProofs/"
+  "reference": "https://lean-lang.org/doc/reference/latest/ValidatingProofs/",
+  "latest": {
+    "compiler": "Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)",
+    "canonical_named_theorems": 16,
+    "baseline_declarations": 7,
+    "positive_controls": 6,
+    "negative_semantic_rejections": 6,
+    "unexpected_axioms": 0,
+    "full_formal_model_validated": false,
+    "receipt": "test/MK2-C-FORMAL-VALIDATION.json"
+  }
 }

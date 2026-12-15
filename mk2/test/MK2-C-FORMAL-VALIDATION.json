@@ -1,0 +1,142 @@
+{
+  "status": "PASS_RESEARCH_COMPILATION_AND_NEGATIVE_CONTROLS",
+  "date": "2026-12-15",
+  "toolchain": {
+    "version": "Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)",
+    "archive_sha256": "79538bdf102cb03d64b1930a96bfb5b3f52f01b21d8bac8b5d693d2e06a2d5a7",
+    "archive_bytes": 457794960,
+    "archive_entries": 12159,
+    "release_url": "https://github.com/leanprover/lean4/releases/download/v4.24.0/lean-4.24.0-windows.tar.zst",
+    "release_metadata_url": "https://api.github.com/repos/leanprover/lean4/releases/tags/v4.24.0",
+    "official_asset_digest_verified": true,
+    "portable_private_directory": "%USERPROFILE%/ContaMate-Research/MK2-C-lean-4.24.0",
+    "global_install": false,
+    "mathlib": false
+  },
+  "compilation": {
+    "flags": [
+      "-DwarningAsError=true"
+    ],
+    "baseline": {
+      "file": "ProofSketch.lean",
+      "exit": 0,
+      "declarations": 7,
+      "axioms": {
+        "aligned_zero_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "aligned_positive_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "aligned_negative_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "aligned_scale_step": [
+          "propext",
+          "Quot.sound"
+        ],
+        "eligibility_requires_present": [],
+        "aggregate_pass_requires_coverage": [],
+        "aggregate_pass_nonvacuous": []
+      }
+    },
+    "canonical_research_model": {
+      "file": "FormalModel.lean",
+      "exit": 0,
+      "declarations": 16,
+      "axioms": {
+        "aligned_zero_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "aligned_positive_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "aligned_negative_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "aligned_scale_step": [
+          "propext",
+          "Quot.sound"
+        ],
+        "localPass_guard": [
+          "propext"
+        ],
+        "aggregate_pass_guard": [
+          "propext"
+        ],
+        "aggregate_preserves_fail": [],
+        "invalid_config_not_pass": [
+          "propext"
+        ],
+        "allowed_refl": [
+          "propext"
+        ],
+        "allowed_trans": [
+          "propext"
+        ],
+        "path_allowed": [
+          "propext"
+        ],
+        "no_cross_tenant": [
+          "propext"
+        ],
+        "no_public_private": [
+          "propext"
+        ],
+        "same_key_refl": [],
+        "same_key_symm": [],
+        "same_key_trans": []
+      },
+      "olean_generated": true
+    }
+  },
+  "axiom_audit": {
+    "standard_allowlist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "unexpected": [],
+    "scope": "Observed #print axioms output of Lean 4.24.0 in each source module; ordinary compiler/kernel checking, no separate kernel replay or full imported-library audit.",
+    "source_token_scan": "Canonical source checked for sorry/admit/custom axiom/unsafe/native_decide; no matching tokens."
+  },
+  "controls": {
+    "positive": {
+      "file": "MutationWitnesses.lean",
+      "exit": 0,
+      "count": 6,
+      "sha256": "d3b61f7d803af1cba945e20539cbe1fdc1e3b3064c6083dfca54db00efa4e7dd",
+      "output": ""
+    },
+    "negative": {
+      "file": "FalseClaims.lean",
+      "exit": 1,
+      "count": 6,
+      "sha256": "7f12a612eecff33455469c89b5328723b0d0550f34d19ac505064b23ba20c577",
+      "false_diagnostics": 6,
+      "lines": [
+        4,
+        5,
+        6,
+        7,
+        11,
+        16
+      ],
+      "output": "FalseClaims.lean:4:31: error: Tactic `decide` proved that the proposition\n  1 = 10\nis false\nFalseClaims.lean:5:85: error: Tactic `decide` proved that the proposition\n  localPass Presence.absent Presence.absent true true true true = true\nis false\nFalseClaims.lean:6:68: error: Tactic `decide` proved that the proposition\n  aggregate false true false true false = Result.pass\nis false\nFalseClaims.lean:7:74: error: Tactic `decide` proved that the proposition\n  aggregate true false false false true = Result.incomplete\nis false\nFalseClaims.lean:11:4: error: Tactic `decide` proved that the proposition\n  1 = 2\nis false\nFalseClaims.lean:16:4: error: Tactic `decide` proved that the proposition\n  False\nis false\n"
+    },
+    "initial_negative_attempt": "4 semantic false diagnostics and 2 missing Decidable errors. Not counted as six semantic rejections. Revised suite makes graph goals explicit, then six false diagnostics."
+  },
+  "evidence_note": "Compiler console output transcribed into structured axiom maps; source texts retrieved from research host, BOM/line endings normalized. Negative/positive file hashes refer to remote originals. Source, scripts and receipt published; no binary/toolchain redistributed. Not independent third-party reproduction."
+}

@@ -1,6 +1,6 @@
 {
   "phase": "MK2-C",
-  "status": "BOUNDED_DOMAIN_RESEARCH_PASS_LEAN_EXECUTION_HOLD",
+  "status": "LEAN_TOOLCHAIN_PASS_FORMAL_SUBCLAIMS_PASS_FULL_MODEL_HOLD",
   "baseline": "1a3f05f0535920bff3ce2e28f2bac887d21586d7",
   "as_of": "2026-12-15",
   "source_candidates": 13,
@@ -18,7 +18,7 @@
   "tests_executed": 0,
   "implementation_allowed": false,
   "commercial_allowed": false,
-  "next": "MK2-C_PROOF_TOOLCHAIN_AND_FORMAL_MODEL_VALIDATION",
+  "next": "MK2-C_FORMAL_CONSOLIDATION_AND_RESEARCH_PARITY",
   "blockers": [
     "Claude review of design summary PARTIAL; actual V1.2 not independently reaccepted",
     "second independent model family unavailable",
@@ -26,8 +26,8 @@
     "formal bounds, frozen gold corpus and runtime security untested",
     "normative track open; SUNAT schemas unavailable",
     "existing MK0/MK1 acceptance",
-    "Lean compiler unavailable; sketch not machine checked",
-    "candidate numeric/date bounds not independently accepted; broader resource limits open"
+    "candidate numeric/date bounds not independently accepted; broader resource limits open",
+    "full decimal-scale bridge, concrete contract semantics and proof/reference parity open; no independent kernel replay"
   ],
   "acquisition_counts": {
     "verified": 29,
@@ -66,10 +66,10 @@
   "mathematical_research_allowed": true,
   "research_gate": "MK2-C-RESEARCH-GATE-001",
   "mathematical_propositions": 8,
-  "machine_checked_theorems": 0,
+  "machine_checked_theorems": 16,
   "mathematical_finite_checks": 22362,
   "mathematical_finite_matches": 22362,
-  "lean_available_observed": false,
+  "lean_available_observed": true,
   "normative_certification_allowed": false,
   "bounded_domain_candidate": "MK2-C-BOUNDED-DOMAIN-V0",
   "bounded_probe_evaluations": 27686,
@@ -77,5 +77,12 @@
   "bounded_probe_pairs": 9168,
   "synthetic_mutant_witnesses_detected": 10,
   "synthetic_mutant_witnesses_total": 10,
-  "lean_draft_declarations": 7
+  "lean_draft_declarations": 7,
+  "lean_toolchain_version": "4.24.0",
+  "lean_toolchain_sha256": "79538bdf102cb03d64b1930a96bfb5b3f52f01b21d8bac8b5d693d2e06a2d5a7",
+  "baseline_lean_declarations_checked": 7,
+  "lean_positive_controls": 6,
+  "lean_negative_semantic_rejections": 6,
+  "lean_unapproved_axioms_reported": 0,
+  "full_formal_contract_proven": false
 }

@@ -7,3 +7,6 @@ MK2-C-FINITE-RESULTS.json records discovery-only finite mathematical checks. The
 
 ## Bounded-domain research
 bounded_probe.py is discovery-only; isolated mutant witnesses are not production mutation coverage. ProofSketch.lean is UNCOMPILED.
+
+## Formal validation
+Use pinned portable Lean 4.24.0, compile `lean -DwarningAsError=true -o FormalModel.olean FormalModel.lean` in isolated research directory; set LEAN_PATH to that directory for positive/negative imports. `MutationWitnesses.lean` must succeed, `negative/FalseClaims.lean` must fail with six false-proposition diagnostics. Negative fixture must not be included in successful build. No CI enabled. See MK2-C-FORMAL-VALIDATION.json.

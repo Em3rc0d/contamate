@@ -1,5 +1,5 @@
 # MK2 — Peruvian Accounting Knowledge & Formal Verification
 
-Status: MK2-C bounded-domain research PASS / Lean execution HOLD / independent acceptance HOLD / normative HOLD / implementation HOLD / commercial HOLD.
+Status: MK2-C portable Lean PASS / formal subclaims PASS / full model HOLD / independent acceptance HOLD / normative HOLD / implementation HOLD / commercial HOLD.
 
-29/38 sources acquired; 40 candidate assertions; zero certified. 27,686 bounded-domain evaluations, 10 synthetic mutant witnesses, seven uncompiled Lean draft sublemmas, zero machine-checked proofs. See [bounded domain](design/BOUNDED_DOMAIN_V0.json), [report](quarries/MK2-C-BOUNDED-DOMAIN-REPORT.md), [proof feasibility](test/MK2-C-PROOF-FEASIBILITY.json), [state](STATE.json). No production changes.
+29/38 acquired sources; 40 candidate assertions; zero certified. 16 canonical machine-checked research declarations, six positive controls, six semantically false claims rejected, no unapproved axioms reported. See [report](quarries/MK2-C-FORMAL-VALIDATION-REPORT.md), [model](test/research/FormalModel.lean), [receipt](test/MK2-C-FORMAL-VALIDATION.json), [state](STATE.json). No product changes.

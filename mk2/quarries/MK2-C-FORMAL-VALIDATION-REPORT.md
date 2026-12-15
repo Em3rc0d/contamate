@@ -1,0 +1,11 @@
+# MK2-C — Proof toolchain and formal model validation
+
+2026-12-15. Official portable Lean 4.24.0 Windows x86-64 tar.zst acquired in private research folder, 457794960 bytes, verified against GitHub release asset SHA-256 79538bdf102cb03d64b1930a96bfb5b3f52f01b21d8bac8b5d693d2e06a2d5a7. Version reported Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release). No PATH, application dependency, CI or production change; no Mathlib. Archive/binaries not redistributed.
+
+Original ProofSketch.lean 7/7 named declarations compiled with warnings treated as errors. Expanded FormalModel.lean 16/16 named declarations compiled with the same flag and emitted .olean. Count 16 canonical declarations; original sketch overlaps (four names) and is not added to the total. All 16 #print axioms reports within propext, Classical.choice, Quot.sound; no unapproved dependencies reported. Canonical source token check found no sorry/admit/custom axiom/unsafe/native_decide. No independent kernel replay, no complete proof of imported libraries.
+
+Six positive controls importing compiled FormalModel passed (exit 0). Initial false-claim run had four falsity diagnostics and two missing Decidable diagnostics; those two were not accepted as refutations. Corrected FalseClaims fixture gave exit 1 with exactly six explicit 'is false' diagnostics at lines 4,5,6,7,11,16. These are negative theorem attempts, not full source mutation testing. Source retrieved from Windows with normalized text, receipt based on observed output.
+
+Scope: integer sublemmas, abstract guard and aggregation flags, directed scope reachability and key-equality relation. MATH-001–003 still require actual decimal power/scale/rational bridge and bound proof; MATH-004–006 still require concrete projection and expected-ID semantics; MATH-007 is not runtime access isolation; MATH-008 is not proof of business identity or tuple extraction. No source/tax truth, runtime parity, legal certification, independent acceptance or gold freeze. No new product implementation.
+
+Next consolidate remaining mathematical obligations and research parity; independent acceptance and prior normative/implementation gates remain held. Do not manufacture new review passes or claim complete formal model.
