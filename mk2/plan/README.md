@@ -18,3 +18,6 @@ MK2-B-TECH may investigate the frozen technical pilot conditional on lawful sour
 
 ## MK2-C research-only gate
 See decisions/MK2-C-RESEARCH-GATE-001.json. Formal design investigation may proceed; phase D and certification remain held. C exit still requires applicable previous gates and separate authorization.
+
+## Research exit decision
+MK2-C-EXIT-001 closes current bounded research objectives only. Formal design acceptance and D remain held. Consolidate prerequisites into one [PRE-D readiness package](PRE-D-READINESS.md); no repetitive internal proof sprints. Runtime certification remains later, not preclaimed.

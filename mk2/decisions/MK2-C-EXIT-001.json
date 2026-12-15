@@ -1,0 +1,188 @@
+{
+  "id": "MK2-C-EXIT-001",
+  "date": "2026-12-15",
+  "assessed_commit": "b410b3118aa46e839f0d4c0aeb2aa90c02c4445b",
+  "authority": "Coordinator assessment under MK2-C-RESEARCH-GATE-001; user has requested exit assessment, not implementation authorization.",
+  "decision": "C_RESEARCH_COMPLETE_BOUNDED_PASS_D_HOLD",
+  "research_status": "CLOSED_FOR_CURRENT_BOUNDED_RESEARCH_OBJECTIVES",
+  "formal_design_acceptance": "NOT_ACCEPTED_FOR_IMPLEMENTATION",
+  "normative_track": "HOLD",
+  "scope": "MK2-PILOT-TECH-001 / LOCAL-CONTRACT-V1.2",
+  "criteria": [
+    {
+      "id": "C-R01",
+      "criterion": "Pinned proof toolchain",
+      "result": "PASS_RESEARCH",
+      "evidence": [
+        "test/MK2-C-FORMAL-VALIDATION.json"
+      ],
+      "limit": "Portable verified Lean 4.24.0, not a production dependency."
+    },
+    {
+      "id": "C-R02",
+      "criterion": "Meaningful machine-checked mathematical properties",
+      "result": "PASS_RESEARCH",
+      "evidence": [
+        "test/research/FormalModel.lean",
+        "test/research/Consolidated.lean",
+        "test/MK2-C-CONSOLIDATION.json"
+      ],
+      "limit": "27 canonical declarations, not 27 tax rules; cross-product bridge, typed aggregation and abstract graph."
+    },
+    {
+      "id": "C-R03",
+      "criterion": "Proof dependency audit and negative controls",
+      "result": "PASS_RESEARCH",
+      "evidence": [
+        "test/MK2-C-FORMAL-VALIDATION.json",
+        "test/MK2-C-CONSOLIDATION.json"
+      ],
+      "limit": "Standard reported axioms; 6 positive and 6 negative controls on baseline. Consolidated module not independently replayed or mutation-tested at source level."
+    },
+    {
+      "id": "C-R04",
+      "criterion": "Finite research parity",
+      "result": "PASS_RESEARCH",
+      "evidence": [
+        "test/MK2-C-CONSOLIDATION.json"
+      ],
+      "limit": "13684 matched rows, 7116 distinct arithmetic inputs among 7120 arithmetic rows; not independent gold or runtime parity."
+    },
+    {
+      "id": "C-R05",
+      "criterion": "Research scope and failure semantics",
+      "result": "PASS_RESEARCH",
+      "evidence": [
+        "PILOT_SCOPE.json",
+        "design/LOCAL_CONTRACT_V1_2.json",
+        "design/MATHEMATICAL_MODEL.json"
+      ],
+      "limit": "Nonnormative typed pilot only; partial formal guards and candidate resource bounds remain."
+    }
+  ],
+  "pre_implementation_work": [
+    {
+      "id": "PRE-D-01",
+      "owner": "Coordinator + independent reviewers",
+      "required_before": "D authorization",
+      "status": "OPEN",
+      "deliverable": "Accept exact versioned technical source mapping and V1.2 contract with independent returns; two distinct model families where available, unresolved absence explicitly decided, not waived by coordinator. Qualified accountant review of accounting meaning and gold labels under preregistered protocol.",
+      "acceptance": "Reviewed exact commit/source locators, conditions, counterexamples and reconciliation with no unresolved critical issues; record actual reviewer identities and acceptance. No private bytes transmitted without rights."
+    },
+    {
+      "id": "PRE-D-02",
+      "owner": "Coordinator + rights reviewer",
+      "required_before": "D authorization",
+      "status": "OPEN",
+      "deliverable": "Source-specific lawful use and distribution assessment for admitted generic OASIS artifacts and derived metadata; decide project license and artifact handling for intended scope.",
+      "acceptance": "Rights decision for each used artifact; if not cleared, exclude it or hold. Normative SUNAT track stays held; do not require all 38 references for a lawful narrower generic pilot but no normative equivalence."
+    },
+    {
+      "id": "PRE-D-03",
+      "owner": "Coordinator + independent reviewer + accountant",
+      "required_before": "D authorization",
+      "status": "OPEN",
+      "deliverable": "Freeze typed rule schema, exact admitted rule subset, applicability, output contract, bounds, and blinded evaluation plan. Independent held-out synthetic fixtures and expected labels with hashes, per-rule 3 positive/3 negative plus relevant boundary/unknown/applicability; at least 20 held-out overall, as preregistered.",
+      "acceptance": "Gold labels and manifest frozen before any implementation benchmark; discovery examples separated; metrics and mutation obligations fixed. No invented accountant acceptance."
+    },
+    {
+      "id": "PRE-D-04",
+      "owner": "Architecture coordinator + independent technical reviewer",
+      "required_before": "D authorization",
+      "status": "OPEN",
+      "deliverable": "Approve isolated deterministic adapter architecture and specification for lexical projection, exact monetary storage, identifier/currency/amount semantics, resource caps, tenant/context authorization, versioned provenance and failure outcomes. Resolve candidate 38/18 bounds and proof scope; formal resource proof or explicit reviewed alternative justified under applicable gate.",
+      "acceptance": "Versioned interfaces, data flow and resource/precision policy accepted; adapter cannot derive exact facts from already rounded values. Distinguish pre-build specification from post-build runtime evidence."
+    },
+    {
+      "id": "PRE-D-05",
+      "owner": "User / project authority",
+      "required_before": "D authorization",
+      "status": "OPEN",
+      "deliverable": "Explicit scoped implementation decision after PRE-D-01–04 and applicable prior gates pass; assess MK0/MK1 dependencies and keep product integration/commercial held until their requirements are satisfied.",
+      "acceptance": "Signed-off decision references immutable baseline, accepted deliverables and exact scope. No implicit GO from this assessment."
+    }
+  ],
+  "certification_gates": [
+    {
+      "id": "G0",
+      "status": "PARTIAL",
+      "reason": "Generic source bytes pinned, source-specific rights open; SUNAT temporal authority not closed."
+    },
+    {
+      "id": "G1",
+      "status": "HOLD",
+      "reason": "Three partial Claude returns, zero accepted, second family and accountant missing."
+    },
+    {
+      "id": "G2",
+      "status": "OPEN",
+      "reason": "Candidate typed research model; no admitted frozen rule set or independent gold."
+    },
+    {
+      "id": "G3",
+      "status": "OPEN",
+      "reason": "Exploratory probes only; certification suite and product mutations not executed."
+    },
+    {
+      "id": "G4",
+      "status": "PARTIAL",
+      "reason": "Research proofs audited, full guard/bound model and implementation parity not established."
+    },
+    {
+      "id": "G5",
+      "status": "PARTIAL",
+      "reason": "Research receipts and partial reproduction; no full clean independent replay."
+    },
+    {
+      "id": "G6",
+      "status": "OPEN",
+      "reason": "Runtime isolation/security, offline integration and MK1 acceptance not verified."
+    },
+    {
+      "id": "G7",
+      "status": "HOLD",
+      "reason": "No supervised pilot or commercial authorization."
+    }
+  ],
+  "integration_gaps": [
+    {
+      "id": "INT-01",
+      "source": "src/contamate/documents.py:51",
+      "observed": "Decimal quantize(Decimal('0.01'))",
+      "impact": "Existing normalization can lose precision before MK2 comparison. No adapter parity with original exact value can be asserted after rounding.",
+      "required": "Design separate raw-value provenance/exact projection, preserve legacy behavior unless separately approved. Example 100.001 and 100.00 may become equal after normalization."
+    },
+    {
+      "id": "INT-02",
+      "source": "src/contamate/documents.py:110–117",
+      "observed": "XML projection reads DocumentCurrencyCode",
+      "impact": "Document currency does not establish element-level currencyID or comparable amount meaning.",
+      "required": "Define source locator for each amount and its own currency; no fallback; retain evidence."
+    },
+    {
+      "id": "INT-03",
+      "source": "src/contamate/review.py:26",
+      "observed": "Key = issuer_ruc, voucher_id, voucher_type (within current query scope)",
+      "impact": "Legacy key is not equivalent to V1.2 synthetic versioned context and scheme-aware key.",
+      "required": "Specify distinct adapter key and provenance, explicit ambiguity handling; no automatic reinterpretation of historical keys."
+    }
+  ],
+  "post_build_obligations": [
+    "Proof/runtime parity for implemented admitted rules; no unsupported PASS; exact gold results and critical mutation coverage.",
+    "Clean reproducibility, independent kernel replay or documented reviewed proof validation plan, dependency/rights audits.",
+    "Runtime tenant isolation, resource limits, offline operation, security and existing MK1 regression; accountant-supervised pilot and MK0/MK1 acceptance before product/commercial gate."
+  ],
+  "permissions": {
+    "routine_internal_research_sprints": false,
+    "readiness_documentation": true,
+    "independent_review_and_gold_protocol_preparation": true,
+    "implementation": false,
+    "normative_extraction": false,
+    "normative_certification": false,
+    "production_integration": false,
+    "commercial": false
+  },
+  "reopen_policy": "Only reopen mathematical research for a concrete independent counterexample, scope change or identified missing proof required for an admitted claim; do not create repetitive internal review subphases to manufacture acceptance.",
+  "next": "MK2-PRE-D — Implementation Readiness Package (one bounded decision package, not D implementation)",
+  "limitations": "Desk assessment of existing versioned sources and receipts; no new compiler/test runs, independent reviews, rights clearance, professional signoff, gold labeling, or code changes. Research closure is an administrative decision, not full formal contract acceptance."
+}

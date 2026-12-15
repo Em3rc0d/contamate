@@ -1,6 +1,6 @@
 {
   "phase": "MK2-C",
-  "status": "FORMAL_CONSOLIDATION_PASS_RESEARCH_PARITY_PASS_FULL_CONTRACT_HOLD",
+  "status": "RESEARCH_EXIT_BOUNDED_PASS_D_HOLD",
   "baseline": "1a3f05f0535920bff3ce2e28f2bac887d21586d7",
   "as_of": "2026-12-15",
   "source_candidates": 13,
@@ -18,7 +18,7 @@
   "tests_executed": 0,
   "implementation_allowed": false,
   "commercial_allowed": false,
-  "next": "MK2-C_RESEARCH_EXIT_ASSESSMENT",
+  "next": "MK2-PRE-D_IMPLEMENTATION_READINESS_PACKAGE",
   "blockers": [
     "Claude review of design summary PARTIAL; actual V1.2 not independently reaccepted",
     "second independent model family unavailable",
@@ -62,7 +62,7 @@
   "reference_model_reproduction": "PASS_TWO_SEPARATE_REVISIONS",
   "reference_model_reproduction_runs": 2,
   "second_reviewer_family_available": false,
-  "formal_design_gate": "GO_RESEARCH_ONLY",
+  "formal_design_gate": "HOLD_PRE_D_ACCEPTANCE",
   "mathematical_research_allowed": true,
   "research_gate": "MK2-C-RESEARCH-GATE-001",
   "mathematical_propositions": 8,
@@ -88,5 +88,41 @@
   "consolidated_declarations": 11,
   "formal_research_parity_rows": 13684,
   "formal_research_parity_matches": 13684,
-  "formal_research_parity_coverage_exact": true
+  "formal_research_parity_coverage_exact": true,
+  "research_exit_decision": "MK2-C-EXIT-001",
+  "mathematical_research_workstream": "CLOSED_FOR_CURRENT_BOUNDED_OBJECTIVES",
+  "production_integration_allowed": false,
+  "pre_d_work_items": [
+    {
+      "id": "PRE-D-01",
+      "status": "OPEN"
+    },
+    {
+      "id": "PRE-D-02",
+      "status": "OPEN"
+    },
+    {
+      "id": "PRE-D-03",
+      "status": "OPEN"
+    },
+    {
+      "id": "PRE-D-04",
+      "status": "OPEN"
+    },
+    {
+      "id": "PRE-D-05",
+      "status": "OPEN"
+    }
+  ],
+  "certification_gate_status": {
+    "G0": "PARTIAL",
+    "G1": "HOLD",
+    "G2": "OPEN",
+    "G3": "OPEN",
+    "G4": "PARTIAL",
+    "G5": "PARTIAL",
+    "G6": "OPEN",
+    "G7": "HOLD"
+  },
+  "research_exit_assessed_commit": "b410b3118aa46e839f0d4c0aeb2aa90c02c4445b"
 }
