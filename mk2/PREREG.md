@@ -24,3 +24,6 @@ GO to bounded implementation only after source closure, legal/rights review, ont
 
 ## Revision 1 — 2026-12-15 (prospective scope amendment)
 SUNAT XSD/XSL remain 403 and temporal/rights closure remains unavailable. Invoke preregistered PIVOT fallback and freeze research-only generic technical scope in PILOT_SCOPE.json before gold labeling or implementation benchmarks. Rev.0 normative gates unchanged. Technical hypotheses use pinned OASIS standard and declared synthetic comparison/arithmetic definitions, not SUNAT equivalence. Historical tax period remains open. Rights, independent review, fixture freeze and architecture approval still required. No implementation/commercial GO.
+
+## Revision 2 — mathematical research authorization
+MK2-C-RESEARCH-GATE-001 permits research on abstract L1/L2 propositions and isolated experiments while independent acceptance remains open. No change to normative scope, certification, gold freeze or implementation gates. Research findings are provisional.

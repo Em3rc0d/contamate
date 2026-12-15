@@ -1,0 +1,29 @@
+{
+  "id": "MK2-C-RESEARCH-GATE-001",
+  "date": "2026-12-15",
+  "authority": "User endorsed the explicit research-only MK2-C authorization in the conversation; interpreted as permission to begin mathematical research, not broader phase acceptance.",
+  "user_statement": "Ya tenemos suficiente evidencia experimental para considerar una autorización explícita de MK2-C exclusivamente como investigación matemática, manteniendo bloqueadas la certificación normativa y la implementación.",
+  "baseline_commit": "51b1456d09367a82daf2ae673fe6c0ac06dc0761",
+  "scope": "MK2-PILOT-TECH-001 / LOCAL-CONTRACT-V1.2",
+  "decision": "GO_MATHEMATICAL_RESEARCH_ONLY",
+  "permissions": {
+    "mathematical_design": true,
+    "isolated_research_probes": true,
+    "proof_prototypes_research_only": true,
+    "normative_extraction": false,
+    "normative_certification": false,
+    "implementation": false,
+    "production_integration": false,
+    "commercial": false,
+    "independent_acceptance": false
+  },
+  "retained_blockers": [
+    "Claude review of design summary PARTIAL; actual V1.2 not independently reaccepted",
+    "second independent model family unavailable",
+    "source review incomplete and source-specific rights",
+    "formal bounds, frozen gold corpus and runtime security untested",
+    "normative track open; SUNAT schemas unavailable",
+    "existing MK0/MK1 acceptance"
+  ],
+  "exit": "No transition to D without independent acceptance, rights, frozen evaluation corpus, approved architecture, and explicit implementation decision. C research results do not close earlier gates."
+}

@@ -1,6 +1,6 @@
 {
-  "phase": "MK2-B-TECH-R1-ACCEPTANCE",
-  "status": "REFERENCE_MODEL_PASS_REVISED_CONTRACT_INDEPENDENT_ACCEPTANCE_HOLD",
+  "phase": "MK2-C",
+  "status": "MATHEMATICAL_RESEARCH_OPEN_INDEPENDENT_ACCEPTANCE_HOLD",
   "baseline": "1a3f05f0535920bff3ce2e28f2bac887d21586d7",
   "as_of": "2026-12-15",
   "source_candidates": 13,
@@ -18,7 +18,7 @@
   "tests_executed": 0,
   "implementation_allowed": false,
   "commercial_allowed": false,
-  "next": "INDEPENDENT_ACCEPTANCE_OR_EXPLICIT_RESEARCH_GATE_DECISION",
+  "next": "MK2-C_MATHEMATICAL_PROOF_FEASIBILITY_AND_BOUNDED_DOMAIN_DESIGN",
   "blockers": [
     "Claude review of design summary PARTIAL; actual V1.2 not independently reaccepted",
     "second independent model family unavailable",
@@ -60,5 +60,13 @@
   "reference_model_reproduction": "PASS_TWO_SEPARATE_REVISIONS",
   "reference_model_reproduction_runs": 2,
   "second_reviewer_family_available": false,
-  "formal_design_gate": "HOLD_UNTIL_INDEPENDENT_ACCEPTANCE_OR_EXPLICIT_RESEARCH_ONLY_SCOPE_DECISION"
+  "formal_design_gate": "GO_RESEARCH_ONLY",
+  "mathematical_research_allowed": true,
+  "research_gate": "MK2-C-RESEARCH-GATE-001",
+  "mathematical_propositions": 8,
+  "machine_checked_theorems": 0,
+  "mathematical_finite_checks": 22362,
+  "mathematical_finite_matches": 22362,
+  "lean_available_observed": false,
+  "normative_certification_allowed": false
 }

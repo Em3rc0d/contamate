@@ -9,3 +9,6 @@
 | L4 | Professional accounting/tax judgment | Qualified human review; no automatic certification |
 
 Lean 4 is a candidate for universal invariants and conditional rules, not yet selected or installed. If adopted, forbid sorry/admit and unapproved axioms; audit transitive dependencies; use negative mutations and compare generated formal model against runtime. Proving a theorem does not prove parser correctness, legal interpretation, source validity, completeness or actual SUNAT acceptance. A sample check is not a universally quantified proof. PASS is local to one rule and input, never COMPLIANT. Separate verdict (PASS/FAIL/UNKNOWN/UNSUPPORTED/REQUIRES_REVIEW) from certification status. Missing facts, uncertain applicability or conflicting authoritative sources do not default to PASS.
+
+## MK2-C research authorization
+Lean remains a candidate for machine-checked research only. MATHEMATICAL_MODEL.json records eight uncompiled propositions with analytical arguments; finite probes are not proofs. No machine-checked theorem exists yet.

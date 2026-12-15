@@ -1,0 +1,115 @@
+{
+  "id": "MK2-C-MATHEMATICAL-MODEL-V0",
+  "status": "RESEARCH_DRAFT",
+  "contract": "LOCAL-CONTRACT-V1.2",
+  "numeric_domain": {
+    "mathematical": "Z × N, exact rational value c/10^s; equality/difference only for eligible aligned values",
+    "research_probe": "c ∈ [-10,10], s ∈ [0,3]",
+    "production_bounds": "UNSELECTED; require explicit digit/scale limits, parser resource budget, and fail-closed behavior before D"
+  },
+  "propositions": [
+    {
+      "id": "MATH-001",
+      "statement": "For c1,c2 ∈ Z, s1,s2 ∈ N, k=max(s1,s2), exact values are equal iff D=c1*10^(k-s1)-c2*10^(k-s2)=0.",
+      "proof": "Since 10^k > 0, multiply the difference V1−V2 by 10^k; the result is D. Multiplication by a nonzero rational preserves and reflects zero.",
+      "premises": [
+        "Both amounts are eligible for comparison; mathematical scales nonnegative."
+      ],
+      "negative_mutation": "Replace aligned coefficients with raw coefficients; (1,0) and (10,1) then compare unequal.",
+      "level": "L2",
+      "status": "ANALYTICAL_ARGUMENT_NOT_MACHINE_CHECKED",
+      "probe": "MATH-001_scaled_equality"
+    },
+    {
+      "id": "MATH-002",
+      "statement": "sign(D)=sign(V1−V2) for the same common scale.",
+      "proof": "D=10^k*(V1−V2), and the multiplier is positive.",
+      "premises": [
+        "MATH-001 domain"
+      ],
+      "negative_mutation": "Reverse subtraction; 2−1 changes sign.",
+      "level": "L2",
+      "status": "ANALYTICAL_ARGUMENT_NOT_MACHINE_CHECKED",
+      "probe": "MATH-002_difference_sign"
+    },
+    {
+      "id": "MATH-003",
+      "statement": "Increasing the common scale by one multiplies D by 10 and leaves equality and sign unchanged.",
+      "proof": "Distributivity and power addition give D(k+1)=10D(k); 10 is positive.",
+      "premises": [
+        "k≥both input scales"
+      ],
+      "negative_mutation": "Increase only one aligned coefficient's scale; equal amounts can differ.",
+      "level": "L2",
+      "status": "ANALYTICAL_ARGUMENT_NOT_MACHINE_CHECKED",
+      "probe": "MATH-003_scale_invariance"
+    },
+    {
+      "id": "MATH-004",
+      "statement": "A local monetary PASS implies both observation states PRESENT plus every parsing, alignment, kind, currency and context eligibility condition, and exact equality.",
+      "proof": "By specification, only the eligible branch may evaluate equality and return PASS; all earlier guard branches return non-PASS. The finite probe checks only the two-state presence implication, not the whole evaluator.",
+      "premises": [
+        "Total guard policy, no bypass, validated PRESENT"
+      ],
+      "negative_mutation": "Treat ABSENT as numeric zero; two missing amounts incorrectly pass.",
+      "level": "L1/L2",
+      "status": "CONDITIONAL_DESIGN_ARGUMENT_NOT_MACHINE_CHECKED",
+      "probe": "MATH-004_presence_guard"
+    },
+    {
+      "id": "MATH-005",
+      "statement": "Aggregate PASS implies nonempty valid expected configuration, complete unique revision/subject/context coverage, at least one applicable finding and all applicable findings PASS.",
+      "proof": "Define PASS as conjunction of those conditions and absence of unresolved/malformed findings. Empty set, missing coverage or abstention makes at least one conjunct false. The finite vector probe omits malformed tuple identity cases; separate obligations remain.",
+      "premises": [
+        "V1.2 expected configuration, applicability and coverage semantics"
+      ],
+      "negative_mutation": "Use all([])=true without nonempty/config guard.",
+      "level": "L1",
+      "status": "CONDITIONAL_DESIGN_ARGUMENT_NOT_MACHINE_CHECKED",
+      "probe": "MATH-005_nonvacuous_pass"
+    },
+    {
+      "id": "MATH-006",
+      "statement": "With a valid expected configuration, an applicable FAIL belonging to it implies aggregate FAIL, independently of other abstentions; coverage reported separately.",
+      "proof": "The configured FAIL branch precedes incompleteness and PASS. This is a consequence of the declared policy, not a runtime guarantee.",
+      "premises": [
+        "Valid configured tuple and well-formed applicable FAIL"
+      ],
+      "negative_mutation": "Prioritize UNKNOWN over an existing FAIL and conceal failure.",
+      "level": "L1",
+      "status": "CONDITIONAL_DESIGN_ARGUMENT_NOT_MACHINE_CHECKED",
+      "probe": "MATH-006_failure_preservation"
+    },
+    {
+      "id": "MATH-007",
+      "statement": "Under the directed tenant-scope graph policy, a path starting in private tenant A cannot reach a private node belonging to B≠A.",
+      "proof": "Induction on path length: private-to-private permitted edges preserve tenant. Private-to-public may leave private subgraph, but public-to-private edges are forbidden, so no subsequent private node can be reached. Assumes all traversals enforce typed directed edges, including no implicit reverse indexes.",
+      "premises": [
+        "All edges satisfy policy",
+        "No public reverse exposure or alternate access channel"
+      ],
+      "negative_mutation": "Permit public assertion→private Finding reverse edge.",
+      "level": "L1",
+      "status": "CONDITIONAL_DESIGN_ARGUMENT_NOT_MACHINE_CHECKED",
+      "probe": null
+    },
+    {
+      "id": "MATH-008",
+      "statement": "Grouping exact occurrence identities within tenant, side and context defines an equivalence relation; it does not establish identity of a real business event.",
+      "proof": "Equality of the full tuple is reflexive, symmetric and transitive. No implication to an external business event follows without a separately justified relation.",
+      "premises": [
+        "Stable versioned locator",
+        "Exact tuple equality",
+        "Separate ingestion events"
+      ],
+      "negative_mutation": "Remove tenant or context from grouping key; merge distinct scopes.",
+      "level": "L1",
+      "status": "ANALYTICAL_ARGUMENT_NOT_MACHINE_CHECKED",
+      "probe": null
+    }
+  ],
+  "obligations": [
+    "Proof and runtime model parity; exact lexical projection/whitespace/date bounds; versioned expected coverage including unexpected/malformed/duplicate tuples; tenant authorization and storage isolation; independent review and gold fixture acceptance.",
+    "No statutory rate, SUNAT compliance, professional judgment, source authenticity or completeness theorem."
+  ]
+}

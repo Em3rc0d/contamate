@@ -1,0 +1,42 @@
+{
+  "status": "FINITE_RESEARCH_PROBES_PASS",
+  "arithmetic_representations": 84,
+  "ordered_arithmetic_pairs": 7056,
+  "abstract_outcome_vectors": 584,
+  "groups": {
+    "MATH-001_scaled_equality": {
+      "checked": 7056,
+      "matched": 7056
+    },
+    "MATH-002_difference_sign": {
+      "checked": 7056,
+      "matched": 7056
+    },
+    "MATH-003_scale_invariance": {
+      "checked": 7056,
+      "matched": 7056
+    },
+    "MATH-004_presence_guard": {
+      "checked": 25,
+      "matched": 25
+    },
+    "MATH-005_nonvacuous_pass": {
+      "checked": 585,
+      "matched": 585
+    },
+    "MATH-006_failure_preservation": {
+      "checked": 584,
+      "matched": 584
+    }
+  },
+  "totals": {
+    "checked": 22362,
+    "matched": 22362
+  },
+  "limitations": [
+    "Coordinator-authored finite checks, not universal machine-checked proofs or independent gold labels.",
+    "Equality/sign compare two algebraic expressions; no parser, fiscal interpretation, actual records or runtime behavior.",
+    "Aggregate vectors assume unique configured IDs except missing; stale/duplicate/versioned coverage is a separate proof obligation.",
+    "Small finite domains deliberately chosen for discovery, not coverage of accounting inputs."
+  ]
+}

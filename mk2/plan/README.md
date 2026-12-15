@@ -15,3 +15,6 @@ Work order for next phase MK2-A-R1: coordinator owns public source acquisition a
 
 ## R3 decision
 MK2-B-TECH may investigate the frozen technical pilot conditional on lawful source use and independent review. Normative B and implementation remain blocked. Track recovery separately.
+
+## MK2-C research-only gate
+See decisions/MK2-C-RESEARCH-GATE-001.json. Formal design investigation may proceed; phase D and certification remain held. C exit still requires applicable previous gates and separate authorization.
